@@ -1,0 +1,9 @@
+module sky130_fd_sc_hd__xor2_1(input A,B,output X); assign X=A^B; endmodule
+module sky130_fd_sc_hd__xnor2_1(input A,B,output Y); assign Y=~(A^B); endmodule
+module sky130_fd_sc_hd__nand2_1(input A,B,output Y); assign Y=~(A&B); endmodule
+module sky130_fd_sc_hd__nor2_1(input A,B,output Y); assign Y=~(A|B); endmodule
+module sky130_fd_sc_hd__maj3_1(input A,B,C,output X); assign X=(A&B)|(A&C)|(B&C); endmodule
+module sky130_fd_sc_hd__a21oi_1(input A1,A2,B1,output Y); assign Y=~((A1&A2)|B1); endmodule
+module sky130_fd_sc_hd__o21ai_1(input A1,A2,B1,output Y); assign Y=~((A1|A2)&B1); endmodule
+module sky130_fd_sc_hd__inv_2(input A,output Y); assign Y=~A; endmodule
+module sky130_fd_sc_hd__buf_2(input A,output X); assign X=A; endmodule

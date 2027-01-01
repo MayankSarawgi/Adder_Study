@@ -1,0 +1,4 @@
+final/lean_a.v 3.60 420 81 cand/k1.v k1 5 std
+final/lean_fast.v 3.54 420 82 cand/k2.v k2 5 std
+final/lean_fast.v 3.46 420 83 cand/k3.v k3 5 std
+final/lean_b.v 3.60 420 84 cand/k4.v k4 5 full

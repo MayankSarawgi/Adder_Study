@@ -1,0 +1,10 @@
+# 30 Dec 2026: exact check of the locked adders with a separately written BDD checker (source/bddchk.py)
+== 26 designs (Verilog)
+broken on purpose: ['sum[28]']
+equal to a+b+cin: 26 of 26 register stages {(0,)}
+[]
+== 208 finished netlists: proof and MOSFET recount against every_layout.csv
+broken on purpose: ['sum[28]']
+equal to a+b+cin: 208 of 208 register stages {(2,)}
+[]
+counts match 208 of 208 []

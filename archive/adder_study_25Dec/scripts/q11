@@ -1,0 +1,15 @@
+e3_ks_s2_v0 dse_ks_s2_icg_r16 rtl_core/ks_s2_v0.v 11 AREA_3 45 OpenROAD.STAMidPNR-3
+e3_hc_s2_v0 dse_hc_s2_icg_r16 rtl_core/hc_s2_v0.v 11 AREA_3 45 OpenROAD.STAMidPNR-3
+e3_sk_s2_v0 dse_sk_s2_icg_r16 rtl_core/sk_s2_v0.v 11 AREA_3 45 OpenROAD.STAMidPNR-3
+e3_mapks_s2_v0 map_ks_s2_icg_r16 rtl_core/mapks_s2_v0.v 11 AREA_3 45 OpenROAD.STAMidPNR-3
+e3_mapsk_s2_v0 map_sk_s2_icg_r16 rtl_core/mapsk_s2_v0.v 11 AREA_3 45 OpenROAD.STAMidPNR-3
+e3_ks_s2_v1 dse_ks_s2_icg_r16 rtl_core/ks_s2_v1.v 11 AREA_3 45 OpenROAD.STAMidPNR-3
+e3_hc_s2_v1 dse_hc_s2_icg_r16 rtl_core/hc_s2_v1.v 11 AREA_3 45 OpenROAD.STAMidPNR-3
+e3_sk_s2_v1 dse_sk_s2_icg_r16 rtl_core/sk_s2_v1.v 11 AREA_3 45 OpenROAD.STAMidPNR-3
+e3_mapks_s2_v1 map_ks_s2_icg_r16 rtl_core/mapks_s2_v1.v 11 AREA_3 45 OpenROAD.STAMidPNR-3
+e3_mapsk_s2_v1 map_sk_s2_icg_r16 rtl_core/mapsk_s2_v1.v 11 AREA_3 45 OpenROAD.STAMidPNR-3
+e3_ks_s2_v2 dse_ks_s2_icg_r16 rtl_core/ks_s2_v2.v 11 AREA_3 45 OpenROAD.STAMidPNR-3
+e3_hc_s2_v2 dse_hc_s2_icg_r16 rtl_core/hc_s2_v2.v 11 AREA_3 45 OpenROAD.STAMidPNR-3
+e3_sk_s2_v2 dse_sk_s2_icg_r16 rtl_core/sk_s2_v2.v 11 AREA_3 45 OpenROAD.STAMidPNR-3
+e3_mapks_s2_v2 map_ks_s2_icg_r16 rtl_core/mapks_s2_v2.v 11 AREA_3 45 OpenROAD.STAMidPNR-3
+e3_mapsk_s2_v2 map_sk_s2_icg_r16 rtl_core/mapsk_s2_v2.v 11 AREA_3 45 OpenROAD.STAMidPNR-3

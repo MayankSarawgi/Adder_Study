@@ -1,0 +1,3 @@
+e14_sk_5 T 3.45 nodes 78 depth 7 est 3.443 mos 1566 area 1454 cost 2009 iters 80000
+start e/e14_sk_5.start.v: 281 gates 1566 mos 1454 um2 3.508 ns
+e14_sk_5 T 3.36 est 3.360 gates 234 mos 1476 area 1304 iters 2000000 acc 94110 back 0 check OK | a21o:10 a21oi:26 and2:1 inv:13 nand2:41 nand2b:5 nor2:40 nor2b:3 o21a:7 o21ai:55 xnor2:21 xor2:12

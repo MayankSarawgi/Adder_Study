@@ -1,0 +1,5 @@
+# 30 Dec 2026, checker: ../full_report_30Dec/source/bddchk.py
+stress_test_30Dec/netlists/fair_* (9 equal-effort textbook adders x 8 layouts): equal to a+b+cin 72 of 72; MOSFET recount matches counts.json 72 of 72
+stress_test_30Dec/verilog/*_fair*.v (designs before layout, including alu_sk_fair): equal to a+b+cin 10 of 10
+search_variation_29Dec/netlists/* (6 repeated jump searches x 8 layouts): equal to a+b+cin 48 of 48
+Self-test: an adder broken on purpose was caught (sum[28]) in every run.

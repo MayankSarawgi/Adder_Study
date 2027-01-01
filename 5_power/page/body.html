@@ -1,0 +1,44 @@
+<section id="meaning"><h2>What the numbers mean</h2>
+<dl><div><dt>Dynamic power</dt><dd>Power spent when wires switch between 0 and 1. It appears only while the adder is working.</dd></div><div><dt>Leakage power</dt><dd>Power that MOSFETs lose even when nothing switches. Here it is about a millionth of the total, so it does not affect the choice.</dd></div><div><dt>Energy per addition</dt><dd>Total power divided by additions per second. This is the fairest number to compare, because it hardly changes with clock speed. 1 pJ is a millionth of a millionth of a joule.</dd></div><div><dt>Tie</dt><dd>The same rule as the locked numbers: the averages differ by less than 3%, or the difference could be chance (its 95% range includes zero).</dd></div></dl></section>
+
+<section id="pick"><h2>Which adder to pick</h2>
+<div class="g2"><div class="best"><h3>Least energy: small hybrid</h3><b class="big">3.28 pJ</b><p>Lowest of all the fast adders, 3 to 6% below the four jump adders. Its lead over the fast hybrid (1.5%) is a tie. It also ties Sklansky on speed with 18% less area.</p></div>
+<div class="best"><h3>Fewest MOSFETs: jump 2-6-14-8 b</h3><b class="big">3.39 pJ</b><p>20% less energy than Sklansky. Against the small hybrid it saves area and costs 3% more energy, only just enough to count as a real difference.</p></div>
+<div class="best"><h3>Mayank’s pattern: jump 2-6-10-12 a</h3><b class="big">3.40 pJ</b><p>Ties both 2-6-14-8 versions on energy, as it already did on speed, MOSFETs and area. Also 20% below Sklansky.</p></div></div>
+<p><b>Overall there is no single winner among our best designs.</b> When speed, area and energy are multiplied into one score, the two hybrids and three of the four jump adders finish within 6% of each other, and almost every pair is a tie. Choose the small hybrid if power matters most and jump 2-6-14-8 b if size matters most.</p></section>
+
+<section id="balance"><h2>Speed, area and energy together</h2>
+<p>Every figure is compared with Sklansky, the fastest textbook adder. Negative is better, and magenta marks a real win. Speed and area come from the locked set and have not changed.</p>
+<div class="scroll"><table class="wide"><thead><tr><th class="name">Adder</th><th>Delay</th><th>Area</th><th>Energy per addition</th><th>Energy × delay</th><th>Energy × delay × area</th></tr></thead><tbody id="bal"></tbody></table></div>
+<p class="n">The small print is the 95% range, or the measured difference where the verdict is a tie. The last two columns are single scores that reward being good at several things at once.</p>
+<figure><div class="key"><span><i class="sw" style="background:var(--j)"></i>Jump adders</span><span><i class="sw" style="background:var(--h)"></i>Hybrids</span><span><i class="sw" style="background:var(--l)"></i>Lean and other variants</span><span><i class="sw" style="background:var(--t)"></i>Textbook adders</span></div><svg id="sc" role="img" aria-label="Scatter chart of energy per addition against delay for 14 adders"></svg><figcaption>Lower left is best, and a bigger dot means more area. The axes do not start at zero. The two ripple adders are off the chart at 13.71 and 20.02 ns.</figcaption></figure></section>
+
+<section id="where"><h2>Where the energy goes</h2>
+<figure><div class="key"><span><i class="sw" style="background:var(--h)"></i>Adder gates</span><span><i class="sw" style="background:var(--j)"></i>Driving the adder’s input wires</span><span><i class="sw" style="background:var(--l)"></i>Hold cells</span></div><div id="stack"></div><figcaption>The three parts add up to the energy per addition, in pJ.</figcaption></figure>
+<ul><li><b>Hold cells and input wires explain the small hybrid’s lead over jump 2-6-14-8 b.</b> The jump adder’s own gates use less energy (2.23 against 2.48 pJ), but its hold cells and input wires cost more (1.15 against 0.80 pJ).</li>
+<li><b>Glitches cost 5 to 15%.</b> A glitch is a wire that flips and flips back before the answer settles, which wastes energy. Kogge-Stone and Han-Carlson glitch least (about 6%) and still use more energy than our adders, because they have many more gates.</li>
+<li><b>The registers and clock around the adder use far more, 11.4 pJ per cycle.</b> They are the same for every design, so they are left out of the comparison. If you count them, the small hybrid saves about 7% of the whole test block, not 23%.</li></ul></section>
+
+<section id="table"><h2>All 16 adders measured</h2>
+<p>Sorted by energy. Power is quoted at 200 MHz, a clock that every adder with a power figure meets even on the slowest kind of chip.</p>
+<div class="scroll"><table class="wide"><thead><tr><th class="name">Adder</th><th>Energy per addition, pJ</th><th>Lowest to highest layout, pJ</th><th>Dynamic power, mW</th><th>Leakage, nW</th><th>Total power, mW</th><th>Lost to glitches</th><th>Delay, ns (locked)</th><th>Area, µm² (locked)</th></tr></thead><tbody id="all"></tbody></table></div>
+<p>The sum-reuse ripple adder uses the least energy of all, 9% below the small hybrid, but it is 5 times slower. The two ripple adders cannot run at 200 MHz, so they get energy only. Leakage is in nanowatts, so it does not show in the total.</p></section>
+
+<section id="how"><h2>How it was measured</h2>
+<ul><li><b>Same layouts as the locked numbers.</b> The wire data had not been saved, so all 128 layouts were rebuilt. Every rebuilt netlist is identical to the locked one, byte for byte.</li>
+<li><b>Real additions, not a guess.</b> Each layout was simulated with the same 5,000 random additions, one per clock, using its own gate and wire delays. All 640,000 sums were correct.</li>
+<li><b>What is counted.</b> The same gates as the locked area count, including hold cells, plus the energy to drive the adder’s input wires.</li>
+<li><b>Conditions.</b> A typical chip at 25 °C and 1.80 V. The locked delays use the slowest kind of chip, as before.</li></ul>
+<h3>Checks</h3>
+<ul><li><b>Separate calculation.</b> For two layouts I added up the energy of every wire directly from the simulation recording. It matched the power tool to within 0.01%. This covers the wire part, about 55% of the total. The part inside the gates comes from the chip library.</li>
+<li><b>Every layout agrees.</b> The worst of our 48 jump and hybrid layouts uses 3.66 pJ. The best Sklansky layout uses 4.12 pJ.</li>
+<li><b>Different inputs.</b> With small positive and negative numbers in place of random ones, the six jump and hybrid adders still use 16 to 23% less than Sklansky.</li>
+<li><b>Settings.</b> On one layout, doubling the clock period did not change the energy, and a different way of handling XOR gate delays moved it by 0.2%.</li></ul></section>
+
+<section id="limits"><h2>What this does not prove</h2>
+<ul><li><b>It is a tool estimate, not a measured chip.</b> The comparison between adders is safer to quote than the exact pJ values.</li>
+<li><b>Adder alone.</b> Inside a full ALU, the inputs, wires and hold cells will be different.</li>
+<li><b>One layout target.</b> All layouts were built for a 3.6 ns clock. An easier clock would use smaller gates and might change the order.</li>
+<li><b>Real programs differ.</b> The adder here gets a new addition every clock. An adder that sits idle uses less.</li>
+<li><b>Ten slower or in-between Lean and ripple variants were not measured.</b> The 16 here include all the textbook adders and the ten fastest designs in the locked table.</li></ul>
+<p>Speed and area: <a href="../../1_locked_26_adders/final_table.csv">Final adder numbers</a>. The whole study: <a href="../../report/final_adder_report.pdf">Final adder report</a>. Project files: alu_research/power_30Dec.</p></section>

@@ -1,0 +1,11 @@
+n_ks_s2_v1 dse_ks_s2_icg_r16 rtl_core/ks_s2_v1.v 11 DELAY_0 45 OpenROAD.STAMidPNR-3
+n_sk_s1_v1 dse_sk_s1_icg_r16 rtl_core/sk_s1_v1.v 16 DELAY_0 45 OpenROAD.STAMidPNR-3
+n_sk_s2_v2 dse_sk_s2_icg_r16 rtl_core/sk_s2_v2.v 11 DELAY_0 45 OpenROAD.STAMidPNR-3
+n_ks_s2_v2 dse_ks_s2_icg_r16 rtl_core/ks_s2_v2.v 11 DELAY_0 45 OpenROAD.STAMidPNR-3
+n_sk_s1_v2 dse_sk_s1_icg_r16 rtl_core/sk_s1_v2.v 16 DELAY_0 45 OpenROAD.STAMidPNR-3
+n_sk_s2_v3 dse_sk_s2_icg_r16 rtl_core/sk_s2_v3.v 11 DELAY_0 45 OpenROAD.STAMidPNR-3
+n_ks_s2_v3 dse_ks_s2_icg_r16 rtl_core/ks_s2_v3.v 11 DELAY_0 45 OpenROAD.STAMidPNR-3
+n_sk_s1_v3 dse_sk_s1_icg_r16 rtl_core/sk_s1_v3.v 16 DELAY_0 45 OpenROAD.STAMidPNR-3
+n_sk_s2_v4 dse_sk_s2_icg_r16 rtl_core/sk_s2_v4.v 11 DELAY_0 45 OpenROAD.STAMidPNR-3
+n_ks_s2_v4 dse_ks_s2_icg_r16 rtl_core/ks_s2_v4.v 11 DELAY_0 45 OpenROAD.STAMidPNR-3
+n_sk_s1_v4 dse_sk_s1_icg_r16 rtl_core/sk_s1_v4.v 16 DELAY_0 45 OpenROAD.STAMidPNR-3

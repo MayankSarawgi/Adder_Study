@@ -1,0 +1,12 @@
+jp_2_4_6_8_10 : Networks are equivalent.  Time =     0.02 sec
+jp_12_10_6_2 : Networks are equivalent.  Time =     0.02 sec
+jp_2_4_10_14 : Networks are equivalent.  Time =     0.02 sec
+jp_2_4_8_8_8 : Networks are equivalent.  Time =     0.02 sec
+jp_4_6_10_10 : Networks are equivalent.  Time =     0.02 sec
+jp_14_16 : Networks are equivalent.  Time =     0.02 sec
+jp_8_8_8_6 : Networks are equivalent.  Time =     0.02 sec
+jp_free : Networks are equivalent.  Time =     0.02 sec
+jp_2_4_8_16 : Networks are equivalent.  Time =     0.02 sec
+jp_6_10_14 : Networks are equivalent.  Time =     0.02 sec
+jp_10_2_12_6 : Networks are equivalent.  Time =     0.02 sec
+jp_2_4_4_4_4_4_4_4 : Networks are equivalent.  Time =     0.02 sec

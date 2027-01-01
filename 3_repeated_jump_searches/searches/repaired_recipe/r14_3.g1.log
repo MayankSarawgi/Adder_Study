@@ -1,0 +1,2 @@
+start f/r14_3.p1.v: 283 gates 1566 mos 1461 um2 3.535 ns
+x T 3.36 est 3.359 gates 244 mos 1498 area 1341 iters 2000000 acc 87016 back 0 check OK | a21o:9 a21oi:23 and2:5 inv:14 nand2:41 nand2b:4 nor2:39 nor2b:2 o21a:9 o21ai:59 or2:4 xnor2:21 xor2:14

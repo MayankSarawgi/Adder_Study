@@ -1,0 +1,2 @@
+start f/r10_2.p8.v: 274 gates 1480 mos 1393 um2 3.467 ns
+x T 3.36 est 3.359 gates 237 mos 1446 area 1299 iters 2000000 acc 94879 back 0 check OK | a21o:10 a21oi:28 and2:3 inv:12 nand2:43 nand2b:1 nor2:37 nor2b:5 o21a:10 o21ai:50 or2:3 xnor2:19 xor2:16

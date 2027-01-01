@@ -1,0 +1,2 @@
+start fair/bk_1.p3.v: 214 gates 1428 mos 1260 um2 3.913 ns
+x T 3.36 est 3.447 gates 212 mos 1552 area 1313 iters 2000000 acc 73633 back 0 check OK | a21o:7 a21oi:16 and2:1 inv:15 nand2:38 nand2b:3 nor2:31 o21a:6 o21ai:61 xnor2:18 xor2:16

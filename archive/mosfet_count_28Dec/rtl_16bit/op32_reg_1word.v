@@ -1,0 +1,1 @@
+module op32_reg_1word(input clk,input m,input [31:0] a,b,output [31:0] y); reg [31:0] q; always @(posedge clk) q<=a; assign y=q; endmodule

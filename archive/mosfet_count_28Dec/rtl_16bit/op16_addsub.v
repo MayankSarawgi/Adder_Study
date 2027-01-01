@@ -1,0 +1,1 @@
+module op16_addsub(input clk,input m,input [15:0] a,b,output [15:0] y); assign y= m ? a-b : a+b; endmodule

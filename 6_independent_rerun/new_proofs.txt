@@ -1,0 +1,5 @@
+new_14_8_a : Networks are equivalent.  Time =     0.02 sec
+new_14_8_b : Networks are equivalent.  Time =     0.02 sec
+new_10_12_a : Networks are equivalent.  Time =     0.02 sec
+new_10_12_b : Networks are equivalent.  Time =     0.02 sec
+new_sk : Networks are equivalent.  Time =     0.02 sec

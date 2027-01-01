@@ -1,0 +1,2 @@
+start wd/hc_64.p1.v: 563 gates 3374 mos 2957 um2 4.458 ns
+x T 4.00 est 3.993 gates 525 mos 3394 area 2890 iters 1200000 acc 45288 back 0 check OK | a21o:5 a21oi:75 inv:11 nand2:115 nor2:87 nor2b:1 o21a:7 o21ai:157 xnor2:36 xor2:31

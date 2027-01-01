@@ -1,0 +1,3251 @@
+design,against,measure,change_pct,low95,high95,verdict
+Small hybrid,Fast hybrid,delay_ns,2.9,0.9,5.0,tie
+Small hybrid,Fast hybrid,mosfets,-4.4,-5.7,-3.2,lower
+Small hybrid,Fast hybrid,area_um2,-2.3,-3.8,-0.8,tie
+Small hybrid,Fast hybrid,mosfets_without_hold,-6.8,-7.4,-6.3,lower
+Small hybrid,Fast hybrid,area_without_hold,-5.2,-5.7,-4.8,lower
+Small hybrid,Sklansky,delay_ns,-0.8,-4.2,2.6,tie
+Small hybrid,Sklansky,mosfets,-19.7,-24.5,-14.8,lower
+Small hybrid,Sklansky,area_um2,-18.0,-24.4,-11.6,lower
+Small hybrid,Sklansky,mosfets_without_hold,-18.2,-19.0,-17.5,lower
+Small hybrid,Sklansky,area_without_hold,-15.5,-16.1,-14.9,lower
+Small hybrid,Han-Carlson,delay_ns,-2.1,-3.7,-0.4,tie
+Small hybrid,Han-Carlson,mosfets,-25.0,-28.6,-21.3,lower
+Small hybrid,Han-Carlson,area_um2,-22.0,-27.3,-16.7,lower
+Small hybrid,Han-Carlson,mosfets_without_hold,-21.7,-25.0,-18.4,lower
+Small hybrid,Han-Carlson,area_without_hold,-16.2,-18.7,-13.6,lower
+Small hybrid,Kogge-Stone,delay_ns,-2.8,-5.0,-0.6,tie
+Small hybrid,Kogge-Stone,mosfets,-29.4,-31.8,-26.9,lower
+Small hybrid,Kogge-Stone,area_um2,-27.8,-31.0,-24.6,lower
+Small hybrid,Kogge-Stone,mosfets_without_hold,-28.4,-29.1,-27.6,lower
+Small hybrid,Kogge-Stone,area_without_hold,-26.0,-26.5,-25.4,lower
+Small hybrid,Brent-Kung,delay_ns,-7.0,-8.3,-5.7,lower
+Small hybrid,Brent-Kung,mosfets,-13.1,-17.3,-9.0,lower
+Small hybrid,Brent-Kung,area_um2,-9.0,-14.8,-3.3,lower
+Small hybrid,Brent-Kung,mosfets_without_hold,-10.6,-11.8,-9.5,lower
+Small hybrid,Brent-Kung,area_without_hold,-4.0,-4.9,-3.2,lower
+Small hybrid,Ripple,delay_ns,-71.1,-74.2,-68.0,lower
+Small hybrid,Ripple,mosfets,-26.0,-28.4,-23.6,lower
+Small hybrid,Ripple,area_um2,-21.1,-23.1,-19.1,lower
+Small hybrid,Ripple,mosfets_without_hold,-20.6,-23.7,-17.6,lower
+Small hybrid,Ripple,area_without_hold,-10.8,-13.6,-8.1,lower
+Small hybrid,"Sklansky, shared XOR",delay_ns,2.4,0.0,4.8,tie
+Small hybrid,"Sklansky, shared XOR",mosfets,-8.3,-9.6,-7.1,lower
+Small hybrid,"Sklansky, shared XOR",area_um2,-7.3,-8.6,-5.9,lower
+Small hybrid,"Sklansky, shared XOR",mosfets_without_hold,-10.5,-11.5,-9.4,lower
+Small hybrid,"Sklansky, shared XOR",area_without_hold,-10.0,-10.8,-9.2,lower
+Small hybrid,"Sklansky, odd bits only",delay_ns,-2.1,-4.2,0.0,tie
+Small hybrid,"Sklansky, odd bits only",mosfets,-5.4,-6.5,-4.3,lower
+Small hybrid,"Sklansky, odd bits only",area_um2,-1.5,-2.9,-0.2,tie
+Small hybrid,"Sklansky, odd bits only",mosfets_without_hold,-7.5,-8.1,-6.8,lower
+Small hybrid,"Sklansky, odd bits only",area_without_hold,-3.7,-4.1,-3.2,lower
+Small hybrid,Lean fast,delay_ns,1.9,-0.8,4.6,tie
+Small hybrid,Lean fast,mosfets,-2.3,-3.9,-0.7,tie
+Small hybrid,Lean fast,area_um2,3.3,1.8,4.8,higher
+Small hybrid,Lean fast,mosfets_without_hold,-2.0,-4.1,0.2,tie
+Small hybrid,Lean fast,area_without_hold,5.3,3.6,6.9,higher
+Small hybrid,Lean A,delay_ns,-2.6,-4.6,-0.7,tie
+Small hybrid,Lean A,mosfets,0.5,-1.2,2.3,tie
+Small hybrid,Lean A,area_um2,6.8,5.2,8.4,higher
+Small hybrid,Lean A,mosfets_without_hold,1.3,-1.0,3.6,tie
+Small hybrid,Lean A,area_without_hold,9.6,7.9,11.3,higher
+Small hybrid,Lean B,delay_ns,-2.8,-5.7,0.1,tie
+Small hybrid,Lean B,mosfets,1.8,-0.1,3.6,tie
+Small hybrid,Lean B,area_um2,6.5,4.7,8.4,higher
+Small hybrid,Lean B,mosfets_without_hold,2.6,0.3,4.9,tie
+Small hybrid,Lean B,area_without_hold,9.1,7.3,10.9,higher
+Small hybrid,Lean C,delay_ns,-0.7,-2.6,1.2,tie
+Small hybrid,Lean C,mosfets,3.4,1.5,5.2,higher
+Small hybrid,Lean C,area_um2,8.3,6.5,10.0,higher
+Small hybrid,Lean C,mosfets_without_hold,4.0,2.1,5.9,higher
+Small hybrid,Lean C,area_without_hold,10.5,9.0,12.0,higher
+Small hybrid,Lean D,delay_ns,-1.5,-3.6,0.5,tie
+Small hybrid,Lean D,mosfets,1.5,-0.4,3.5,tie
+Small hybrid,Lean D,area_um2,6.2,4.2,8.2,higher
+Small hybrid,Lean D,mosfets_without_hold,2.2,0.4,4.1,tie
+Small hybrid,Lean D,area_without_hold,8.4,6.9,9.9,higher
+Small hybrid,Lean E,delay_ns,2.9,0.6,5.3,tie
+Small hybrid,Lean E,mosfets,-2.6,-4.7,-0.5,tie
+Small hybrid,Lean E,area_um2,3.3,0.8,5.7,higher
+Small hybrid,Lean E,mosfets_without_hold,-3.3,-4.8,-1.8,lower
+Small hybrid,Lean E,area_without_hold,3.7,2.6,4.8,higher
+Small hybrid,Lean F,delay_ns,-1.6,-4.0,0.8,tie
+Small hybrid,Lean F,mosfets,-7.9,-9.7,-6.1,lower
+Small hybrid,Lean F,area_um2,-3.4,-5.2,-1.6,lower
+Small hybrid,Lean F,mosfets_without_hold,-5.6,-7.3,-3.9,lower
+Small hybrid,Lean F,area_without_hold,1.4,0.1,2.7,tie
+Small hybrid,"Jump 2-6-14-8, a",delay_ns,2.2,0.7,3.7,tie
+Small hybrid,"Jump 2-6-14-8, a",mosfets,3.0,1.5,4.4,tie
+Small hybrid,"Jump 2-6-14-8, a",area_um2,5.3,3.7,7.0,higher
+Small hybrid,"Jump 2-6-14-8, a",mosfets_without_hold,6.2,5.3,7.2,higher
+Small hybrid,"Jump 2-6-14-8, a",area_without_hold,10.8,10.1,11.5,higher
+Small hybrid,"Jump 2-6-14-8, b",delay_ns,2.5,0.9,4.0,tie
+Small hybrid,"Jump 2-6-14-8, b",mosfets,4.5,1.5,7.4,higher
+Small hybrid,"Jump 2-6-14-8, b",area_um2,5.9,2.4,9.4,higher
+Small hybrid,"Jump 2-6-14-8, b",mosfets_without_hold,10.3,8.8,11.8,higher
+Small hybrid,"Jump 2-6-14-8, b",area_without_hold,14.8,13.7,15.9,higher
+Small hybrid,"Jump 2-6-10-12, a",delay_ns,2.0,0.1,3.9,tie
+Small hybrid,"Jump 2-6-10-12, a",mosfets,2.8,-0.0,5.6,tie
+Small hybrid,"Jump 2-6-10-12, a",area_um2,5.5,3.2,7.7,higher
+Small hybrid,"Jump 2-6-10-12, a",mosfets_without_hold,2.6,-0.6,5.7,tie
+Small hybrid,"Jump 2-6-10-12, a",area_without_hold,5.8,3.3,8.2,higher
+Small hybrid,"Jump 2-6-10-12, b",delay_ns,2.4,0.8,4.0,tie
+Small hybrid,"Jump 2-6-10-12, b",mosfets,-2.5,-3.8,-1.1,tie
+Small hybrid,"Jump 2-6-10-12, b",area_um2,2.0,0.5,3.6,tie
+Small hybrid,"Jump 2-6-10-12, b",mosfets_without_hold,-2.5,-3.7,-1.3,tie
+Small hybrid,"Jump 2-6-10-12, b",area_without_hold,3.1,2.0,4.2,higher
+Small hybrid,Lean small 1,delay_ns,-9.9,-12.5,-7.3,lower
+Small hybrid,Lean small 1,mosfets,-4.8,-10.0,0.3,tie
+Small hybrid,Lean small 1,area_um2,2.9,-0.9,6.7,tie
+Small hybrid,Lean small 1,mosfets_without_hold,-4.7,-11.2,1.9,tie
+Small hybrid,Lean small 1,area_without_hold,5.3,0.1,10.5,higher
+Small hybrid,Lean small 2,delay_ns,-10.8,-15.0,-6.6,lower
+Small hybrid,Lean small 2,mosfets,2.4,0.7,4.2,tie
+Small hybrid,Lean small 2,area_um2,8.3,6.7,10.0,higher
+Small hybrid,Lean small 2,mosfets_without_hold,5.0,3.0,7.0,higher
+Small hybrid,Lean small 2,area_without_hold,14.0,12.4,15.5,higher
+Small hybrid,Lean small 3,delay_ns,-18.0,-21.8,-14.3,lower
+Small hybrid,Lean small 3,mosfets,0.9,-3.6,5.4,tie
+Small hybrid,Lean small 3,area_um2,7.1,3.7,10.5,higher
+Small hybrid,Lean small 3,mosfets_without_hold,4.2,-1.4,9.8,tie
+Small hybrid,Lean small 3,area_without_hold,14.2,9.6,18.8,higher
+Small hybrid,Lean small 4,delay_ns,-25.8,-28.5,-23.0,lower
+Small hybrid,Lean small 4,mosfets,-3.7,-7.4,-0.0,lower
+Small hybrid,Lean small 4,area_um2,6.7,4.3,9.0,higher
+Small hybrid,Lean small 4,mosfets_without_hold,-5.7,-11.2,-0.1,lower
+Small hybrid,Lean small 4,area_without_hold,6.1,1.6,10.6,higher
+Small hybrid,Shared-bottom ripple,delay_ns,-71.2,-74.1,-68.4,lower
+Small hybrid,Shared-bottom ripple,mosfets,-15.8,-17.9,-13.6,lower
+Small hybrid,Shared-bottom ripple,area_um2,2.2,0.0,4.3,tie
+Small hybrid,Shared-bottom ripple,mosfets_without_hold,-25.4,-27.9,-22.8,lower
+Small hybrid,Shared-bottom ripple,area_without_hold,-12.2,-14.6,-9.8,lower
+Small hybrid,Sum-reuse ripple,delay_ns,-80.2,-81.8,-78.7,lower
+Small hybrid,Sum-reuse ripple,mosfets,33.0,29.0,37.1,higher
+Small hybrid,Sum-reuse ripple,area_um2,54.6,50.9,58.2,higher
+Small hybrid,Sum-reuse ripple,mosfets_without_hold,17.9,13.5,22.2,higher
+Small hybrid,Sum-reuse ripple,area_without_hold,32.4,28.6,36.2,higher
+Fast hybrid,Small hybrid,delay_ns,-2.8,-4.8,-0.9,tie
+Fast hybrid,Small hybrid,mosfets,4.6,3.3,5.9,higher
+Fast hybrid,Small hybrid,area_um2,2.3,0.8,3.9,tie
+Fast hybrid,Small hybrid,mosfets_without_hold,7.3,6.7,7.9,higher
+Fast hybrid,Small hybrid,area_without_hold,5.5,5.1,6.0,higher
+Fast hybrid,Sklansky,delay_ns,-3.6,-7.1,-0.2,lower
+Fast hybrid,Sklansky,mosfets,-16.0,-20.8,-11.1,lower
+Fast hybrid,Sklansky,area_um2,-16.1,-22.5,-9.7,lower
+Fast hybrid,Sklansky,mosfets_without_hold,-12.3,-12.9,-11.6,lower
+Fast hybrid,Sklansky,area_without_hold,-10.8,-11.4,-10.3,lower
+Fast hybrid,Han-Carlson,delay_ns,-4.8,-6.7,-3.0,lower
+Fast hybrid,Han-Carlson,mosfets,-21.5,-25.1,-17.9,lower
+Fast hybrid,Han-Carlson,area_um2,-20.2,-25.5,-14.9,lower
+Fast hybrid,Han-Carlson,mosfets_without_hold,-15.9,-19.2,-12.7,lower
+Fast hybrid,Han-Carlson,area_without_hold,-11.5,-14.0,-9.0,lower
+Fast hybrid,Kogge-Stone,delay_ns,-5.6,-7.9,-3.2,lower
+Fast hybrid,Kogge-Stone,mosfets,-26.1,-28.5,-23.7,lower
+Fast hybrid,Kogge-Stone,area_um2,-26.1,-29.3,-22.9,lower
+Fast hybrid,Kogge-Stone,mosfets_without_hold,-23.1,-23.8,-22.4,lower
+Fast hybrid,Kogge-Stone,area_without_hold,-21.9,-22.4,-21.4,lower
+Fast hybrid,Brent-Kung,delay_ns,-9.6,-11.2,-8.0,lower
+Fast hybrid,Brent-Kung,mosfets,-9.1,-13.3,-5.0,lower
+Fast hybrid,Brent-Kung,area_um2,-6.9,-12.6,-1.2,lower
+Fast hybrid,Brent-Kung,mosfets_without_hold,-4.1,-5.2,-3.0,lower
+Fast hybrid,Brent-Kung,area_without_hold,1.3,0.4,2.1,tie
+Fast hybrid,Ripple,delay_ns,-71.9,-75.0,-68.8,lower
+Fast hybrid,Ripple,mosfets,-22.6,-24.9,-20.2,lower
+Fast hybrid,Ripple,area_um2,-19.3,-21.2,-17.3,lower
+Fast hybrid,Ripple,mosfets_without_hold,-14.8,-17.9,-11.8,lower
+Fast hybrid,Ripple,area_without_hold,-5.9,-8.6,-3.2,lower
+Fast hybrid,"Sklansky, shared XOR",delay_ns,-0.5,-3.1,2.1,tie
+Fast hybrid,"Sklansky, shared XOR",mosfets,-4.1,-5.3,-3.0,lower
+Fast hybrid,"Sklansky, shared XOR",area_um2,-5.1,-6.3,-3.9,lower
+Fast hybrid,"Sklansky, shared XOR",mosfets_without_hold,-3.9,-4.9,-2.9,lower
+Fast hybrid,"Sklansky, shared XOR",area_without_hold,-5.0,-5.8,-4.3,lower
+Fast hybrid,"Sklansky, odd bits only",delay_ns,-4.9,-7.1,-2.6,lower
+Fast hybrid,"Sklansky, odd bits only",mosfets,-1.0,-1.9,-0.2,tie
+Fast hybrid,"Sklansky, odd bits only",area_um2,0.8,-0.3,1.8,tie
+Fast hybrid,"Sklansky, odd bits only",mosfets_without_hold,-0.7,-1.1,-0.2,tie
+Fast hybrid,"Sklansky, odd bits only",area_without_hold,1.7,1.4,2.0,tie
+Fast hybrid,Lean fast,delay_ns,-1.0,-3.9,1.8,tie
+Fast hybrid,Lean fast,mosfets,2.2,0.8,3.7,tie
+Fast hybrid,Lean fast,area_um2,5.7,4.4,7.0,higher
+Fast hybrid,Lean fast,mosfets_without_hold,5.2,3.1,7.4,higher
+Fast hybrid,Lean fast,area_without_hold,11.1,9.4,12.7,higher
+Fast hybrid,Lean A,delay_ns,-5.4,-7.5,-3.2,lower
+Fast hybrid,Lean A,mosfets,5.2,3.6,6.8,higher
+Fast hybrid,Lean A,area_um2,9.3,7.8,10.7,higher
+Fast hybrid,Lean A,mosfets_without_hold,8.7,6.5,11.0,higher
+Fast hybrid,Lean A,area_without_hold,15.7,14.0,17.4,higher
+Fast hybrid,Lean B,delay_ns,-5.6,-8.6,-2.6,lower
+Fast hybrid,Lean B,mosfets,6.4,4.7,8.2,higher
+Fast hybrid,Lean B,area_um2,9.0,7.3,10.7,higher
+Fast hybrid,Lean B,mosfets_without_hold,10.1,7.8,12.4,higher
+Fast hybrid,Lean B,area_without_hold,15.1,13.3,16.9,higher
+Fast hybrid,Lean C,delay_ns,-3.6,-5.7,-1.4,lower
+Fast hybrid,Lean C,mosfets,8.1,6.4,9.9,higher
+Fast hybrid,Lean C,area_um2,10.8,9.2,12.4,higher
+Fast hybrid,Lean C,mosfets_without_hold,11.6,9.7,13.4,higher
+Fast hybrid,Lean C,area_without_hold,16.6,15.1,18.1,higher
+Fast hybrid,Lean D,delay_ns,-4.3,-6.6,-2.1,lower
+Fast hybrid,Lean D,mosfets,6.2,4.3,8.1,higher
+Fast hybrid,Lean D,area_um2,8.6,6.7,10.5,higher
+Fast hybrid,Lean D,mosfets_without_hold,9.7,7.9,11.5,higher
+Fast hybrid,Lean D,area_without_hold,14.4,13.0,15.8,higher
+Fast hybrid,Lean E,delay_ns,0.0,-2.5,2.6,tie
+Fast hybrid,Lean E,mosfets,1.8,-0.2,3.9,tie
+Fast hybrid,Lean E,area_um2,5.7,3.3,8.1,higher
+Fast hybrid,Lean E,mosfets_without_hold,3.8,2.3,5.2,higher
+Fast hybrid,Lean E,area_without_hold,9.5,8.4,10.5,higher
+Fast hybrid,Lean F,delay_ns,-4.4,-7.0,-1.9,lower
+Fast hybrid,Lean F,mosfets,-3.7,-5.4,-1.9,lower
+Fast hybrid,Lean F,area_um2,-1.1,-2.9,0.6,tie
+Fast hybrid,Lean F,mosfets_without_hold,1.3,-0.4,3.0,tie
+Fast hybrid,Lean F,area_without_hold,7.0,5.7,8.2,higher
+Fast hybrid,"Jump 2-6-14-8, a",delay_ns,-0.7,-2.5,1.1,tie
+Fast hybrid,"Jump 2-6-14-8, a",mosfets,7.7,6.4,9.0,higher
+Fast hybrid,"Jump 2-6-14-8, a",area_um2,7.8,6.3,9.3,higher
+Fast hybrid,"Jump 2-6-14-8, a",mosfets_without_hold,14.0,13.3,14.8,higher
+Fast hybrid,"Jump 2-6-14-8, a",area_without_hold,16.9,16.3,17.5,higher
+Fast hybrid,"Jump 2-6-14-8, b",delay_ns,-0.5,-2.3,1.4,tie
+Fast hybrid,"Jump 2-6-14-8, b",mosfets,9.3,6.4,12.2,higher
+Fast hybrid,"Jump 2-6-14-8, b",area_um2,8.4,4.9,11.8,higher
+Fast hybrid,"Jump 2-6-14-8, b",mosfets_without_hold,18.4,17.0,19.9,higher
+Fast hybrid,"Jump 2-6-14-8, b",area_without_hold,21.2,20.1,22.2,higher
+Fast hybrid,"Jump 2-6-10-12, a",delay_ns,-0.9,-3.0,1.2,tie
+Fast hybrid,"Jump 2-6-10-12, a",mosfets,7.5,4.8,10.3,higher
+Fast hybrid,"Jump 2-6-10-12, a",area_um2,7.9,5.7,10.1,higher
+Fast hybrid,"Jump 2-6-10-12, a",mosfets_without_hold,10.1,6.9,13.3,higher
+Fast hybrid,"Jump 2-6-10-12, a",area_without_hold,11.6,9.2,14.1,higher
+Fast hybrid,"Jump 2-6-10-12, b",delay_ns,-0.5,-2.4,1.4,tie
+Fast hybrid,"Jump 2-6-10-12, b",mosfets,2.0,0.8,3.2,tie
+Fast hybrid,"Jump 2-6-10-12, b",area_um2,4.4,3.1,5.8,higher
+Fast hybrid,"Jump 2-6-10-12, b",mosfets_without_hold,4.6,3.5,5.8,higher
+Fast hybrid,"Jump 2-6-10-12, b",area_without_hold,8.8,7.7,9.9,higher
+Fast hybrid,Lean small 1,delay_ns,-12.5,-15.2,-9.7,lower
+Fast hybrid,Lean small 1,mosfets,-0.4,-5.6,4.7,tie
+Fast hybrid,Lean small 1,area_um2,5.3,1.6,9.1,higher
+Fast hybrid,Lean small 1,mosfets_without_hold,2.3,-4.2,8.8,tie
+Fast hybrid,Lean small 1,area_without_hold,11.1,5.9,16.3,higher
+Fast hybrid,Lean small 2,delay_ns,-13.3,-17.6,-9.1,lower
+Fast hybrid,Lean small 2,mosfets,7.2,5.6,8.8,higher
+Fast hybrid,Lean small 2,area_um2,10.8,9.4,12.3,higher
+Fast hybrid,Lean small 2,mosfets_without_hold,12.7,10.8,14.7,higher
+Fast hybrid,Lean small 2,area_without_hold,20.3,18.7,21.8,higher
+Fast hybrid,Lean small 3,delay_ns,-20.4,-24.2,-16.6,lower
+Fast hybrid,Lean small 3,mosfets,5.5,1.1,10.0,higher
+Fast hybrid,Lean small 3,area_um2,9.6,6.3,13.0,higher
+Fast hybrid,Lean small 3,mosfets_without_hold,11.8,6.3,17.4,higher
+Fast hybrid,Lean small 3,area_without_hold,20.5,16.0,25.1,higher
+Fast hybrid,Lean small 4,delay_ns,-27.9,-30.7,-25.0,lower
+Fast hybrid,Lean small 4,mosfets,0.7,-2.9,4.4,tie
+Fast hybrid,Lean small 4,area_um2,9.2,6.9,11.4,higher
+Fast hybrid,Lean small 4,mosfets_without_hold,1.3,-4.2,6.8,tie
+Fast hybrid,Lean small 4,area_without_hold,12.0,7.5,16.5,higher
+Fast hybrid,Shared-bottom ripple,delay_ns,-72.1,-74.9,-69.2,lower
+Fast hybrid,Shared-bottom ripple,mosfets,-11.9,-14.0,-9.7,lower
+Fast hybrid,Shared-bottom ripple,area_um2,4.5,2.5,6.6,higher
+Fast hybrid,Shared-bottom ripple,mosfets_without_hold,-19.9,-22.4,-17.4,lower
+Fast hybrid,Shared-bottom ripple,area_without_hold,-7.4,-9.7,-5.0,lower
+Fast hybrid,Sum-reuse ripple,delay_ns,-80.8,-82.3,-79.2,lower
+Fast hybrid,Sum-reuse ripple,mosfets,39.2,35.2,43.2,higher
+Fast hybrid,Sum-reuse ripple,area_um2,58.2,54.6,61.7,higher
+Fast hybrid,Sum-reuse ripple,mosfets_without_hold,26.5,22.2,30.9,higher
+Fast hybrid,Sum-reuse ripple,area_without_hold,39.7,35.9,43.6,higher
+Sklansky,Small hybrid,delay_ns,0.8,-2.6,4.2,tie
+Sklansky,Small hybrid,mosfets,24.5,18.4,30.5,higher
+Sklansky,Small hybrid,area_um2,21.9,14.1,29.8,higher
+Sklansky,Small hybrid,mosfets_without_hold,22.3,21.4,23.3,higher
+Sklansky,Small hybrid,area_without_hold,18.4,17.7,19.1,higher
+Sklansky,Fast hybrid,delay_ns,3.8,0.2,7.3,higher
+Sklansky,Fast hybrid,mosfets,19.0,13.2,24.7,higher
+Sklansky,Fast hybrid,area_um2,19.2,11.5,26.8,higher
+Sklansky,Fast hybrid,mosfets_without_hold,14.0,13.2,14.8,higher
+Sklansky,Fast hybrid,area_without_hold,12.1,11.5,12.8,higher
+Sklansky,Han-Carlson,delay_ns,-1.3,-4.6,2.0,tie
+Sklansky,Han-Carlson,mosfets,-6.6,-11.9,-1.3,lower
+Sklansky,Han-Carlson,area_um2,-4.9,-12.2,2.4,tie
+Sklansky,Han-Carlson,mosfets_without_hold,-4.2,-7.5,-0.9,lower
+Sklansky,Han-Carlson,area_without_hold,-0.8,-3.3,1.7,tie
+Sklansky,Kogge-Stone,delay_ns,-2.0,-5.5,1.5,tie
+Sklansky,Kogge-Stone,mosfets,-12.1,-16.6,-7.5,lower
+Sklansky,Kogge-Stone,area_um2,-11.9,-18.0,-5.9,lower
+Sklansky,Kogge-Stone,mosfets_without_hold,-12.4,-13.2,-11.6,lower
+Sklansky,Kogge-Stone,area_without_hold,-12.4,-13.0,-11.8,lower
+Sklansky,Brent-Kung,delay_ns,-6.2,-9.3,-3.2,lower
+Sklansky,Brent-Kung,mosfets,8.1,2.0,14.2,higher
+Sklansky,Brent-Kung,area_um2,10.9,2.6,19.3,higher
+Sklansky,Brent-Kung,mosfets_without_hold,9.3,8.1,10.5,higher
+Sklansky,Brent-Kung,area_without_hold,13.6,12.6,14.5,higher
+Sklansky,Ripple,delay_ns,-70.9,-74.0,-67.8,lower
+Sklansky,Ripple,mosfets,-7.9,-12.6,-3.2,lower
+Sklansky,Ripple,area_um2,-3.8,-10.0,2.5,tie
+Sklansky,Ripple,mosfets_without_hold,-2.9,-6.0,0.2,tie
+Sklansky,Ripple,area_without_hold,5.5,2.8,8.3,higher
+Sklansky,"Sklansky, shared XOR",delay_ns,3.3,-0.5,7.0,tie
+Sklansky,"Sklansky, shared XOR",mosfets,14.1,8.6,19.6,higher
+Sklansky,"Sklansky, shared XOR",area_um2,13.1,5.8,20.4,higher
+Sklansky,"Sklansky, shared XOR",mosfets_without_hold,9.5,8.3,10.6,higher
+Sklansky,"Sklansky, shared XOR",area_without_hold,6.5,5.6,7.4,higher
+Sklansky,"Sklansky, odd bits only",delay_ns,-1.3,-4.8,2.2,tie
+Sklansky,"Sklansky, odd bits only",mosfets,17.7,12.1,23.4,higher
+Sklansky,"Sklansky, odd bits only",area_um2,20.1,12.4,27.8,higher
+Sklansky,"Sklansky, odd bits only",mosfets_without_hold,13.2,12.4,14.0,higher
+Sklansky,"Sklansky, odd bits only",area_without_hold,14.0,13.4,14.7,higher
+Sklansky,Lean fast,delay_ns,2.7,-1.2,6.6,tie
+Sklansky,Lean fast,mosfets,21.6,15.7,27.5,higher
+Sklansky,Lean fast,area_um2,25.9,17.9,34.0,higher
+Sklansky,Lean fast,mosfets_without_hold,19.9,17.7,22.1,higher
+Sklansky,Lean fast,area_without_hold,24.6,22.9,26.3,higher
+Sklansky,Lean A,delay_ns,-1.8,-5.2,1.6,tie
+Sklansky,Lean A,mosfets,25.1,19.1,31.2,higher
+Sklansky,Lean A,area_um2,30.2,21.8,38.6,higher
+Sklansky,Lean A,mosfets_without_hold,23.9,21.6,26.2,higher
+Sklansky,Lean A,area_without_hold,29.7,28.0,31.5,higher
+Sklansky,Lean B,delay_ns,-2.0,-5.9,1.9,tie
+Sklansky,Lean B,mosfets,26.6,20.5,32.8,higher
+Sklansky,Lean B,area_um2,29.9,21.5,38.3,higher
+Sklansky,Lean B,mosfets_without_hold,25.5,23.1,27.9,higher
+Sklansky,Lean B,area_without_hold,29.1,27.2,30.9,higher
+Sklansky,Lean C,delay_ns,0.1,-3.4,3.5,tie
+Sklansky,Lean C,mosfets,28.6,22.4,34.9,higher
+Sklansky,Lean C,area_um2,32.0,23.5,40.5,higher
+Sklansky,Lean C,mosfets_without_hold,27.2,25.2,29.1,higher
+Sklansky,Lean C,area_without_hold,30.8,29.2,32.3,higher
+Sklansky,Lean D,delay_ns,-0.7,-4.2,2.7,tie
+Sklansky,Lean D,mosfets,26.4,20.2,32.6,higher
+Sklansky,Lean D,area_um2,29.5,21.1,37.8,higher
+Sklansky,Lean D,mosfets_without_hold,25.0,23.1,26.9,higher
+Sklansky,Lean D,area_without_hold,28.3,26.8,29.8,higher
+Sklansky,Lean E,delay_ns,3.8,0.1,7.5,higher
+Sklansky,Lean E,mosfets,21.2,15.2,27.1,higher
+Sklansky,Lean E,area_um2,25.9,17.8,34.1,higher
+Sklansky,Lean E,mosfets_without_hold,18.2,16.7,19.8,higher
+Sklansky,Lean E,area_without_hold,22.8,21.6,23.9,higher
+Sklansky,Lean F,delay_ns,-0.8,-4.4,2.8,tie
+Sklansky,Lean F,mosfets,14.6,9.0,20.2,higher
+Sklansky,Lean F,area_um2,17.8,10.2,25.4,higher
+Sklansky,Lean F,mosfets_without_hold,15.5,13.7,17.2,higher
+Sklansky,Lean F,area_without_hold,20.0,18.7,21.3,higher
+Sklansky,"Jump 2-6-14-8, a",delay_ns,3.0,-0.4,6.4,tie
+Sklansky,"Jump 2-6-14-8, a",mosfets,28.2,22.0,34.4,higher
+Sklansky,"Jump 2-6-14-8, a",area_um2,28.5,20.2,36.7,higher
+Sklansky,"Jump 2-6-14-8, a",mosfets_without_hold,30.0,28.9,31.0,higher
+Sklansky,"Jump 2-6-14-8, a",area_without_hold,31.1,30.3,32.0,higher
+Sklansky,"Jump 2-6-14-8, b",delay_ns,3.3,-0.1,6.7,tie
+Sklansky,"Jump 2-6-14-8, b",mosfets,30.0,23.5,36.5,higher
+Sklansky,"Jump 2-6-14-8, b",area_um2,29.1,20.6,37.6,higher
+Sklansky,"Jump 2-6-14-8, b",mosfets_without_hold,34.9,33.4,36.5,higher
+Sklansky,"Jump 2-6-14-8, b",area_without_hold,35.9,34.7,37.1,higher
+Sklansky,"Jump 2-6-10-12, a",delay_ns,2.9,-0.7,6.4,tie
+Sklansky,"Jump 2-6-10-12, a",mosfets,27.9,21.5,34.3,higher
+Sklansky,"Jump 2-6-10-12, a",area_um2,28.6,20.3,36.9,higher
+Sklansky,"Jump 2-6-10-12, a",mosfets_without_hold,25.4,22.2,28.7,higher
+Sklansky,"Jump 2-6-10-12, a",area_without_hold,25.2,22.8,27.6,higher
+Sklansky,"Jump 2-6-10-12, b",delay_ns,3.2,-0.2,6.7,tie
+Sklansky,"Jump 2-6-10-12, b",mosfets,21.4,15.5,27.3,higher
+Sklansky,"Jump 2-6-10-12, b",area_um2,24.4,16.4,32.4,higher
+Sklansky,"Jump 2-6-10-12, b",mosfets_without_hold,19.2,17.9,20.5,higher
+Sklansky,"Jump 2-6-10-12, b",area_without_hold,22.0,20.9,23.2,higher
+Sklansky,Lean small 1,delay_ns,-9.2,-12.7,-5.6,lower
+Sklansky,Lean small 1,mosfets,18.5,11.5,25.4,higher
+Sklansky,Lean small 1,area_um2,25.5,17.1,33.9,higher
+Sklansky,Lean small 1,mosfets_without_hold,16.6,10.1,23.1,higher
+Sklansky,Lean small 1,area_without_hold,24.6,19.4,29.8,higher
+Sklansky,Lean small 2,delay_ns,-10.0,-14.7,-5.4,lower
+Sklansky,Lean small 2,mosfets,27.5,21.3,33.7,higher
+Sklansky,Lean small 2,area_um2,32.1,23.6,40.6,higher
+Sklansky,Lean small 2,mosfets_without_hold,28.5,26.4,30.5,higher
+Sklansky,Lean small 2,area_without_hold,34.9,33.3,36.5,higher
+Sklansky,Lean small 3,delay_ns,-17.4,-21.6,-13.2,lower
+Sklansky,Lean small 3,mosfets,25.6,18.7,32.4,higher
+Sklansky,Lean small 3,area_um2,30.7,22.1,39.3,higher
+Sklansky,Lean small 3,mosfets_without_hold,27.5,21.9,33.1,higher
+Sklansky,Lean small 3,area_without_hold,35.2,30.6,39.7,higher
+Sklansky,Lean small 4,delay_ns,-25.2,-28.5,-21.8,lower
+Sklansky,Lean small 4,mosfets,19.9,13.5,26.2,higher
+Sklansky,Lean small 4,area_um2,30.1,21.7,38.5,higher
+Sklansky,Lean small 4,mosfets_without_hold,15.4,9.9,20.9,higher
+Sklansky,Lean small 4,area_without_hold,25.6,21.1,30.1,higher
+Sklansky,Shared-bottom ripple,delay_ns,-71.0,-73.9,-68.1,lower
+Sklansky,Shared-bottom ripple,mosfets,4.9,-0.4,10.1,tie
+Sklansky,Shared-bottom ripple,area_um2,24.6,16.5,32.6,higher
+Sklansky,Shared-bottom ripple,mosfets_without_hold,-8.7,-11.2,-6.2,lower
+Sklansky,Shared-bottom ripple,area_without_hold,3.9,1.5,6.3,higher
+Sklansky,Sum-reuse ripple,delay_ns,-80.1,-81.6,-78.5,lower
+Sklansky,Sum-reuse ripple,mosfets,65.6,57.2,74.0,higher
+Sklansky,Sum-reuse ripple,area_um2,88.5,76.3,100.7,higher
+Sklansky,Sum-reuse ripple,mosfets_without_hold,44.2,39.8,48.5,higher
+Sklansky,Sum-reuse ripple,area_without_hold,56.7,52.9,60.6,higher
+Han-Carlson,Small hybrid,delay_ns,2.1,0.5,3.8,tie
+Han-Carlson,Small hybrid,mosfets,33.3,28.4,38.1,higher
+Han-Carlson,Small hybrid,area_um2,28.2,21.4,35.0,higher
+Han-Carlson,Small hybrid,mosfets_without_hold,27.7,23.5,31.9,higher
+Han-Carlson,Small hybrid,area_without_hold,19.3,16.3,22.3,higher
+Han-Carlson,Fast hybrid,delay_ns,5.1,3.1,7.1,higher
+Han-Carlson,Fast hybrid,mosfets,27.4,22.8,32.0,higher
+Han-Carlson,Fast hybrid,area_um2,25.3,18.7,31.9,higher
+Han-Carlson,Fast hybrid,mosfets_without_hold,19.0,15.1,22.9,higher
+Han-Carlson,Fast hybrid,area_without_hold,13.0,10.2,15.9,higher
+Han-Carlson,Sklansky,delay_ns,1.3,-2.1,4.6,tie
+Han-Carlson,Sklansky,mosfets,7.1,1.4,12.7,higher
+Han-Carlson,Sklansky,area_um2,5.2,-2.5,12.9,tie
+Han-Carlson,Sklansky,mosfets_without_hold,4.4,1.0,7.8,higher
+Han-Carlson,Sklansky,area_without_hold,0.8,-1.8,3.3,tie
+Han-Carlson,Kogge-Stone,delay_ns,-0.8,-2.9,1.4,tie
+Han-Carlson,Kogge-Stone,mosfets,-5.8,-9.7,-2.0,lower
+Han-Carlson,Kogge-Stone,area_um2,-7.4,-12.7,-2.0,lower
+Han-Carlson,Kogge-Stone,mosfets_without_hold,-8.6,-11.6,-5.6,lower
+Han-Carlson,Kogge-Stone,area_without_hold,-11.7,-13.9,-9.5,lower
+Han-Carlson,Brent-Kung,delay_ns,-5.0,-6.2,-3.8,lower
+Han-Carlson,Brent-Kung,mosfets,15.8,10.4,21.1,higher
+Han-Carlson,Brent-Kung,area_um2,16.7,9.1,24.3,higher
+Han-Carlson,Brent-Kung,mosfets_without_hold,14.1,10.3,17.9,higher
+Han-Carlson,Brent-Kung,area_without_hold,14.5,11.6,17.4,higher
+Han-Carlson,Ripple,delay_ns,-70.5,-73.6,-67.4,lower
+Han-Carlson,Ripple,mosfets,-1.4,-5.3,2.6,tie
+Han-Carlson,Ripple,area_um2,1.2,-4.3,6.6,tie
+Han-Carlson,Ripple,mosfets_without_hold,1.3,-2.8,5.4,tie
+Han-Carlson,Ripple,area_without_hold,6.4,2.9,9.8,higher
+Han-Carlson,"Sklansky, shared XOR",delay_ns,4.6,2.2,7.0,higher
+Han-Carlson,"Sklansky, shared XOR",mosfets,22.2,17.7,26.6,higher
+Han-Carlson,"Sklansky, shared XOR",area_um2,18.9,12.6,25.2,higher
+Han-Carlson,"Sklansky, shared XOR",mosfets_without_hold,14.3,10.5,18.1,higher
+Han-Carlson,"Sklansky, shared XOR",area_without_hold,7.3,4.6,10.1,higher
+Han-Carlson,"Sklansky, odd bits only",delay_ns,-0.0,-2.1,2.0,tie
+Han-Carlson,"Sklansky, odd bits only",mosfets,26.1,21.5,30.6,higher
+Han-Carlson,"Sklansky, odd bits only",area_um2,26.2,19.6,32.9,higher
+Han-Carlson,"Sklansky, odd bits only",mosfets_without_hold,18.2,14.3,22.0,higher
+Han-Carlson,"Sklansky, odd bits only",area_without_hold,14.9,12.0,17.8,higher
+Han-Carlson,Lean fast,delay_ns,4.0,1.3,6.7,higher
+Han-Carlson,Lean fast,mosfets,30.2,25.4,35.0,higher
+Han-Carlson,Lean fast,area_um2,32.4,25.4,39.4,higher
+Han-Carlson,Lean fast,mosfets_without_hold,25.2,20.9,29.5,higher
+Han-Carlson,Lean fast,area_without_hold,25.6,22.2,28.9,higher
+Han-Carlson,Lean A,delay_ns,-0.6,-2.5,1.4,tie
+Han-Carlson,Lean A,mosfets,34.0,29.1,38.9,higher
+Han-Carlson,Lean A,area_um2,36.9,29.7,44.1,higher
+Han-Carlson,Lean A,mosfets_without_hold,29.3,24.9,33.8,higher
+Han-Carlson,Lean A,area_without_hold,30.8,27.3,34.2,higher
+Han-Carlson,Lean B,delay_ns,-0.7,-3.6,2.1,tie
+Han-Carlson,Lean B,mosfets,35.6,30.6,40.6,higher
+Han-Carlson,Lean B,area_um2,36.6,29.4,43.8,higher
+Han-Carlson,Lean B,mosfets_without_hold,31.0,26.5,35.6,higher
+Han-Carlson,Lean B,area_without_hold,30.1,26.6,33.6,higher
+Han-Carlson,Lean C,delay_ns,1.3,-0.5,3.2,tie
+Han-Carlson,Lean C,mosfets,37.7,32.7,42.8,higher
+Han-Carlson,Lean C,area_um2,38.8,31.5,46.2,higher
+Han-Carlson,Lean C,mosfets_without_hold,32.7,28.3,37.2,higher
+Han-Carlson,Lean C,area_without_hold,31.8,28.4,35.2,higher
+Han-Carlson,Lean D,delay_ns,0.5,-1.5,2.6,tie
+Han-Carlson,Lean D,mosfets,35.3,30.3,40.3,higher
+Han-Carlson,Lean D,area_um2,36.1,28.9,43.4,higher
+Han-Carlson,Lean D,mosfets_without_hold,30.5,26.1,34.9,higher
+Han-Carlson,Lean D,area_without_hold,29.3,25.9,32.7,higher
+Han-Carlson,Lean E,delay_ns,5.1,2.8,7.5,higher
+Han-Carlson,Lean E,mosfets,29.8,24.9,34.6,higher
+Han-Carlson,Lean E,area_um2,32.4,25.3,39.5,higher
+Han-Carlson,Lean E,mosfets_without_hold,23.4,19.3,27.6,higher
+Han-Carlson,Lean E,area_without_hold,23.7,20.6,26.9,higher
+Han-Carlson,Lean F,delay_ns,0.5,-1.9,2.8,tie
+Han-Carlson,Lean F,mosfets,22.7,18.2,27.3,higher
+Han-Carlson,Lean F,area_um2,23.9,17.3,30.4,higher
+Han-Carlson,Lean F,mosfets_without_hold,20.5,16.5,24.6,higher
+Han-Carlson,Lean F,area_without_hold,20.9,17.8,24.1,higher
+Han-Carlson,"Jump 2-6-14-8, a",delay_ns,4.4,2.9,5.8,higher
+Han-Carlson,"Jump 2-6-14-8, a",mosfets,37.2,32.2,42.2,higher
+Han-Carlson,"Jump 2-6-14-8, a",area_um2,35.1,27.9,42.2,higher
+Han-Carlson,"Jump 2-6-14-8, a",mosfets_without_hold,35.7,31.2,40.1,higher
+Han-Carlson,"Jump 2-6-14-8, a",area_without_hold,32.2,28.8,35.5,higher
+Han-Carlson,"Jump 2-6-14-8, b",delay_ns,4.6,3.1,6.1,higher
+Han-Carlson,"Jump 2-6-14-8, b",mosfets,39.2,33.8,44.6,higher
+Han-Carlson,"Jump 2-6-14-8, b",area_um2,35.8,28.3,43.2,higher
+Han-Carlson,"Jump 2-6-14-8, b",mosfets_without_hold,40.9,36.2,45.5,higher
+Han-Carlson,"Jump 2-6-14-8, b",area_without_hold,37.0,33.5,40.5,higher
+Han-Carlson,"Jump 2-6-10-12, a",delay_ns,4.2,2.3,6.0,higher
+Han-Carlson,"Jump 2-6-10-12, a",mosfets,37.0,31.7,42.3,higher
+Han-Carlson,"Jump 2-6-10-12, a",area_um2,35.2,28.0,42.4,higher
+Han-Carlson,"Jump 2-6-10-12, a",mosfets_without_hold,30.9,26.1,35.8,higher
+Han-Carlson,"Jump 2-6-10-12, a",area_without_hold,26.2,22.5,29.8,higher
+Han-Carlson,"Jump 2-6-10-12, b",delay_ns,4.6,3.0,6.1,higher
+Han-Carlson,"Jump 2-6-10-12, b",mosfets,30.0,25.2,34.7,higher
+Han-Carlson,"Jump 2-6-10-12, b",area_um2,30.8,23.9,37.7,higher
+Han-Carlson,"Jump 2-6-10-12, b",mosfets_without_hold,24.5,20.3,28.6,higher
+Han-Carlson,"Jump 2-6-10-12, b",area_without_hold,23.0,19.8,26.1,higher
+Han-Carlson,Lean small 1,delay_ns,-8.0,-10.6,-5.4,lower
+Han-Carlson,Lean small 1,mosfets,26.8,20.6,33.1,higher
+Han-Carlson,Lean small 1,area_um2,32.0,24.6,39.3,higher
+Han-Carlson,Lean small 1,mosfets_without_hold,21.8,14.7,28.8,higher
+Han-Carlson,Lean small 1,area_without_hold,25.6,20.0,31.2,higher
+Han-Carlson,Lean small 2,delay_ns,-8.9,-13.1,-4.7,lower
+Han-Carlson,Lean small 2,mosfets,36.5,31.5,41.5,higher
+Han-Carlson,Lean small 2,area_um2,38.9,31.5,46.2,higher
+Han-Carlson,Lean small 2,mosfets_without_hold,34.1,29.6,38.6,higher
+Han-Carlson,Lean small 2,area_without_hold,36.0,32.4,39.5,higher
+Han-Carlson,Lean small 3,delay_ns,-16.3,-20.1,-12.5,lower
+Han-Carlson,Lean small 3,mosfets,34.5,28.5,40.4,higher
+Han-Carlson,Lean small 3,area_um2,37.4,29.9,44.9,higher
+Han-Carlson,Lean small 3,mosfets_without_hold,33.1,26.6,39.5,higher
+Han-Carlson,Lean small 3,area_without_hold,36.2,31.0,41.4,higher
+Han-Carlson,Lean small 4,delay_ns,-24.2,-27.0,-21.4,lower
+Han-Carlson,Lean small 4,mosfets,28.3,22.9,33.7,higher
+Han-Carlson,Lean small 4,area_um2,36.8,29.5,44.1,higher
+Han-Carlson,Lean small 4,mosfets_without_hold,20.5,14.3,26.7,higher
+Han-Carlson,Lean small 4,area_without_hold,26.6,21.5,31.6,higher
+Han-Carlson,Shared-bottom ripple,delay_ns,-70.6,-73.5,-67.8,lower
+Han-Carlson,Shared-bottom ripple,mosfets,12.3,8.0,16.6,higher
+Han-Carlson,Shared-bottom ripple,area_um2,31.0,24.0,38.0,higher
+Han-Carlson,Shared-bottom ripple,mosfets_without_hold,-4.7,-8.3,-1.0,lower
+Han-Carlson,Shared-bottom ripple,area_without_hold,4.7,1.5,7.9,higher
+Han-Carlson,Sum-reuse ripple,delay_ns,-79.8,-81.3,-78.2,lower
+Han-Carlson,Sum-reuse ripple,mosfets,77.3,70.3,84.3,higher
+Han-Carlson,Sum-reuse ripple,area_um2,98.2,87.6,108.8,higher
+Han-Carlson,Sum-reuse ripple,mosfets_without_hold,50.5,44.5,56.5,higher
+Han-Carlson,Sum-reuse ripple,area_without_hold,58.0,53.0,63.0,higher
+Kogge-Stone,Small hybrid,delay_ns,2.9,0.7,5.2,tie
+Kogge-Stone,Small hybrid,mosfets,41.5,38.1,45.0,higher
+Kogge-Stone,Small hybrid,area_um2,38.5,34.1,42.9,higher
+Kogge-Stone,Small hybrid,mosfets_without_hold,39.6,38.6,40.7,higher
+Kogge-Stone,Small hybrid,area_without_hold,35.1,34.4,35.8,higher
+Kogge-Stone,Fast hybrid,delay_ns,5.9,3.4,8.4,higher
+Kogge-Stone,Fast hybrid,mosfets,35.3,32.0,38.6,higher
+Kogge-Stone,Fast hybrid,area_um2,35.3,31.0,39.6,higher
+Kogge-Stone,Fast hybrid,mosfets_without_hold,30.1,29.2,31.0,higher
+Kogge-Stone,Fast hybrid,area_without_hold,28.0,27.4,28.6,higher
+Kogge-Stone,Sklansky,delay_ns,2.1,-1.5,5.6,tie
+Kogge-Stone,Sklansky,mosfets,13.7,8.6,18.9,higher
+Kogge-Stone,Sklansky,area_um2,13.5,6.7,20.4,higher
+Kogge-Stone,Sklansky,mosfets_without_hold,14.2,13.2,15.1,higher
+Kogge-Stone,Sklansky,area_without_hold,14.1,13.4,14.8,higher
+Kogge-Stone,Han-Carlson,delay_ns,0.8,-1.4,2.9,tie
+Kogge-Stone,Han-Carlson,mosfets,6.2,2.1,10.3,higher
+Kogge-Stone,Han-Carlson,area_um2,8.0,2.2,13.8,higher
+Kogge-Stone,Han-Carlson,mosfets_without_hold,9.4,6.1,12.7,higher
+Kogge-Stone,Han-Carlson,area_without_hold,13.2,10.7,15.8,higher
+Kogge-Stone,Brent-Kung,delay_ns,-4.3,-6.2,-2.4,lower
+Kogge-Stone,Brent-Kung,mosfets,23.0,18.3,27.6,higher
+Kogge-Stone,Brent-Kung,area_um2,26.0,19.6,32.4,higher
+Kogge-Stone,Brent-Kung,mosfets_without_hold,24.8,23.5,26.1,higher
+Kogge-Stone,Brent-Kung,area_without_hold,29.6,28.7,30.6,higher
+Kogge-Stone,Ripple,delay_ns,-70.3,-73.4,-67.2,lower
+Kogge-Stone,Ripple,mosfets,4.8,1.6,7.9,higher
+Kogge-Stone,Ripple,area_um2,9.2,5.6,12.9,higher
+Kogge-Stone,Ripple,mosfets_without_hold,10.8,7.7,13.9,higher
+Kogge-Stone,Ripple,area_without_hold,20.4,17.7,23.2,higher
+Kogge-Stone,"Sklansky, shared XOR",delay_ns,5.4,2.6,8.2,higher
+Kogge-Stone,"Sklansky, shared XOR",mosfets,29.7,26.6,32.9,higher
+Kogge-Stone,"Sklansky, shared XOR",area_um2,28.4,24.3,32.5,higher
+Kogge-Stone,"Sklansky, shared XOR",mosfets_without_hold,25.0,23.8,26.2,higher
+Kogge-Stone,"Sklansky, shared XOR",area_without_hold,21.6,20.7,22.4,higher
+Kogge-Stone,"Sklansky, odd bits only",delay_ns,0.8,-1.7,3.2,tie
+Kogge-Stone,"Sklansky, odd bits only",mosfets,33.9,30.7,37.1,higher
+Kogge-Stone,"Sklansky, odd bits only",area_um2,36.3,32.0,40.6,higher
+Kogge-Stone,"Sklansky, odd bits only",mosfets_without_hold,29.2,28.3,30.2,higher
+Kogge-Stone,"Sklansky, odd bits only",area_without_hold,30.1,29.5,30.8,higher
+Kogge-Stone,Lean fast,delay_ns,4.8,1.8,7.8,higher
+Kogge-Stone,Lean fast,mosfets,38.3,34.9,41.7,higher
+Kogge-Stone,Lean fast,area_um2,43.0,38.5,47.5,higher
+Kogge-Stone,Lean fast,mosfets_without_hold,36.9,34.7,39.1,higher
+Kogge-Stone,Lean fast,area_without_hold,42.2,40.5,43.9,higher
+Kogge-Stone,Lean A,delay_ns,0.2,-2.2,2.6,tie
+Kogge-Stone,Lean A,mosfets,42.3,38.8,45.9,higher
+Kogge-Stone,Lean A,area_um2,47.8,43.2,52.5,higher
+Kogge-Stone,Lean A,mosfets_without_hold,41.5,39.1,43.8,higher
+Kogge-Stone,Lean A,area_without_hold,48.1,46.3,49.8,higher
+Kogge-Stone,Lean B,delay_ns,0.0,-3.1,3.2,tie
+Kogge-Stone,Lean B,mosfets,44.0,40.4,47.6,higher
+Kogge-Stone,Lean B,area_um2,47.5,42.8,52.2,higher
+Kogge-Stone,Lean B,mosfets_without_hold,43.3,40.9,45.7,higher
+Kogge-Stone,Lean B,area_without_hold,47.3,45.5,49.2,higher
+Kogge-Stone,Lean C,delay_ns,2.1,-0.2,4.5,tie
+Kogge-Stone,Lean C,mosfets,46.3,42.6,50.0,higher
+Kogge-Stone,Lean C,area_um2,49.9,45.1,54.7,higher
+Kogge-Stone,Lean C,mosfets_without_hold,45.2,43.2,47.1,higher
+Kogge-Stone,Lean C,area_without_hold,49.2,47.7,50.8,higher
+Kogge-Stone,Lean D,delay_ns,1.3,-1.2,3.8,tie
+Kogge-Stone,Lean D,mosfets,43.7,40.1,47.4,higher
+Kogge-Stone,Lean D,area_um2,47.0,42.3,51.7,higher
+Kogge-Stone,Lean D,mosfets_without_hold,42.7,40.8,44.7,higher
+Kogge-Stone,Lean D,area_without_hold,46.4,44.9,47.9,higher
+Kogge-Stone,Lean E,delay_ns,5.9,3.2,8.7,higher
+Kogge-Stone,Lean E,mosfets,37.8,34.2,41.4,higher
+Kogge-Stone,Lean E,area_um2,43.0,38.3,47.7,higher
+Kogge-Stone,Lean E,mosfets_without_hold,35.0,33.4,36.6,higher
+Kogge-Stone,Lean E,area_without_hold,40.1,39.0,41.3,higher
+Kogge-Stone,Lean F,delay_ns,1.2,-1.5,4.0,tie
+Kogge-Stone,Lean F,mosfets,30.4,27.0,33.7,higher
+Kogge-Stone,Lean F,area_um2,33.8,29.4,38.1,higher
+Kogge-Stone,Lean F,mosfets_without_hold,31.8,30.0,33.6,higher
+Kogge-Stone,Lean F,area_without_hold,36.9,35.6,38.3,higher
+Kogge-Stone,"Jump 2-6-14-8, a",delay_ns,5.2,3.0,7.3,higher
+Kogge-Stone,"Jump 2-6-14-8, a",mosfets,45.8,42.2,49.3,higher
+Kogge-Stone,"Jump 2-6-14-8, a",area_um2,45.9,41.2,50.5,higher
+Kogge-Stone,"Jump 2-6-14-8, a",mosfets_without_hold,48.4,47.2,49.5,higher
+Kogge-Stone,"Jump 2-6-14-8, a",area_without_hold,49.7,48.8,50.5,higher
+Kogge-Stone,"Jump 2-6-14-8, b",delay_ns,5.4,3.2,7.6,higher
+Kogge-Stone,"Jump 2-6-14-8, b",mosfets,47.9,43.7,52.0,higher
+Kogge-Stone,"Jump 2-6-14-8, b",area_um2,46.6,41.4,51.8,higher
+Kogge-Stone,"Jump 2-6-14-8, b",mosfets_without_hold,54.1,52.4,55.7,higher
+Kogge-Stone,"Jump 2-6-14-8, b",area_without_hold,55.1,53.9,56.3,higher
+Kogge-Stone,"Jump 2-6-10-12, a",delay_ns,5.0,2.6,7.4,higher
+Kogge-Stone,"Jump 2-6-10-12, a",mosfets,45.5,41.4,49.5,higher
+Kogge-Stone,"Jump 2-6-10-12, a",area_um2,46.0,41.3,50.8,higher
+Kogge-Stone,"Jump 2-6-10-12, a",mosfets_without_hold,43.2,40.0,46.4,higher
+Kogge-Stone,"Jump 2-6-10-12, a",area_without_hold,42.9,40.4,45.3,higher
+Kogge-Stone,"Jump 2-6-10-12, b",delay_ns,5.4,3.2,7.6,higher
+Kogge-Stone,"Jump 2-6-10-12, b",mosfets,38.0,34.7,41.4,higher
+Kogge-Stone,"Jump 2-6-10-12, b",area_um2,41.3,36.8,45.7,higher
+Kogge-Stone,"Jump 2-6-10-12, b",mosfets_without_hold,36.1,34.8,37.5,higher
+Kogge-Stone,"Jump 2-6-10-12, b",area_without_hold,39.3,38.1,40.4,higher
+Kogge-Stone,Lean small 1,delay_ns,-7.3,-10.1,-4.4,lower
+Kogge-Stone,Lean small 1,mosfets,34.7,29.1,40.3,higher
+Kogge-Stone,Lean small 1,area_um2,42.5,37.2,47.8,higher
+Kogge-Stone,Lean small 1,mosfets_without_hold,33.2,26.6,39.7,higher
+Kogge-Stone,Lean small 1,area_without_hold,42.2,37.0,47.4,higher
+Kogge-Stone,Lean small 2,delay_ns,-8.2,-12.5,-3.9,lower
+Kogge-Stone,Lean small 2,mosfets,45.0,41.4,48.6,higher
+Kogge-Stone,Lean small 2,area_um2,50.0,45.2,54.7,higher
+Kogge-Stone,Lean small 2,mosfets_without_hold,46.7,44.6,48.7,higher
+Kogge-Stone,Lean small 2,area_without_hold,54.0,52.4,55.6,higher
+Kogge-Stone,Lean small 3,delay_ns,-15.7,-19.5,-11.8,lower
+Kogge-Stone,Lean small 3,mosfets,42.8,37.7,47.9,higher
+Kogge-Stone,Lean small 3,area_um2,48.4,43.1,53.6,higher
+Kogge-Stone,Lean small 3,mosfets_without_hold,45.5,39.9,51.1,higher
+Kogge-Stone,Lean small 3,area_without_hold,54.3,49.7,58.8,higher
+Kogge-Stone,Lean small 4,delay_ns,-23.6,-26.5,-20.7,lower
+Kogge-Stone,Lean small 4,mosfets,36.3,31.8,40.7,higher
+Kogge-Stone,Lean small 4,area_um2,47.7,42.9,52.5,higher
+Kogge-Stone,Lean small 4,mosfets_without_hold,31.7,26.2,37.3,higher
+Kogge-Stone,Lean small 4,area_without_hold,43.3,38.8,47.8,higher
+Kogge-Stone,Shared-bottom ripple,delay_ns,-70.4,-73.2,-67.6,lower
+Kogge-Stone,Shared-bottom ripple,mosfets,19.2,16.0,22.5,higher
+Kogge-Stone,Shared-bottom ripple,area_um2,41.5,36.9,46.1,higher
+Kogge-Stone,Shared-bottom ripple,mosfets_without_hold,4.2,1.7,6.8,higher
+Kogge-Stone,Shared-bottom ripple,area_without_hold,18.6,16.2,21.0,higher
+Kogge-Stone,Sum-reuse ripple,delay_ns,-79.6,-81.2,-78.1,lower
+Kogge-Stone,Sum-reuse ripple,mosfets,88.3,82.9,93.8,higher
+Kogge-Stone,Sum-reuse ripple,area_um2,114.0,106.9,121.1,higher
+Kogge-Stone,Sum-reuse ripple,mosfets_without_hold,64.6,60.2,69.0,higher
+Kogge-Stone,Sum-reuse ripple,area_without_hold,78.9,75.0,82.7,higher
+Brent-Kung,Small hybrid,delay_ns,7.5,6.2,8.9,higher
+Brent-Kung,Small hybrid,mosfets,15.1,10.3,19.9,higher
+Brent-Kung,Small hybrid,area_um2,9.9,3.6,16.2,higher
+Brent-Kung,Small hybrid,mosfets_without_hold,11.9,10.6,13.2,higher
+Brent-Kung,Small hybrid,area_without_hold,4.2,3.3,5.1,higher
+Brent-Kung,Fast hybrid,delay_ns,10.7,8.9,12.4,higher
+Brent-Kung,Fast hybrid,mosfets,10.0,5.5,14.6,higher
+Brent-Kung,Fast hybrid,area_um2,7.4,1.3,13.6,higher
+Brent-Kung,Fast hybrid,mosfets_without_hold,4.3,3.1,5.4,higher
+Brent-Kung,Fast hybrid,area_without_hold,-1.3,-2.1,-0.4,tie
+Brent-Kung,Sklansky,delay_ns,6.7,3.4,9.9,higher
+Brent-Kung,Sklansky,mosfets,-7.5,-13.1,-1.9,lower
+Brent-Kung,Sklansky,area_um2,-9.9,-17.4,-2.4,lower
+Brent-Kung,Sklansky,mosfets_without_hold,-8.5,-9.6,-7.4,lower
+Brent-Kung,Sklansky,area_without_hold,-12.0,-12.8,-11.1,lower
+Brent-Kung,Han-Carlson,delay_ns,5.3,4.0,6.6,higher
+Brent-Kung,Han-Carlson,mosfets,-13.6,-18.2,-9.0,lower
+Brent-Kung,Han-Carlson,area_um2,-14.3,-20.8,-7.8,lower
+Brent-Kung,Han-Carlson,mosfets_without_hold,-12.4,-15.7,-9.1,lower
+Brent-Kung,Han-Carlson,area_without_hold,-12.6,-15.2,-10.1,lower
+Brent-Kung,Kogge-Stone,delay_ns,4.5,2.5,6.5,higher
+Brent-Kung,Kogge-Stone,mosfets,-18.7,-22.5,-14.9,lower
+Brent-Kung,Kogge-Stone,area_um2,-20.6,-25.7,-15.6,lower
+Brent-Kung,Kogge-Stone,mosfets_without_hold,-19.9,-20.9,-18.8,lower
+Brent-Kung,Kogge-Stone,area_without_hold,-22.9,-23.6,-22.1,lower
+Brent-Kung,Ripple,delay_ns,-68.9,-72.0,-65.9,lower
+Brent-Kung,Ripple,mosfets,-14.8,-18.7,-10.9,lower
+Brent-Kung,Ripple,area_um2,-13.3,-18.3,-8.2,lower
+Brent-Kung,Ripple,mosfets_without_hold,-11.2,-14.3,-8.1,lower
+Brent-Kung,Ripple,area_without_hold,-7.1,-9.8,-4.3,lower
+Brent-Kung,"Sklansky, shared XOR",delay_ns,10.1,7.9,12.4,higher
+Brent-Kung,"Sklansky, shared XOR",mosfets,5.5,1.1,9.9,higher
+Brent-Kung,"Sklansky, shared XOR",area_um2,1.9,-3.9,7.8,tie
+Brent-Kung,"Sklansky, shared XOR",mosfets_without_hold,0.2,-1.2,1.5,tie
+Brent-Kung,"Sklansky, shared XOR",area_without_hold,-6.2,-7.2,-5.3,lower
+Brent-Kung,"Sklansky, odd bits only",delay_ns,5.3,3.4,7.2,higher
+Brent-Kung,"Sklansky, odd bits only",mosfets,8.9,4.4,13.4,higher
+Brent-Kung,"Sklansky, odd bits only",area_um2,8.2,2.0,14.4,higher
+Brent-Kung,"Sklansky, odd bits only",mosfets_without_hold,3.6,2.4,4.8,higher
+Brent-Kung,"Sklansky, odd bits only",area_without_hold,0.4,-0.5,1.2,tie
+Brent-Kung,Lean fast,delay_ns,9.5,7.0,12.1,higher
+Brent-Kung,Lean fast,mosfets,12.5,7.8,17.2,higher
+Brent-Kung,Lean fast,area_um2,13.5,7.0,20.0,higher
+Brent-Kung,Lean fast,mosfets_without_hold,9.7,7.4,12.0,higher
+Brent-Kung,Lean fast,area_without_hold,9.7,7.9,11.4,higher
+Brent-Kung,Lean A,delay_ns,4.7,3.0,6.4,higher
+Brent-Kung,Lean A,mosfets,15.8,10.9,20.6,higher
+Brent-Kung,Lean A,area_um2,17.4,10.6,24.1,higher
+Brent-Kung,Lean A,mosfets_without_hold,13.4,11.0,15.8,higher
+Brent-Kung,Lean A,area_without_hold,14.2,12.4,16.1,higher
+Brent-Kung,Lean B,delay_ns,4.5,1.7,7.3,higher
+Brent-Kung,Lean B,mosfets,17.1,12.2,22.1,higher
+Brent-Kung,Lean B,area_um2,17.1,10.3,23.8,higher
+Brent-Kung,Lean B,mosfets_without_hold,14.8,12.4,17.3,higher
+Brent-Kung,Lean B,area_without_hold,13.6,11.8,15.5,higher
+Brent-Kung,Lean C,delay_ns,6.7,5.1,8.3,higher
+Brent-Kung,Lean C,mosfets,19.0,14.0,24.0,higher
+Brent-Kung,Lean C,area_um2,19.0,12.2,25.8,higher
+Brent-Kung,Lean C,mosfets_without_hold,16.3,14.3,18.4,higher
+Brent-Kung,Lean C,area_without_hold,15.1,13.5,16.7,higher
+Brent-Kung,Lean D,delay_ns,5.9,4.0,7.7,higher
+Brent-Kung,Lean D,mosfets,16.9,12.0,21.8,higher
+Brent-Kung,Lean D,area_um2,16.7,10.0,23.4,higher
+Brent-Kung,Lean D,mosfets_without_hold,14.4,12.3,16.4,higher
+Brent-Kung,Lean D,area_without_hold,13.0,11.4,14.5,higher
+Brent-Kung,Lean E,delay_ns,10.7,8.5,12.9,higher
+Brent-Kung,Lean E,mosfets,12.1,7.3,16.9,higher
+Brent-Kung,Lean E,area_um2,13.5,6.9,20.1,higher
+Brent-Kung,Lean E,mosfets_without_hold,8.2,6.5,9.9,higher
+Brent-Kung,Lean E,area_without_hold,8.1,6.8,9.4,higher
+Brent-Kung,Lean F,delay_ns,5.8,3.5,8.0,higher
+Brent-Kung,Lean F,mosfets,6.0,1.5,10.5,higher
+Brent-Kung,Lean F,area_um2,6.2,0.1,12.3,higher
+Brent-Kung,Lean F,mosfets_without_hold,5.6,3.7,7.5,higher
+Brent-Kung,Lean F,area_without_hold,5.6,4.2,7.0,higher
+Brent-Kung,"Jump 2-6-14-8, a",delay_ns,9.9,8.9,10.9,higher
+Brent-Kung,"Jump 2-6-14-8, a",mosfets,18.5,13.6,23.5,higher
+Brent-Kung,"Jump 2-6-14-8, a",area_um2,15.8,9.1,22.4,higher
+Brent-Kung,"Jump 2-6-14-8, a",mosfets_without_hold,18.9,17.5,20.3,higher
+Brent-Kung,"Jump 2-6-14-8, a",area_without_hold,15.4,14.4,16.5,higher
+Brent-Kung,"Jump 2-6-14-8, b",delay_ns,10.2,9.1,11.2,higher
+Brent-Kung,"Jump 2-6-14-8, b",mosfets,20.3,14.9,25.6,higher
+Brent-Kung,"Jump 2-6-14-8, b",area_um2,16.4,9.4,23.4,higher
+Brent-Kung,"Jump 2-6-14-8, b",mosfets_without_hold,23.5,21.6,25.3,higher
+Brent-Kung,"Jump 2-6-14-8, b",area_without_hold,19.6,18.3,20.9,higher
+Brent-Kung,"Jump 2-6-10-12, a",delay_ns,9.7,8.1,11.3,higher
+Brent-Kung,"Jump 2-6-10-12, a",mosfets,18.3,13.1,23.5,higher
+Brent-Kung,"Jump 2-6-10-12, a",area_um2,15.9,9.2,22.6,higher
+Brent-Kung,"Jump 2-6-10-12, a",mosfets_without_hold,14.8,11.5,18.0,higher
+Brent-Kung,"Jump 2-6-10-12, a",area_without_hold,10.2,7.8,12.7,higher
+Brent-Kung,"Jump 2-6-10-12, b",delay_ns,10.1,8.9,11.2,higher
+Brent-Kung,"Jump 2-6-10-12, b",mosfets,12.3,7.6,16.9,higher
+Brent-Kung,"Jump 2-6-10-12, b",area_um2,12.1,5.7,18.6,higher
+Brent-Kung,"Jump 2-6-10-12, b",mosfets_without_hold,9.1,7.6,10.6,higher
+Brent-Kung,"Jump 2-6-10-12, b",area_without_hold,7.4,6.2,8.7,higher
+Brent-Kung,Lean small 1,delay_ns,-3.1,-5.7,-0.6,lower
+Brent-Kung,Lean small 1,mosfets,9.6,3.4,15.8,higher
+Brent-Kung,Lean small 1,area_um2,13.1,6.2,20.0,higher
+Brent-Kung,Lean small 1,mosfets_without_hold,6.7,0.2,13.2,higher
+Brent-Kung,Lean small 1,area_without_hold,9.7,4.5,14.9,higher
+Brent-Kung,Lean small 2,delay_ns,-4.1,-8.2,0.1,tie
+Brent-Kung,Lean small 2,mosfets,17.9,13.0,22.9,higher
+Brent-Kung,Lean small 2,area_um2,19.0,12.2,25.9,higher
+Brent-Kung,Lean small 2,mosfets_without_hold,17.5,15.4,19.7,higher
+Brent-Kung,Lean small 2,area_without_hold,18.8,17.1,20.4,higher
+Brent-Kung,Lean small 3,delay_ns,-11.9,-15.6,-8.1,lower
+Brent-Kung,Lean small 3,mosfets,16.1,10.2,22.1,higher
+Brent-Kung,Lean small 3,area_um2,17.8,10.7,24.8,higher
+Brent-Kung,Lean small 3,mosfets_without_hold,16.6,11.0,22.2,higher
+Brent-Kung,Lean small 3,area_without_hold,19.0,14.4,23.6,higher
+Brent-Kung,Lean small 4,delay_ns,-20.2,-22.9,-17.5,lower
+Brent-Kung,Lean small 4,mosfets,10.9,5.5,16.2,higher
+Brent-Kung,Lean small 4,area_um2,17.2,10.4,24.0,higher
+Brent-Kung,Lean small 4,mosfets_without_hold,5.6,0.0,11.1,higher
+Brent-Kung,Lean small 4,area_without_hold,10.6,6.0,15.1,higher
+Brent-Kung,Shared-bottom ripple,delay_ns,-69.1,-71.9,-66.3,lower
+Brent-Kung,Shared-bottom ripple,mosfets,-3.0,-7.2,1.2,tie
+Brent-Kung,Shared-bottom ripple,area_um2,12.3,5.8,18.8,higher
+Brent-Kung,Shared-bottom ripple,mosfets_without_hold,-16.5,-19.0,-13.9,lower
+Brent-Kung,Shared-bottom ripple,area_without_hold,-8.5,-10.9,-6.1,lower
+Brent-Kung,Sum-reuse ripple,delay_ns,-78.7,-80.3,-77.2,lower
+Brent-Kung,Sum-reuse ripple,mosfets,53.2,46.3,60.0,higher
+Brent-Kung,Sum-reuse ripple,area_um2,69.9,60.0,79.8,higher
+Brent-Kung,Sum-reuse ripple,mosfets_without_hold,31.9,27.5,36.3,higher
+Brent-Kung,Sum-reuse ripple,area_without_hold,38.0,34.1,41.8,higher
+Ripple,Small hybrid,delay_ns,246.2,235.5,256.9,higher
+Ripple,Small hybrid,mosfets,35.1,31.9,38.3,higher
+Ripple,Small hybrid,area_um2,26.7,24.2,29.2,higher
+Ripple,Small hybrid,mosfets_without_hold,26.0,22.1,29.9,higher
+Ripple,Small hybrid,area_without_hold,12.2,9.1,15.2,higher
+Ripple,Fast hybrid,delay_ns,256.3,245.3,267.3,higher
+Ripple,Fast hybrid,mosfets,29.1,26.1,32.2,higher
+Ripple,Fast hybrid,area_um2,23.9,21.5,26.2,higher
+Ripple,Fast hybrid,mosfets_without_hold,17.4,13.8,21.0,higher
+Ripple,Fast hybrid,area_without_hold,6.3,3.4,9.2,higher
+Ripple,Sklansky,delay_ns,243.4,232.7,254.1,higher
+Ripple,Sklansky,mosfets,8.5,3.4,13.6,higher
+Ripple,Sklansky,area_um2,3.9,-2.6,10.4,tie
+Ripple,Sklansky,mosfets_without_hold,3.0,-0.2,6.2,tie
+Ripple,Sklansky,area_without_hold,-5.2,-7.8,-2.7,lower
+Ripple,Han-Carlson,delay_ns,239.0,228.6,249.5,higher
+Ripple,Han-Carlson,mosfets,1.4,-2.6,5.4,tie
+Ripple,Han-Carlson,area_um2,-1.2,-6.5,4.2,tie
+Ripple,Han-Carlson,mosfets_without_hold,-1.3,-5.4,2.7,tie
+Ripple,Han-Carlson,area_without_hold,-6.0,-9.2,-2.7,lower
+Ripple,Kogge-Stone,delay_ns,236.4,226.0,246.8,higher
+Ripple,Kogge-Stone,mosfets,-4.6,-7.5,-1.6,lower
+Ripple,Kogge-Stone,area_um2,-8.5,-11.8,-5.1,lower
+Ripple,Kogge-Stone,mosfets_without_hold,-9.8,-12.6,-7.0,lower
+Ripple,Kogge-Stone,area_without_hold,-17.0,-19.2,-14.7,lower
+Ripple,Brent-Kung,delay_ns,222.0,212.1,231.9,higher
+Ripple,Brent-Kung,mosfets,17.4,12.8,21.9,higher
+Ripple,Brent-Kung,area_um2,15.3,9.5,21.2,higher
+Ripple,Brent-Kung,mosfets_without_hold,12.6,9.1,16.1,higher
+Ripple,Brent-Kung,area_without_hold,7.6,4.7,10.6,higher
+Ripple,"Sklansky, shared XOR",delay_ns,254.6,243.6,265.5,higher
+Ripple,"Sklansky, shared XOR",mosfets,23.8,20.9,26.8,higher
+Ripple,"Sklansky, shared XOR",area_um2,17.5,15.3,19.8,higher
+Ripple,"Sklansky, shared XOR",mosfets_without_hold,12.8,9.3,16.3,higher
+Ripple,"Sklansky, shared XOR",area_without_hold,0.9,-1.8,3.7,tie
+Ripple,"Sklansky, odd bits only",delay_ns,239.0,228.5,249.5,higher
+Ripple,"Sklansky, odd bits only",mosfets,27.8,24.8,30.8,higher
+Ripple,"Sklansky, odd bits only",area_um2,24.8,22.4,27.1,higher
+Ripple,"Sklansky, odd bits only",mosfets_without_hold,16.6,13.0,20.2,higher
+Ripple,"Sklansky, odd bits only",area_without_hold,8.1,5.1,11.0,higher
+Ripple,Lean fast,delay_ns,252.7,241.8,263.6,higher
+Ripple,Lean fast,mosfets,32.0,28.8,35.2,higher
+Ripple,Lean fast,area_um2,30.9,28.4,33.4,higher
+Ripple,Lean fast,mosfets_without_hold,23.6,19.5,27.6,higher
+Ripple,Lean fast,area_without_hold,18.1,14.7,21.4,higher
+Ripple,Lean A,delay_ns,237.1,226.7,247.5,higher
+Ripple,Lean A,mosfets,35.8,32.5,39.1,higher
+Ripple,Lean A,area_um2,35.3,32.7,37.9,higher
+Ripple,Lean A,mosfets_without_hold,27.6,23.4,31.8,higher
+Ripple,Lean A,area_without_hold,22.9,19.4,26.5,higher
+Ripple,Lean B,delay_ns,236.5,226.0,247.0,higher
+Ripple,Lean B,mosfets,37.5,34.1,40.9,higher
+Ripple,Lean B,area_um2,35.0,32.3,37.7,higher
+Ripple,Lean B,mosfets_without_hold,29.3,25.0,33.6,higher
+Ripple,Lean B,area_without_hold,22.3,18.8,25.8,higher
+Ripple,Lean C,delay_ns,243.6,233.0,254.2,higher
+Ripple,Lean C,mosfets,39.6,36.2,43.1,higher
+Ripple,Lean C,area_um2,37.2,34.5,39.9,higher
+Ripple,Lean C,mosfets_without_hold,31.0,26.8,35.2,higher
+Ripple,Lean C,area_without_hold,23.9,20.4,27.4,higher
+Ripple,Lean D,delay_ns,240.8,230.3,251.4,higher
+Ripple,Lean D,mosfets,37.2,33.8,40.6,higher
+Ripple,Lean D,area_um2,34.6,31.8,37.3,higher
+Ripple,Lean D,mosfets_without_hold,28.8,24.7,32.9,higher
+Ripple,Lean D,area_without_hold,21.6,18.2,25.0,higher
+Ripple,Lean E,delay_ns,256.4,245.4,267.4,higher
+Ripple,Lean E,mosfets,31.5,28.2,34.9,higher
+Ripple,Lean E,area_um2,30.9,27.9,33.9,higher
+Ripple,Lean E,mosfets_without_hold,21.8,18.0,25.7,higher
+Ripple,Lean E,area_without_hold,16.3,13.1,19.5,higher
+Ripple,Lean F,delay_ns,240.6,230.0,251.1,higher
+Ripple,Lean F,mosfets,24.4,21.3,27.5,higher
+Ripple,Lean F,area_um2,22.4,19.9,25.0,higher
+Ripple,Lean F,mosfets_without_hold,18.9,15.1,22.7,higher
+Ripple,Lean F,area_without_hold,13.7,10.5,16.9,higher
+Ripple,"Jump 2-6-14-8, a",delay_ns,253.8,242.9,264.7,higher
+Ripple,"Jump 2-6-14-8, a",mosfets,39.1,35.8,42.4,higher
+Ripple,"Jump 2-6-14-8, a",area_um2,33.5,30.9,36.1,higher
+Ripple,"Jump 2-6-14-8, a",mosfets_without_hold,33.9,29.8,38.0,higher
+Ripple,"Jump 2-6-14-8, a",area_without_hold,24.3,20.9,27.6,higher
+Ripple,"Jump 2-6-14-8, b",delay_ns,254.7,243.8,265.6,higher
+Ripple,"Jump 2-6-14-8, b",mosfets,41.1,37.2,45.1,higher
+Ripple,"Jump 2-6-14-8, b",area_um2,34.2,30.4,38.0,higher
+Ripple,"Jump 2-6-14-8, b",mosfets_without_hold,39.0,34.7,43.4,higher
+Ripple,"Jump 2-6-14-8, b",area_without_hold,28.8,25.2,32.3,higher
+Ripple,"Jump 2-6-10-12, a",delay_ns,253.2,242.3,264.1,higher
+Ripple,"Jump 2-6-10-12, a",mosfets,38.9,35.0,42.7,higher
+Ripple,"Jump 2-6-10-12, a",area_um2,33.7,30.7,36.6,higher
+Ripple,"Jump 2-6-10-12, a",mosfets_without_hold,29.2,24.6,33.9,higher
+Ripple,"Jump 2-6-10-12, a",area_without_hold,18.6,15.0,22.3,higher
+Ripple,"Jump 2-6-10-12, b",delay_ns,254.5,243.5,265.4,higher
+Ripple,"Jump 2-6-10-12, b",mosfets,31.8,28.6,34.9,higher
+Ripple,"Jump 2-6-10-12, b",area_um2,29.3,26.8,31.8,higher
+Ripple,"Jump 2-6-10-12, b",mosfets_without_hold,22.8,19.0,26.6,higher
+Ripple,"Jump 2-6-10-12, b",area_without_hold,15.6,12.4,18.8,higher
+Ripple,Lean small 1,delay_ns,211.9,202.2,221.6,higher
+Ripple,Lean small 1,mosfets,28.6,23.1,34.1,higher
+Ripple,Lean small 1,area_um2,30.4,26.4,34.5,higher
+Ripple,Lean small 1,mosfets_without_hold,20.2,13.2,27.1,higher
+Ripple,Lean small 1,area_without_hold,18.1,12.5,23.7,higher
+Ripple,Lean small 2,delay_ns,208.9,199.1,218.8,higher
+Ripple,Lean small 2,mosfets,38.4,35.0,41.8,higher
+Ripple,Lean small 2,area_um2,37.3,34.6,39.9,higher
+Ripple,Lean small 2,mosfets_without_hold,32.3,28.1,36.6,higher
+Ripple,Lean small 2,area_without_hold,27.8,24.2,31.4,higher
+Ripple,Lean small 3,delay_ns,183.8,174.7,192.8,higher
+Ripple,Lean small 3,mosfets,36.3,31.3,41.3,higher
+Ripple,Lean small 3,area_um2,35.8,32.0,39.6,higher
+Ripple,Lean small 3,mosfets_without_hold,31.3,25.0,37.6,higher
+Ripple,Lean small 3,area_without_hold,28.1,22.8,33.3,higher
+Ripple,Lean small 4,delay_ns,157.0,149.0,165.1,higher
+Ripple,Lean small 4,mosfets,30.1,25.8,34.4,higher
+Ripple,Lean small 4,area_um2,35.2,32.2,38.2,higher
+Ripple,Lean small 4,mosfets_without_hold,18.9,12.8,25.0,higher
+Ripple,Lean small 4,area_without_hold,19.0,13.9,24.0,higher
+Ripple,Shared-bottom ripple,delay_ns,-0.4,-4.2,3.3,tie
+Ripple,Shared-bottom ripple,mosfets,13.8,10.7,16.9,higher
+Ripple,Shared-bottom ripple,area_um2,29.5,26.7,32.3,higher
+Ripple,Shared-bottom ripple,mosfets_without_hold,-5.9,-9.4,-2.5,lower
+Ripple,Shared-bottom ripple,area_without_hold,-1.6,-4.8,1.7,tie
+Ripple,Sum-reuse ripple,delay_ns,-31.5,-33.9,-29.1,lower
+Ripple,Sum-reuse ripple,mosfets,79.7,74.5,85.0,higher
+Ripple,Sum-reuse ripple,area_um2,95.9,91.4,100.4,higher
+Ripple,Sum-reuse ripple,mosfets_without_hold,48.5,42.8,54.3,higher
+Ripple,Sum-reuse ripple,area_without_hold,48.5,43.5,53.5,higher
+"Sklansky, shared XOR",Small hybrid,delay_ns,-2.4,-4.7,-0.0,tie
+"Sklansky, shared XOR",Small hybrid,mosfets,9.1,7.7,10.5,higher
+"Sklansky, shared XOR",Small hybrid,area_um2,7.8,6.4,9.3,higher
+"Sklansky, shared XOR",Small hybrid,mosfets_without_hold,11.7,10.5,12.9,higher
+"Sklansky, shared XOR",Small hybrid,area_without_hold,11.1,10.3,12.0,higher
+"Sklansky, shared XOR",Fast hybrid,delay_ns,0.5,-2.1,3.1,tie
+"Sklansky, shared XOR",Fast hybrid,mosfets,4.3,3.1,5.5,higher
+"Sklansky, shared XOR",Fast hybrid,area_um2,5.4,4.2,6.6,higher
+"Sklansky, shared XOR",Fast hybrid,mosfets_without_hold,4.1,3.0,5.1,higher
+"Sklansky, shared XOR",Fast hybrid,area_without_hold,5.3,4.5,6.1,higher
+"Sklansky, shared XOR",Sklansky,delay_ns,-3.1,-6.8,0.5,tie
+"Sklansky, shared XOR",Sklansky,mosfets,-12.3,-17.2,-7.5,lower
+"Sklansky, shared XOR",Sklansky,area_um2,-11.6,-18.0,-5.2,lower
+"Sklansky, shared XOR",Sklansky,mosfets_without_hold,-8.7,-9.7,-7.6,lower
+"Sklansky, shared XOR",Sklansky,area_without_hold,-6.1,-6.9,-5.3,lower
+"Sklansky, shared XOR",Han-Carlson,delay_ns,-4.4,-6.7,-2.1,lower
+"Sklansky, shared XOR",Han-Carlson,mosfets,-18.1,-21.8,-14.5,lower
+"Sklansky, shared XOR",Han-Carlson,area_um2,-15.9,-21.2,-10.6,lower
+"Sklansky, shared XOR",Han-Carlson,mosfets_without_hold,-12.5,-15.8,-9.2,lower
+"Sklansky, shared XOR",Han-Carlson,area_without_hold,-6.8,-9.4,-4.3,lower
+"Sklansky, shared XOR",Kogge-Stone,delay_ns,-5.1,-7.7,-2.5,lower
+"Sklansky, shared XOR",Kogge-Stone,mosfets,-22.9,-25.4,-20.5,lower
+"Sklansky, shared XOR",Kogge-Stone,area_um2,-22.1,-25.3,-19.0,lower
+"Sklansky, shared XOR",Kogge-Stone,mosfets_without_hold,-20.0,-21.0,-19.0,lower
+"Sklansky, shared XOR",Kogge-Stone,area_without_hold,-17.7,-18.4,-17.0,lower
+"Sklansky, shared XOR",Brent-Kung,delay_ns,-9.2,-11.2,-7.2,lower
+"Sklansky, shared XOR",Brent-Kung,mosfets,-5.2,-9.4,-1.1,lower
+"Sklansky, shared XOR",Brent-Kung,area_um2,-1.9,-7.6,3.8,tie
+"Sklansky, shared XOR",Brent-Kung,mosfets_without_hold,-0.2,-1.5,1.2,tie
+"Sklansky, shared XOR",Brent-Kung,area_without_hold,6.6,5.6,7.7,higher
+"Sklansky, shared XOR",Ripple,delay_ns,-71.8,-74.9,-68.7,lower
+"Sklansky, shared XOR",Ripple,mosfets,-19.2,-21.6,-16.9,lower
+"Sklansky, shared XOR",Ripple,area_um2,-14.9,-16.8,-13.0,lower
+"Sklansky, shared XOR",Ripple,mosfets_without_hold,-11.3,-14.5,-8.2,lower
+"Sklansky, shared XOR",Ripple,area_without_hold,-0.9,-3.7,1.8,tie
+"Sklansky, shared XOR","Sklansky, odd bits only",delay_ns,-4.4,-7.0,-1.8,lower
+"Sklansky, shared XOR","Sklansky, odd bits only",mosfets,3.2,2.2,4.2,higher
+"Sklansky, shared XOR","Sklansky, odd bits only",area_um2,6.2,5.2,7.1,higher
+"Sklansky, shared XOR","Sklansky, odd bits only",mosfets_without_hold,3.4,2.3,4.5,higher
+"Sklansky, shared XOR","Sklansky, odd bits only",area_without_hold,7.1,6.3,7.9,higher
+"Sklansky, shared XOR",Lean fast,delay_ns,-0.5,-3.6,2.5,tie
+"Sklansky, shared XOR",Lean fast,mosfets,6.6,5.1,8.1,higher
+"Sklansky, shared XOR",Lean fast,area_um2,11.4,10.2,12.5,higher
+"Sklansky, shared XOR",Lean fast,mosfets_without_hold,9.5,7.3,11.8,higher
+"Sklansky, shared XOR",Lean fast,area_without_hold,17.0,15.2,18.7,higher
+"Sklansky, shared XOR",Lean A,delay_ns,-4.9,-7.4,-2.4,lower
+"Sklansky, shared XOR",Lean A,mosfets,9.7,8.0,11.4,higher
+"Sklansky, shared XOR",Lean A,area_um2,15.1,13.8,16.4,higher
+"Sklansky, shared XOR",Lean A,mosfets_without_hold,13.2,10.8,15.5,higher
+"Sklansky, shared XOR",Lean A,area_without_hold,21.8,20.0,23.6,higher
+"Sklansky, shared XOR",Lean B,delay_ns,-5.1,-8.3,-1.9,lower
+"Sklansky, shared XOR",Lean B,mosfets,11.0,9.2,12.8,higher
+"Sklansky, shared XOR",Lean B,area_um2,14.9,13.2,16.5,higher
+"Sklansky, shared XOR",Lean B,mosfets_without_hold,14.6,12.2,17.0,higher
+"Sklansky, shared XOR",Lean B,area_without_hold,21.2,19.3,23.1,higher
+"Sklansky, shared XOR",Lean C,delay_ns,-3.1,-5.5,-0.6,lower
+"Sklansky, shared XOR",Lean C,mosfets,12.8,10.9,14.6,higher
+"Sklansky, shared XOR",Lean C,area_um2,16.7,15.3,18.2,higher
+"Sklansky, shared XOR",Lean C,mosfets_without_hold,16.1,14.1,18.2,higher
+"Sklansky, shared XOR",Lean C,area_without_hold,22.8,21.2,24.4,higher
+"Sklansky, shared XOR",Lean D,delay_ns,-3.9,-6.4,-1.3,lower
+"Sklansky, shared XOR",Lean D,mosfets,10.8,8.8,12.7,higher
+"Sklansky, shared XOR",Lean D,area_um2,14.5,12.7,16.3,higher
+"Sklansky, shared XOR",Lean D,mosfets_without_hold,14.2,12.2,16.2,higher
+"Sklansky, shared XOR",Lean D,area_without_hold,20.5,18.9,22.0,higher
+"Sklansky, shared XOR",Lean E,delay_ns,0.5,-2.3,3.3,tie
+"Sklansky, shared XOR",Lean E,mosfets,6.2,4.1,8.3,higher
+"Sklansky, shared XOR",Lean E,area_um2,11.4,9.0,13.7,higher
+"Sklansky, shared XOR",Lean E,mosfets_without_hold,8.0,6.3,9.7,higher
+"Sklansky, shared XOR",Lean E,area_without_hold,15.3,14.0,16.5,higher
+"Sklansky, shared XOR",Lean F,delay_ns,-3.9,-6.8,-1.1,lower
+"Sklansky, shared XOR",Lean F,mosfets,0.5,-1.3,2.3,tie
+"Sklansky, shared XOR",Lean F,area_um2,4.2,2.5,5.9,higher
+"Sklansky, shared XOR",Lean F,mosfets_without_hold,5.4,3.6,7.3,higher
+"Sklansky, shared XOR",Lean F,area_without_hold,12.7,11.3,14.0,higher
+"Sklansky, shared XOR","Jump 2-6-14-8, a",delay_ns,-0.2,-2.5,2.1,tie
+"Sklansky, shared XOR","Jump 2-6-14-8, a",mosfets,12.3,11.0,13.7,higher
+"Sklansky, shared XOR","Jump 2-6-14-8, a",area_um2,13.6,12.2,15.0,higher
+"Sklansky, shared XOR","Jump 2-6-14-8, a",mosfets_without_hold,18.7,17.4,20.0,higher
+"Sklansky, shared XOR","Jump 2-6-14-8, a",area_without_hold,23.1,22.1,24.1,higher
+"Sklansky, shared XOR","Jump 2-6-14-8, b",delay_ns,0.0,-2.3,2.3,tie
+"Sklansky, shared XOR","Jump 2-6-14-8, b",mosfets,14.0,11.1,16.9,higher
+"Sklansky, shared XOR","Jump 2-6-14-8, b",area_um2,14.2,10.8,17.6,higher
+"Sklansky, shared XOR","Jump 2-6-14-8, b",mosfets_without_hold,23.3,21.5,25.0,higher
+"Sklansky, shared XOR","Jump 2-6-14-8, b",area_without_hold,27.6,26.3,28.9,higher
+"Sklansky, shared XOR","Jump 2-6-10-12, a",delay_ns,-0.4,-2.9,2.1,tie
+"Sklansky, shared XOR","Jump 2-6-10-12, a",mosfets,12.1,9.3,14.9,higher
+"Sklansky, shared XOR","Jump 2-6-10-12, a",area_um2,13.7,11.6,15.8,higher
+"Sklansky, shared XOR","Jump 2-6-10-12, a",mosfets_without_hold,14.6,11.3,17.8,higher
+"Sklansky, shared XOR","Jump 2-6-10-12, a",area_without_hold,17.6,15.1,20.0,higher
+"Sklansky, shared XOR","Jump 2-6-10-12, b",delay_ns,-0.0,-2.4,2.3,tie
+"Sklansky, shared XOR","Jump 2-6-10-12, b",mosfets,6.4,5.1,7.7,higher
+"Sklansky, shared XOR","Jump 2-6-10-12, b",area_um2,10.0,8.8,11.2,higher
+"Sklansky, shared XOR","Jump 2-6-10-12, b",mosfets_without_hold,8.9,7.5,10.3,higher
+"Sklansky, shared XOR","Jump 2-6-10-12, b",area_without_hold,14.6,13.3,15.8,higher
+"Sklansky, shared XOR",Lean small 1,delay_ns,-12.0,-14.9,-9.1,lower
+"Sklansky, shared XOR",Lean small 1,mosfets,3.8,-1.3,9.0,tie
+"Sklansky, shared XOR",Lean small 1,area_um2,11.0,7.2,14.7,higher
+"Sklansky, shared XOR",Lean small 1,mosfets_without_hold,6.5,-0.0,13.0,tie
+"Sklansky, shared XOR",Lean small 1,area_without_hold,17.0,11.8,22.2,higher
+"Sklansky, shared XOR",Lean small 2,delay_ns,-12.9,-17.2,-8.5,lower
+"Sklansky, shared XOR",Lean small 2,mosfets,11.8,10.1,13.5,higher
+"Sklansky, shared XOR",Lean small 2,area_um2,16.8,15.4,18.1,higher
+"Sklansky, shared XOR",Lean small 2,mosfets_without_hold,17.3,15.2,19.4,higher
+"Sklansky, shared XOR",Lean small 2,area_without_hold,26.7,25.0,28.3,higher
+"Sklansky, shared XOR",Lean small 3,delay_ns,-20.0,-23.9,-16.1,lower
+"Sklansky, shared XOR",Lean small 3,mosfets,10.1,5.6,14.5,higher
+"Sklansky, shared XOR",Lean small 3,area_um2,15.5,12.2,18.9,higher
+"Sklansky, shared XOR",Lean small 3,mosfets_without_hold,16.4,10.8,22.0,higher
+"Sklansky, shared XOR",Lean small 3,area_without_hold,26.9,22.3,31.5,higher
+"Sklansky, shared XOR",Lean small 4,delay_ns,-27.5,-30.4,-24.6,lower
+"Sklansky, shared XOR",Lean small 4,mosfets,5.1,1.4,8.7,higher
+"Sklansky, shared XOR",Lean small 4,area_um2,15.0,12.8,17.2,higher
+"Sklansky, shared XOR",Lean small 4,mosfets_without_hold,5.4,-0.1,10.9,tie
+"Sklansky, shared XOR",Lean small 4,area_without_hold,17.9,13.4,22.4,higher
+"Sklansky, shared XOR",Shared-bottom ripple,delay_ns,-71.9,-74.7,-69.1,lower
+"Sklansky, shared XOR",Shared-bottom ripple,mosfets,-8.1,-10.2,-5.9,lower
+"Sklansky, shared XOR",Shared-bottom ripple,area_um2,10.2,8.1,12.2,higher
+"Sklansky, shared XOR",Shared-bottom ripple,mosfets_without_hold,-16.6,-19.2,-14.1,lower
+"Sklansky, shared XOR",Shared-bottom ripple,area_without_hold,-2.5,-4.9,-0.0,tie
+"Sklansky, shared XOR",Sum-reuse ripple,delay_ns,-80.7,-82.2,-79.1,lower
+"Sklansky, shared XOR",Sum-reuse ripple,mosfets,45.1,41.1,49.2,higher
+"Sklansky, shared XOR",Sum-reuse ripple,area_um2,66.7,63.2,70.2,higher
+"Sklansky, shared XOR",Sum-reuse ripple,mosfets_without_hold,31.7,27.3,36.1,higher
+"Sklansky, shared XOR",Sum-reuse ripple,area_without_hold,47.1,43.3,51.0,higher
+"Sklansky, odd bits only",Small hybrid,delay_ns,2.1,-0.0,4.3,tie
+"Sklansky, odd bits only",Small hybrid,mosfets,5.7,4.5,6.9,higher
+"Sklansky, odd bits only",Small hybrid,area_um2,1.6,0.2,2.9,tie
+"Sklansky, odd bits only",Small hybrid,mosfets_without_hold,8.1,7.4,8.7,higher
+"Sklansky, odd bits only",Small hybrid,area_without_hold,3.8,3.3,4.3,higher
+"Sklansky, odd bits only",Fast hybrid,delay_ns,5.1,2.7,7.5,higher
+"Sklansky, odd bits only",Fast hybrid,mosfets,1.1,0.2,1.9,tie
+"Sklansky, odd bits only",Fast hybrid,area_um2,-0.7,-1.8,0.3,tie
+"Sklansky, odd bits only",Fast hybrid,mosfets_without_hold,0.7,0.2,1.1,tie
+"Sklansky, odd bits only",Fast hybrid,area_without_hold,-1.6,-2.0,-1.3,tie
+"Sklansky, odd bits only",Sklansky,delay_ns,1.3,-2.2,4.8,tie
+"Sklansky, odd bits only",Sklansky,mosfets,-15.1,-19.9,-10.2,lower
+"Sklansky, odd bits only",Sklansky,area_um2,-16.7,-23.1,-10.3,lower
+"Sklansky, odd bits only",Sklansky,mosfets_without_hold,-11.7,-12.4,-10.9,lower
+"Sklansky, odd bits only",Sklansky,area_without_hold,-12.3,-12.9,-11.7,lower
+"Sklansky, odd bits only",Han-Carlson,delay_ns,0.0,-2.0,2.1,tie
+"Sklansky, odd bits only",Han-Carlson,mosfets,-20.7,-24.3,-17.1,lower
+"Sklansky, odd bits only",Han-Carlson,area_um2,-20.8,-26.1,-15.5,lower
+"Sklansky, odd bits only",Han-Carlson,mosfets_without_hold,-15.4,-18.7,-12.1,lower
+"Sklansky, odd bits only",Han-Carlson,area_without_hold,-13.0,-15.5,-10.5,lower
+"Sklansky, odd bits only",Kogge-Stone,delay_ns,-0.8,-3.2,1.7,tie
+"Sklansky, odd bits only",Kogge-Stone,mosfets,-25.3,-27.7,-22.9,lower
+"Sklansky, odd bits only",Kogge-Stone,area_um2,-26.6,-29.8,-23.5,lower
+"Sklansky, odd bits only",Kogge-Stone,mosfets_without_hold,-22.6,-23.4,-21.9,lower
+"Sklansky, odd bits only",Kogge-Stone,area_without_hold,-23.2,-23.7,-22.7,lower
+"Sklansky, odd bits only",Brent-Kung,delay_ns,-5.0,-6.8,-3.2,lower
+"Sklansky, odd bits only",Brent-Kung,mosfets,-8.2,-12.3,-4.0,lower
+"Sklansky, odd bits only",Brent-Kung,area_um2,-7.6,-13.3,-1.9,lower
+"Sklansky, odd bits only",Brent-Kung,mosfets_without_hold,-3.4,-4.6,-2.3,lower
+"Sklansky, odd bits only",Brent-Kung,area_without_hold,-0.4,-1.2,0.5,tie
+"Sklansky, odd bits only",Ripple,delay_ns,-70.5,-73.6,-67.4,lower
+"Sklansky, odd bits only",Ripple,mosfets,-21.8,-24.1,-19.4,lower
+"Sklansky, odd bits only",Ripple,area_um2,-19.9,-21.7,-18.0,lower
+"Sklansky, odd bits only",Ripple,mosfets_without_hold,-14.3,-17.3,-11.2,lower
+"Sklansky, odd bits only",Ripple,area_without_hold,-7.5,-10.2,-4.7,lower
+"Sklansky, odd bits only","Sklansky, shared XOR",delay_ns,4.6,1.9,7.3,higher
+"Sklansky, odd bits only","Sklansky, shared XOR",mosfets,-3.1,-4.1,-2.1,lower
+"Sklansky, odd bits only","Sklansky, shared XOR",area_um2,-5.8,-6.7,-4.9,lower
+"Sklansky, odd bits only","Sklansky, shared XOR",mosfets_without_hold,-3.3,-4.3,-2.3,lower
+"Sklansky, odd bits only","Sklansky, shared XOR",area_without_hold,-6.6,-7.4,-5.8,lower
+"Sklansky, odd bits only",Lean fast,delay_ns,4.0,1.1,7.0,higher
+"Sklansky, odd bits only",Lean fast,mosfets,3.3,1.9,4.6,higher
+"Sklansky, odd bits only",Lean fast,area_um2,4.9,3.9,5.9,higher
+"Sklansky, odd bits only",Lean fast,mosfets_without_hold,5.9,3.8,8.1,higher
+"Sklansky, odd bits only",Lean fast,area_without_hold,9.3,7.6,10.9,higher
+"Sklansky, odd bits only",Lean A,delay_ns,-0.6,-2.8,1.7,tie
+"Sklansky, odd bits only",Lean A,mosfets,6.3,4.8,7.8,higher
+"Sklansky, odd bits only",Lean A,area_um2,8.5,7.3,9.6,higher
+"Sklansky, odd bits only",Lean A,mosfets_without_hold,9.4,7.2,11.7,higher
+"Sklansky, odd bits only",Lean A,area_without_hold,13.8,12.0,15.5,higher
+"Sklansky, odd bits only",Lean B,delay_ns,-0.7,-3.8,2.3,tie
+"Sklansky, odd bits only",Lean B,mosfets,7.6,5.9,9.2,higher
+"Sklansky, odd bits only",Lean B,area_um2,8.2,6.7,9.7,higher
+"Sklansky, odd bits only",Lean B,mosfets_without_hold,10.9,8.5,13.2,higher
+"Sklansky, odd bits only",Lean B,area_without_hold,13.2,11.4,15.0,higher
+"Sklansky, odd bits only",Lean C,delay_ns,1.4,-0.9,3.6,tie
+"Sklansky, odd bits only",Lean C,mosfets,9.3,7.6,10.9,higher
+"Sklansky, odd bits only",Lean C,area_um2,10.0,8.6,11.3,higher
+"Sklansky, odd bits only",Lean C,mosfets_without_hold,12.3,10.5,14.2,higher
+"Sklansky, odd bits only",Lean C,area_without_hold,14.7,13.2,16.2,higher
+"Sklansky, odd bits only",Lean D,delay_ns,0.5,-1.8,2.9,tie
+"Sklansky, odd bits only",Lean D,mosfets,7.3,5.5,9.2,higher
+"Sklansky, odd bits only",Lean D,area_um2,7.8,6.1,9.6,higher
+"Sklansky, odd bits only",Lean D,mosfets_without_hold,10.4,8.6,12.3,higher
+"Sklansky, odd bits only",Lean D,area_without_hold,12.5,11.1,14.0,higher
+"Sklansky, odd bits only",Lean E,delay_ns,5.1,2.5,7.8,higher
+"Sklansky, odd bits only",Lean E,mosfets,2.9,0.9,4.9,tie
+"Sklansky, odd bits only",Lean E,area_um2,4.9,2.6,7.2,higher
+"Sklansky, odd bits only",Lean E,mosfets_without_hold,4.5,3.0,5.9,higher
+"Sklansky, odd bits only",Lean E,area_without_hold,7.7,6.6,8.7,higher
+"Sklansky, odd bits only",Lean F,delay_ns,0.5,-2.2,3.1,tie
+"Sklansky, odd bits only",Lean F,mosfets,-2.6,-4.3,-1.0,tie
+"Sklansky, odd bits only",Lean F,area_um2,-1.9,-3.5,-0.3,tie
+"Sklansky, odd bits only",Lean F,mosfets_without_hold,2.0,0.3,3.7,tie
+"Sklansky, odd bits only",Lean F,area_without_hold,5.2,4.0,6.5,higher
+"Sklansky, odd bits only","Jump 2-6-14-8, a",delay_ns,4.4,2.3,6.4,higher
+"Sklansky, odd bits only","Jump 2-6-14-8, a",mosfets,8.9,7.7,10.0,higher
+"Sklansky, odd bits only","Jump 2-6-14-8, a",area_um2,7.0,5.7,8.3,higher
+"Sklansky, odd bits only","Jump 2-6-14-8, a",mosfets_without_hold,14.8,14.0,15.6,higher
+"Sklansky, odd bits only","Jump 2-6-14-8, a",area_without_hold,15.0,14.4,15.6,higher
+"Sklansky, odd bits only","Jump 2-6-14-8, b",delay_ns,4.6,2.6,6.7,higher
+"Sklansky, odd bits only","Jump 2-6-14-8, b",mosfets,10.4,7.6,13.3,higher
+"Sklansky, odd bits only","Jump 2-6-14-8, b",area_um2,7.5,4.2,10.9,higher
+"Sklansky, odd bits only","Jump 2-6-14-8, b",mosfets_without_hold,19.2,17.7,20.7,higher
+"Sklansky, odd bits only","Jump 2-6-14-8, b",area_without_hold,19.2,18.1,20.2,higher
+"Sklansky, odd bits only","Jump 2-6-10-12, a",delay_ns,4.2,1.9,6.5,higher
+"Sklansky, odd bits only","Jump 2-6-10-12, a",mosfets,8.7,5.9,11.4,higher
+"Sklansky, odd bits only","Jump 2-6-10-12, a",area_um2,7.1,5.0,9.2,higher
+"Sklansky, odd bits only","Jump 2-6-10-12, a",mosfets_without_hold,10.8,7.6,14.0,higher
+"Sklansky, odd bits only","Jump 2-6-10-12, a",area_without_hold,9.8,7.4,12.2,higher
+"Sklansky, odd bits only","Jump 2-6-10-12, b",delay_ns,4.6,2.5,6.7,higher
+"Sklansky, odd bits only","Jump 2-6-10-12, b",mosfets,3.1,2.1,4.1,higher
+"Sklansky, odd bits only","Jump 2-6-10-12, b",area_um2,3.6,2.5,4.7,higher
+"Sklansky, odd bits only","Jump 2-6-10-12, b",mosfets_without_hold,5.3,4.1,6.5,higher
+"Sklansky, odd bits only","Jump 2-6-10-12, b",area_without_hold,7.0,5.9,8.1,higher
+"Sklansky, odd bits only",Lean small 1,delay_ns,-8.0,-10.8,-5.2,lower
+"Sklansky, odd bits only",Lean small 1,mosfets,0.6,-4.5,5.7,tie
+"Sklansky, odd bits only",Lean small 1,area_um2,4.5,0.8,8.2,higher
+"Sklansky, odd bits only",Lean small 1,mosfets_without_hold,3.0,-3.5,9.5,tie
+"Sklansky, odd bits only",Lean small 1,area_without_hold,9.3,4.1,14.5,higher
+"Sklansky, odd bits only",Lean small 2,delay_ns,-8.9,-13.2,-4.6,lower
+"Sklansky, odd bits only",Lean small 2,mosfets,8.3,6.8,9.8,higher
+"Sklansky, odd bits only",Lean small 2,area_um2,10.0,8.8,11.2,higher
+"Sklansky, odd bits only",Lean small 2,mosfets_without_hold,13.5,11.5,15.4,higher
+"Sklansky, odd bits only",Lean small 2,area_without_hold,18.3,16.8,19.8,higher
+"Sklansky, odd bits only",Lean small 3,delay_ns,-16.3,-20.1,-12.5,lower
+"Sklansky, odd bits only",Lean small 3,mosfets,6.7,2.2,11.1,higher
+"Sklansky, odd bits only",Lean small 3,area_um2,8.8,5.5,12.1,higher
+"Sklansky, odd bits only",Lean small 3,mosfets_without_hold,12.6,7.0,18.2,higher
+"Sklansky, odd bits only",Lean small 3,area_without_hold,18.5,14.0,23.1,higher
+"Sklansky, odd bits only",Lean small 4,delay_ns,-24.2,-27.0,-21.3,lower
+"Sklansky, odd bits only",Lean small 4,mosfets,1.8,-1.9,5.4,tie
+"Sklansky, odd bits only",Lean small 4,area_um2,8.3,6.2,10.5,higher
+"Sklansky, odd bits only",Lean small 4,mosfets_without_hold,1.9,-3.6,7.4,tie
+"Sklansky, odd bits only",Lean small 4,area_without_hold,10.1,5.6,14.6,higher
+"Sklansky, odd bits only",Shared-bottom ripple,delay_ns,-70.6,-73.5,-67.8,lower
+"Sklansky, odd bits only",Shared-bottom ripple,mosfets,-10.9,-13.0,-8.8,lower
+"Sklansky, odd bits only",Shared-bottom ripple,area_um2,3.8,1.8,5.7,higher
+"Sklansky, odd bits only",Shared-bottom ripple,mosfets_without_hold,-19.3,-21.9,-16.8,lower
+"Sklansky, odd bits only",Shared-bottom ripple,area_without_hold,-8.9,-11.3,-6.5,lower
+"Sklansky, odd bits only",Sum-reuse ripple,delay_ns,-79.8,-81.3,-78.2,lower
+"Sklansky, odd bits only",Sum-reuse ripple,mosfets,40.6,36.7,44.6,higher
+"Sklansky, odd bits only",Sum-reuse ripple,area_um2,57.0,53.6,60.4,higher
+"Sklansky, odd bits only",Sum-reuse ripple,mosfets_without_hold,27.4,23.0,31.7,higher
+"Sklansky, odd bits only",Sum-reuse ripple,area_without_hold,37.4,33.6,41.3,higher
+Lean fast,Small hybrid,delay_ns,-1.8,-4.5,0.8,tie
+Lean fast,Small hybrid,mosfets,2.3,0.7,4.0,tie
+Lean fast,Small hybrid,area_um2,-3.2,-4.6,-1.7,lower
+Lean fast,Small hybrid,mosfets_without_hold,2.0,-0.2,4.2,tie
+Lean fast,Small hybrid,area_without_hold,-5.0,-6.6,-3.4,lower
+Lean fast,Fast hybrid,delay_ns,1.0,-1.8,3.9,tie
+Lean fast,Fast hybrid,mosfets,-2.2,-3.6,-0.7,tie
+Lean fast,Fast hybrid,area_um2,-5.4,-6.6,-4.2,lower
+Lean fast,Fast hybrid,mosfets_without_hold,-5.0,-7.0,-2.9,lower
+Lean fast,Fast hybrid,area_without_hold,-10.0,-11.5,-8.5,lower
+Lean fast,Sklansky,delay_ns,-2.6,-6.4,1.1,tie
+Lean fast,Sklansky,mosfets,-17.8,-22.6,-12.9,lower
+Lean fast,Sklansky,area_um2,-20.6,-27.0,-14.2,lower
+Lean fast,Sklansky,mosfets_without_hold,-16.6,-18.5,-14.8,lower
+Lean fast,Sklansky,area_without_hold,-19.7,-21.1,-18.4,lower
+Lean fast,Han-Carlson,delay_ns,-3.9,-6.5,-1.3,lower
+Lean fast,Han-Carlson,mosfets,-23.2,-26.9,-19.5,lower
+Lean fast,Han-Carlson,area_um2,-24.5,-29.8,-19.2,lower
+Lean fast,Han-Carlson,mosfets_without_hold,-20.1,-23.6,-16.7,lower
+Lean fast,Han-Carlson,area_without_hold,-20.4,-23.0,-17.7,lower
+Lean fast,Kogge-Stone,delay_ns,-4.6,-7.5,-1.7,lower
+Lean fast,Kogge-Stone,mosfets,-27.7,-30.2,-25.2,lower
+Lean fast,Kogge-Stone,area_um2,-30.1,-33.2,-26.9,lower
+Lean fast,Kogge-Stone,mosfets_without_hold,-27.0,-28.6,-25.3,lower
+Lean fast,Kogge-Stone,area_without_hold,-29.7,-30.9,-28.5,lower
+Lean fast,Brent-Kung,delay_ns,-8.7,-11.1,-6.4,lower
+Lean fast,Brent-Kung,mosfets,-11.1,-15.3,-6.9,lower
+Lean fast,Brent-Kung,area_um2,-11.9,-17.6,-6.2,lower
+Lean fast,Brent-Kung,mosfets_without_hold,-8.9,-11.0,-6.8,lower
+Lean fast,Brent-Kung,area_without_hold,-8.8,-10.4,-7.2,lower
+Lean fast,Ripple,delay_ns,-71.6,-74.7,-68.5,lower
+Lean fast,Ripple,mosfets,-24.2,-26.7,-21.8,lower
+Lean fast,Ripple,area_um2,-23.6,-25.5,-21.7,lower
+Lean fast,Ripple,mosfets_without_hold,-19.1,-22.3,-15.8,lower
+Lean fast,Ripple,area_without_hold,-15.3,-18.2,-12.4,lower
+Lean fast,"Sklansky, shared XOR",delay_ns,0.5,-2.6,3.6,tie
+Lean fast,"Sklansky, shared XOR",mosfets,-6.2,-7.6,-4.7,lower
+Lean fast,"Sklansky, shared XOR",area_um2,-10.2,-11.2,-9.2,lower
+Lean fast,"Sklansky, shared XOR",mosfets_without_hold,-8.7,-10.8,-6.6,lower
+Lean fast,"Sklansky, shared XOR",area_without_hold,-14.5,-16.0,-13.0,lower
+Lean fast,"Sklansky, odd bits only",delay_ns,-3.9,-6.7,-1.1,lower
+Lean fast,"Sklansky, odd bits only",mosfets,-3.2,-4.5,-1.9,lower
+Lean fast,"Sklansky, odd bits only",area_um2,-4.7,-5.6,-3.7,lower
+Lean fast,"Sklansky, odd bits only",mosfets_without_hold,-5.6,-7.6,-3.6,lower
+Lean fast,"Sklansky, odd bits only",area_without_hold,-8.5,-10.0,-7.0,lower
+Lean fast,Lean A,delay_ns,-4.4,-7.2,-1.7,lower
+Lean fast,Lean A,mosfets,2.9,1.1,4.8,tie
+Lean fast,Lean A,area_um2,3.4,2.1,4.7,higher
+Lean fast,Lean A,mosfets_without_hold,3.3,0.4,6.2,higher
+Lean fast,Lean A,area_without_hold,4.1,1.9,6.3,higher
+Lean fast,Lean B,delay_ns,-4.6,-8.0,-1.2,lower
+Lean fast,Lean B,mosfets,4.1,2.2,6.1,higher
+Lean fast,Lean B,area_um2,3.1,1.5,4.8,higher
+Lean fast,Lean B,mosfets_without_hold,4.6,1.7,7.6,higher
+Lean fast,Lean B,area_without_hold,3.6,1.4,5.8,higher
+Lean fast,Lean C,delay_ns,-2.6,-5.3,0.2,tie
+Lean fast,Lean C,mosfets,5.8,3.8,7.8,higher
+Lean fast,Lean C,area_um2,4.8,3.3,6.3,higher
+Lean fast,Lean C,mosfets_without_hold,6.0,3.4,8.7,higher
+Lean fast,Lean C,area_without_hold,5.0,2.9,7.0,higher
+Lean fast,Lean D,delay_ns,-3.4,-6.2,-0.5,lower
+Lean fast,Lean D,mosfets,3.9,1.8,6.0,higher
+Lean fast,Lean D,area_um2,2.8,1.0,4.6,tie
+Lean fast,Lean D,mosfets_without_hold,4.3,1.6,6.9,higher
+Lean fast,Lean D,area_without_hold,3.0,0.9,5.0,tie
+Lean fast,Lean E,delay_ns,1.0,-2.0,4.1,tie
+Lean fast,Lean E,mosfets,-0.4,-2.5,1.8,tie
+Lean fast,Lean E,area_um2,0.0,-2.3,2.3,tie
+Lean fast,Lean E,mosfets_without_hold,-1.4,-3.8,1.0,tie
+Lean fast,Lean E,area_without_hold,-1.5,-3.3,0.3,tie
+Lean fast,Lean F,delay_ns,-3.4,-6.5,-0.4,lower
+Lean fast,Lean F,mosfets,-5.7,-7.7,-3.8,lower
+Lean fast,Lean F,area_um2,-6.5,-8.2,-4.8,lower
+Lean fast,Lean F,mosfets_without_hold,-3.7,-6.2,-1.3,lower
+Lean fast,Lean F,area_without_hold,-3.7,-5.5,-1.9,lower
+Lean fast,"Jump 2-6-14-8, a",delay_ns,0.3,-2.3,2.9,tie
+Lean fast,"Jump 2-6-14-8, a",mosfets,5.4,3.8,7.0,higher
+Lean fast,"Jump 2-6-14-8, a",area_um2,2.0,0.6,3.4,tie
+Lean fast,"Jump 2-6-14-8, a",mosfets_without_hold,8.4,6.0,10.7,higher
+Lean fast,"Jump 2-6-14-8, a",area_without_hold,5.2,3.5,7.0,higher
+Lean fast,"Jump 2-6-14-8, b",delay_ns,0.6,-2.1,3.2,tie
+Lean fast,"Jump 2-6-14-8, b",mosfets,6.9,3.9,9.9,higher
+Lean fast,"Jump 2-6-14-8, b",area_um2,2.5,-0.9,5.9,tie
+Lean fast,"Jump 2-6-14-8, b",mosfets_without_hold,12.5,9.9,15.1,higher
+Lean fast,"Jump 2-6-14-8, b",area_without_hold,9.1,7.1,11.0,higher
+Lean fast,"Jump 2-6-10-12, a",delay_ns,0.1,-2.6,2.9,tie
+Lean fast,"Jump 2-6-10-12, a",mosfets,5.2,2.3,8.1,higher
+Lean fast,"Jump 2-6-10-12, a",area_um2,2.1,-0.0,4.2,tie
+Lean fast,"Jump 2-6-10-12, a",mosfets_without_hold,4.6,1.0,8.2,higher
+Lean fast,"Jump 2-6-10-12, a",area_without_hold,0.5,-2.2,3.2,tie
+Lean fast,"Jump 2-6-10-12, b",delay_ns,0.5,-2.2,3.2,tie
+Lean fast,"Jump 2-6-10-12, b",mosfets,-0.2,-1.7,1.3,tie
+Lean fast,"Jump 2-6-10-12, b",area_um2,-1.2,-2.4,0.0,tie
+Lean fast,"Jump 2-6-10-12, b",mosfets_without_hold,-0.6,-2.9,1.7,tie
+Lean fast,"Jump 2-6-10-12, b",area_without_hold,-2.1,-3.8,-0.3,tie
+Lean fast,Lean small 1,delay_ns,-11.6,-14.6,-8.5,lower
+Lean fast,Lean small 1,mosfets,-2.6,-7.7,2.6,tie
+Lean fast,Lean small 1,area_um2,-0.3,-4.1,3.4,tie
+Lean fast,Lean small 1,mosfets_without_hold,-2.8,-9.4,3.9,tie
+Lean fast,Lean small 1,area_without_hold,0.0,-5.2,5.3,tie
+Lean fast,Lean small 2,delay_ns,-12.4,-16.8,-8.0,lower
+Lean fast,Lean small 2,mosfets,4.8,3.0,6.7,higher
+Lean fast,Lean small 2,area_um2,4.9,3.5,6.2,higher
+Lean fast,Lean small 2,mosfets_without_hold,7.1,4.4,9.9,higher
+Lean fast,Lean small 2,area_without_hold,8.3,6.1,10.4,higher
+Lean fast,Lean small 3,delay_ns,-19.5,-23.5,-15.6,lower
+Lean fast,Lean small 3,mosfets,3.3,-1.2,7.7,tie
+Lean fast,Lean small 3,area_um2,3.7,0.4,7.1,higher
+Lean fast,Lean small 3,mosfets_without_hold,6.3,0.5,12.0,higher
+Lean fast,Lean small 3,area_without_hold,8.5,3.8,13.2,higher
+Lean fast,Lean small 4,delay_ns,-27.1,-30.2,-24.1,lower
+Lean fast,Lean small 4,mosfets,-1.4,-5.2,2.3,tie
+Lean fast,Lean small 4,area_um2,3.3,1.1,5.5,higher
+Lean fast,Lean small 4,mosfets_without_hold,-3.8,-9.4,1.9,tie
+Lean fast,Lean small 4,area_without_hold,0.8,-3.8,5.4,tie
+Lean fast,Shared-bottom ripple,delay_ns,-71.8,-74.6,-68.9,lower
+Lean fast,Shared-bottom ripple,mosfets,-13.8,-16.0,-11.6,lower
+Lean fast,Shared-bottom ripple,area_um2,-1.1,-3.1,0.9,tie
+Lean fast,Shared-bottom ripple,mosfets_without_hold,-23.9,-26.6,-21.1,lower
+Lean fast,Shared-bottom ripple,area_without_hold,-16.6,-19.2,-14.1,lower
+Lean fast,Sum-reuse ripple,delay_ns,-80.6,-82.1,-79.0,lower
+Lean fast,Sum-reuse ripple,mosfets,36.2,32.1,40.3,higher
+Lean fast,Sum-reuse ripple,area_um2,49.7,46.2,53.2,higher
+Lean fast,Sum-reuse ripple,mosfets_without_hold,20.2,15.5,24.9,higher
+Lean fast,Sum-reuse ripple,area_without_hold,25.8,21.7,29.8,higher
+Lean A,Small hybrid,delay_ns,2.7,0.7,4.7,tie
+Lean A,Small hybrid,mosfets,-0.5,-2.3,1.2,tie
+Lean A,Small hybrid,area_um2,-6.3,-7.8,-4.9,lower
+Lean A,Small hybrid,mosfets_without_hold,-1.3,-3.5,1.0,tie
+Lean A,Small hybrid,area_without_hold,-8.8,-10.4,-7.2,lower
+Lean A,Fast hybrid,delay_ns,5.7,3.4,8.0,higher
+Lean A,Fast hybrid,mosfets,-4.9,-6.5,-3.4,lower
+Lean A,Fast hybrid,area_um2,-8.5,-9.8,-7.2,lower
+Lean A,Fast hybrid,mosfets_without_hold,-8.0,-10.1,-5.9,lower
+Lean A,Fast hybrid,area_without_hold,-13.6,-15.0,-12.1,lower
+Lean A,Sklansky,delay_ns,1.9,-1.6,5.3,tie
+Lean A,Sklansky,mosfets,-20.1,-25.0,-15.2,lower
+Lean A,Sklansky,area_um2,-23.2,-29.6,-16.8,lower
+Lean A,Sklansky,mosfets_without_hold,-19.3,-21.1,-17.4,lower
+Lean A,Sklansky,area_without_hold,-22.9,-24.3,-21.6,lower
+Lean A,Han-Carlson,delay_ns,0.6,-1.4,2.5,tie
+Lean A,Han-Carlson,mosfets,-25.4,-29.0,-21.7,lower
+Lean A,Han-Carlson,area_um2,-27.0,-32.2,-21.7,lower
+Lean A,Han-Carlson,mosfets_without_hold,-22.7,-26.1,-19.2,lower
+Lean A,Han-Carlson,area_without_hold,-23.5,-26.2,-20.9,lower
+Lean A,Kogge-Stone,delay_ns,-0.2,-2.6,2.2,tie
+Lean A,Kogge-Stone,mosfets,-29.7,-32.2,-27.2,lower
+Lean A,Kogge-Stone,area_um2,-32.4,-35.5,-29.2,lower
+Lean A,Kogge-Stone,mosfets_without_hold,-29.3,-30.9,-27.7,lower
+Lean A,Kogge-Stone,area_without_hold,-32.5,-33.7,-31.3,lower
+Lean A,Brent-Kung,delay_ns,-4.5,-6.1,-2.8,lower
+Lean A,Brent-Kung,mosfets,-13.6,-17.8,-9.4,lower
+Lean A,Brent-Kung,area_um2,-14.8,-20.5,-9.1,lower
+Lean A,Brent-Kung,mosfets_without_hold,-11.8,-13.9,-9.7,lower
+Lean A,Brent-Kung,area_without_hold,-12.5,-14.1,-10.8,lower
+Lean A,Ripple,delay_ns,-70.3,-73.4,-67.2,lower
+Lean A,Ripple,mosfets,-26.4,-28.8,-23.9,lower
+Lean A,Ripple,area_um2,-26.1,-28.0,-24.2,lower
+Lean A,Ripple,mosfets_without_hold,-21.7,-24.9,-18.4,lower
+Lean A,Ripple,area_without_hold,-18.7,-21.5,-15.8,lower
+Lean A,"Sklansky, shared XOR",delay_ns,5.2,2.6,7.8,higher
+Lean A,"Sklansky, shared XOR",mosfets,-8.8,-10.4,-7.3,lower
+Lean A,"Sklansky, shared XOR",area_um2,-13.1,-14.3,-12.0,lower
+Lean A,"Sklansky, shared XOR",mosfets_without_hold,-11.6,-13.7,-9.5,lower
+Lean A,"Sklansky, shared XOR",area_without_hold,-17.9,-19.4,-16.4,lower
+Lean A,"Sklansky, odd bits only",delay_ns,0.6,-1.7,2.9,tie
+Lean A,"Sklansky, odd bits only",mosfets,-5.9,-7.3,-4.5,lower
+Lean A,"Sklansky, odd bits only",area_um2,-7.8,-8.9,-6.7,lower
+Lean A,"Sklansky, odd bits only",mosfets_without_hold,-8.6,-10.7,-6.6,lower
+Lean A,"Sklansky, odd bits only",area_without_hold,-12.1,-13.6,-10.6,lower
+Lean A,Lean fast,delay_ns,4.6,1.8,7.5,higher
+Lean A,Lean fast,mosfets,-2.8,-4.6,-1.0,tie
+Lean A,Lean fast,area_um2,-3.3,-4.5,-2.0,lower
+Lean A,Lean fast,mosfets_without_hold,-3.2,-6.0,-0.4,lower
+Lean A,Lean fast,area_without_hold,-4.0,-6.1,-1.8,lower
+Lean A,Lean B,delay_ns,-0.2,-3.2,2.8,tie
+Lean A,Lean B,mosfets,1.2,-0.8,3.2,tie
+Lean A,Lean B,area_um2,-0.2,-1.9,1.4,tie
+Lean A,Lean B,mosfets_without_hold,1.3,-1.7,4.2,tie
+Lean A,Lean B,area_without_hold,-0.5,-2.7,1.7,tie
+Lean A,Lean C,delay_ns,1.9,-0.2,4.1,tie
+Lean A,Lean C,mosfets,2.8,0.7,4.8,tie
+Lean A,Lean C,area_um2,1.4,-0.2,3.0,tie
+Lean A,Lean C,mosfets_without_hold,2.6,-0.1,5.3,tie
+Lean A,Lean C,area_without_hold,0.8,-1.3,2.9,tie
+Lean A,Lean D,delay_ns,1.1,-1.2,3.4,tie
+Lean A,Lean D,mosfets,1.0,-1.2,3.1,tie
+Lean A,Lean D,area_um2,-0.6,-2.5,1.3,tie
+Lean A,Lean D,mosfets_without_hold,0.9,-1.7,3.6,tie
+Lean A,Lean D,area_without_hold,-1.1,-3.1,0.9,tie
+Lean A,Lean E,delay_ns,5.7,3.2,8.3,higher
+Lean A,Lean E,mosfets,-3.2,-5.4,-0.9,lower
+Lean A,Lean E,area_um2,-3.3,-5.6,-0.9,lower
+Lean A,Lean E,mosfets_without_hold,-4.6,-6.9,-2.2,lower
+Lean A,Lean E,area_without_hold,-5.4,-7.2,-3.6,lower
+Lean A,Lean F,delay_ns,1.0,-1.6,3.6,tie
+Lean A,Lean F,mosfets,-8.4,-10.4,-6.4,lower
+Lean A,Lean F,area_um2,-9.5,-11.3,-7.8,lower
+Lean A,Lean F,mosfets_without_hold,-6.8,-9.3,-4.4,lower
+Lean A,Lean F,area_without_hold,-7.5,-9.4,-5.7,lower
+Lean A,"Jump 2-6-14-8, a",delay_ns,5.0,3.1,6.9,higher
+Lean A,"Jump 2-6-14-8, a",mosfets,2.4,0.7,4.1,tie
+Lean A,"Jump 2-6-14-8, a",area_um2,-1.3,-2.8,0.1,tie
+Lean A,"Jump 2-6-14-8, a",mosfets_without_hold,4.9,2.5,7.3,higher
+Lean A,"Jump 2-6-14-8, a",area_without_hold,1.1,-0.7,2.8,tie
+Lean A,"Jump 2-6-14-8, b",delay_ns,5.2,3.3,7.1,higher
+Lean A,"Jump 2-6-14-8, b",mosfets,3.9,0.9,6.9,higher
+Lean A,"Jump 2-6-14-8, b",area_um2,-0.8,-4.3,2.6,tie
+Lean A,"Jump 2-6-14-8, b",mosfets_without_hold,8.9,6.3,11.6,higher
+Lean A,"Jump 2-6-14-8, b",area_without_hold,4.7,2.8,6.7,higher
+Lean A,"Jump 2-6-10-12, a",delay_ns,4.8,2.6,6.9,higher
+Lean A,"Jump 2-6-10-12, a",mosfets,2.2,-0.7,5.1,tie
+Lean A,"Jump 2-6-10-12, a",area_um2,-1.2,-3.4,0.9,tie
+Lean A,"Jump 2-6-10-12, a",mosfets_without_hold,1.2,-2.3,4.8,tie
+Lean A,"Jump 2-6-10-12, a",area_without_hold,-3.5,-6.2,-0.8,lower
+Lean A,"Jump 2-6-10-12, b",delay_ns,5.1,3.2,7.1,higher
+Lean A,"Jump 2-6-10-12, b",mosfets,-3.0,-4.6,-1.4,lower
+Lean A,"Jump 2-6-10-12, b",area_um2,-4.5,-5.8,-3.1,lower
+Lean A,"Jump 2-6-10-12, b",mosfets_without_hold,-3.8,-6.1,-1.5,lower
+Lean A,"Jump 2-6-10-12, b",area_without_hold,-5.9,-7.7,-4.2,lower
+Lean A,Lean small 1,delay_ns,-7.5,-10.2,-4.7,lower
+Lean A,Lean small 1,mosfets,-5.3,-10.5,-0.2,lower
+Lean A,Lean small 1,area_um2,-3.6,-7.4,0.1,tie
+Lean A,Lean small 1,mosfets_without_hold,-5.9,-12.5,0.7,tie
+Lean A,Lean small 1,area_without_hold,-3.9,-9.2,1.3,tie
+Lean A,Lean small 2,delay_ns,-8.4,-12.6,-4.1,lower
+Lean A,Lean small 2,mosfets,1.9,-0.1,3.8,tie
+Lean A,Lean small 2,area_um2,1.4,-0.0,2.9,tie
+Lean A,Lean small 2,mosfets_without_hold,3.7,0.9,6.4,higher
+Lean A,Lean small 2,area_without_hold,4.0,1.8,6.1,higher
+Lean A,Lean small 3,delay_ns,-15.8,-19.6,-12.0,lower
+Lean A,Lean small 3,mosfets,0.3,-4.2,4.9,tie
+Lean A,Lean small 3,area_um2,0.3,-3.0,3.7,tie
+Lean A,Lean small 3,mosfets_without_hold,2.9,-2.9,8.6,tie
+Lean A,Lean small 3,area_without_hold,4.2,-0.5,8.9,tie
+Lean A,Lean small 4,delay_ns,-23.8,-26.6,-20.9,lower
+Lean A,Lean small 4,mosfets,-4.2,-8.0,-0.5,lower
+Lean A,Lean small 4,area_um2,-0.1,-2.3,2.1,tie
+Lean A,Lean small 4,mosfets_without_hold,-6.9,-12.5,-1.2,lower
+Lean A,Lean small 4,area_without_hold,-3.2,-7.8,1.4,tie
+Lean A,Shared-bottom ripple,delay_ns,-70.5,-73.3,-67.6,lower
+Lean A,Shared-bottom ripple,mosfets,-16.2,-18.5,-14.0,lower
+Lean A,Shared-bottom ripple,area_um2,-4.3,-6.4,-2.3,lower
+Lean A,Shared-bottom ripple,mosfets_without_hold,-26.3,-29.1,-23.5,lower
+Lean A,Shared-bottom ripple,area_without_hold,-19.9,-22.5,-17.4,lower
+Lean A,Sum-reuse ripple,delay_ns,-79.7,-81.2,-78.1,lower
+Lean A,Sum-reuse ripple,mosfets,32.3,28.2,36.5,higher
+Lean A,Sum-reuse ripple,area_um2,44.8,41.2,48.3,higher
+Lean A,Sum-reuse ripple,mosfets_without_hold,16.4,11.7,21.1,higher
+Lean A,Sum-reuse ripple,area_without_hold,20.8,16.7,24.8,higher
+Lean B,Small hybrid,delay_ns,2.9,-0.1,5.9,tie
+Lean B,Small hybrid,mosfets,-1.7,-3.6,0.1,tie
+Lean B,Small hybrid,area_um2,-6.1,-7.8,-4.4,lower
+Lean B,Small hybrid,mosfets_without_hold,-2.5,-4.8,-0.3,tie
+Lean B,Small hybrid,area_without_hold,-8.3,-10.0,-6.7,lower
+Lean B,Fast hybrid,delay_ns,5.9,2.7,9.1,higher
+Lean B,Fast hybrid,mosfets,-6.1,-7.7,-4.4,lower
+Lean B,Fast hybrid,area_um2,-8.3,-9.8,-6.7,lower
+Lean B,Fast hybrid,mosfets_without_hold,-9.2,-11.3,-7.1,lower
+Lean B,Fast hybrid,area_without_hold,-13.1,-14.7,-11.6,lower
+Lean B,Sklansky,delay_ns,2.1,-1.9,6.0,tie
+Lean B,Sklansky,mosfets,-21.0,-25.9,-16.2,lower
+Lean B,Sklansky,area_um2,-23.0,-29.4,-16.6,lower
+Lean B,Sklansky,mosfets_without_hold,-20.3,-22.2,-18.4,lower
+Lean B,Sklansky,area_without_hold,-22.5,-24.0,-21.1,lower
+Lean B,Han-Carlson,delay_ns,0.8,-2.2,3.7,tie
+Lean B,Han-Carlson,mosfets,-26.3,-29.9,-22.6,lower
+Lean B,Han-Carlson,area_um2,-26.8,-32.1,-21.5,lower
+Lean B,Han-Carlson,mosfets_without_hold,-23.7,-27.1,-20.2,lower
+Lean B,Han-Carlson,area_without_hold,-23.1,-25.8,-20.5,lower
+Lean B,Kogge-Stone,delay_ns,-0.0,-3.2,3.1,tie
+Lean B,Kogge-Stone,mosfets,-30.6,-33.1,-28.1,lower
+Lean B,Kogge-Stone,area_um2,-32.2,-35.4,-29.0,lower
+Lean B,Kogge-Stone,mosfets_without_hold,-30.2,-31.9,-28.5,lower
+Lean B,Kogge-Stone,area_without_hold,-32.1,-33.4,-30.9,lower
+Lean B,Brent-Kung,delay_ns,-4.3,-7.0,-1.6,lower
+Lean B,Brent-Kung,mosfets,-14.6,-18.8,-10.4,lower
+Lean B,Brent-Kung,area_um2,-14.6,-20.3,-8.8,lower
+Lean B,Brent-Kung,mosfets_without_hold,-12.9,-15.1,-10.8,lower
+Lean B,Brent-Kung,area_without_hold,-12.0,-13.7,-10.3,lower
+Lean B,Ripple,delay_ns,-70.3,-73.4,-67.2,lower
+Lean B,Ripple,mosfets,-27.3,-29.7,-24.8,lower
+Lean B,Ripple,area_um2,-25.9,-27.9,-23.9,lower
+Lean B,Ripple,mosfets_without_hold,-22.7,-26.0,-19.4,lower
+Lean B,Ripple,area_without_hold,-18.2,-21.1,-15.4,lower
+Lean B,"Sklansky, shared XOR",delay_ns,5.4,2.0,8.7,higher
+Lean B,"Sklansky, shared XOR",mosfets,-9.9,-11.6,-8.3,lower
+Lean B,"Sklansky, shared XOR",area_um2,-12.9,-14.3,-11.5,lower
+Lean B,"Sklansky, shared XOR",mosfets_without_hold,-12.8,-14.9,-10.6,lower
+Lean B,"Sklansky, shared XOR",area_without_hold,-17.5,-19.0,-15.9,lower
+Lean B,"Sklansky, odd bits only",delay_ns,0.7,-2.4,3.8,tie
+Lean B,"Sklansky, odd bits only",mosfets,-7.0,-8.6,-5.5,lower
+Lean B,"Sklansky, odd bits only",area_um2,-7.6,-9.0,-6.2,lower
+Lean B,"Sklansky, odd bits only",mosfets_without_hold,-9.8,-11.9,-7.7,lower
+Lean B,"Sklansky, odd bits only",area_without_hold,-11.7,-13.2,-10.1,lower
+Lean B,Lean fast,delay_ns,4.8,1.3,8.3,higher
+Lean B,Lean fast,mosfets,-4.0,-5.9,-2.1,lower
+Lean B,Lean fast,area_um2,-3.0,-4.6,-1.5,lower
+Lean B,Lean fast,mosfets_without_hold,-4.4,-7.2,-1.6,lower
+Lean B,Lean fast,area_without_hold,-3.5,-5.6,-1.3,lower
+Lean B,Lean A,delay_ns,0.2,-2.8,3.2,tie
+Lean B,Lean A,mosfets,-1.2,-3.2,0.8,tie
+Lean B,Lean A,area_um2,0.2,-1.4,1.9,tie
+Lean B,Lean A,mosfets_without_hold,-1.3,-4.2,1.6,tie
+Lean B,Lean A,area_without_hold,0.5,-1.8,2.8,tie
+Lean B,Lean C,delay_ns,2.1,-0.9,5.2,tie
+Lean B,Lean C,mosfets,1.6,-0.6,3.7,tie
+Lean B,Lean C,area_um2,1.6,-0.2,3.5,tie
+Lean B,Lean C,mosfets_without_hold,1.3,-1.4,4.1,tie
+Lean B,Lean C,area_without_hold,1.3,-0.8,3.4,tie
+Lean B,Lean D,delay_ns,1.3,-1.8,4.4,tie
+Lean B,Lean D,mosfets,-0.2,-2.4,2.0,tie
+Lean B,Lean D,area_um2,-0.3,-2.4,1.7,tie
+Lean B,Lean D,mosfets_without_hold,-0.4,-3.1,2.3,tie
+Lean B,Lean D,area_without_hold,-0.6,-2.7,1.5,tie
+Lean B,Lean E,delay_ns,5.9,2.6,9.3,higher
+Lean B,Lean E,mosfets,-4.3,-6.6,-2.0,lower
+Lean B,Lean E,area_um2,-3.0,-5.5,-0.6,lower
+Lean B,Lean E,mosfets_without_hold,-5.8,-8.2,-3.4,lower
+Lean B,Lean E,area_without_hold,-4.9,-6.7,-3.0,lower
+Lean B,Lean F,delay_ns,1.2,-2.1,4.5,tie
+Lean B,Lean F,mosfets,-9.5,-11.5,-7.4,lower
+Lean B,Lean F,area_um2,-9.3,-11.2,-7.4,lower
+Lean B,Lean F,mosfets_without_hold,-8.0,-10.5,-5.5,lower
+Lean B,Lean F,area_without_hold,-7.0,-8.9,-5.1,lower
+Lean B,"Jump 2-6-14-8, a",delay_ns,5.1,2.2,8.1,higher
+Lean B,"Jump 2-6-14-8, a",mosfets,1.2,-0.6,3.0,tie
+Lean B,"Jump 2-6-14-8, a",area_um2,-1.1,-2.9,0.6,tie
+Lean B,"Jump 2-6-14-8, a",mosfets_without_hold,3.6,1.1,6.0,higher
+Lean B,"Jump 2-6-14-8, a",area_without_hold,1.6,-0.3,3.4,tie
+Lean B,"Jump 2-6-14-8, b",delay_ns,5.4,2.4,8.4,higher
+Lean B,"Jump 2-6-14-8, b",mosfets,2.7,-0.4,5.7,tie
+Lean B,"Jump 2-6-14-8, b",area_um2,-0.6,-4.1,2.9,tie
+Lean B,"Jump 2-6-14-8, b",mosfets_without_hold,7.5,4.9,10.2,higher
+Lean B,"Jump 2-6-14-8, b",area_without_hold,5.3,3.3,7.3,higher
+Lean B,"Jump 2-6-10-12, a",delay_ns,5.0,1.9,8.1,higher
+Lean B,"Jump 2-6-10-12, a",mosfets,1.0,-1.9,4.0,tie
+Lean B,"Jump 2-6-10-12, a",area_um2,-1.0,-3.3,1.3,tie
+Lean B,"Jump 2-6-10-12, a",mosfets_without_hold,-0.0,-3.7,3.6,tie
+Lean B,"Jump 2-6-10-12, a",area_without_hold,-3.0,-5.7,-0.3,lower
+Lean B,"Jump 2-6-10-12, b",delay_ns,5.3,2.3,8.3,higher
+Lean B,"Jump 2-6-10-12, b",mosfets,-4.2,-5.9,-2.4,lower
+Lean B,"Jump 2-6-10-12, b",area_um2,-4.2,-5.8,-2.6,lower
+Lean B,"Jump 2-6-10-12, b",mosfets_without_hold,-5.0,-7.3,-2.7,lower
+Lean B,"Jump 2-6-10-12, b",area_without_hold,-5.5,-7.3,-3.6,lower
+Lean B,Lean small 1,delay_ns,-7.3,-10.6,-4.0,lower
+Lean B,Lean small 1,mosfets,-6.5,-11.6,-1.3,lower
+Lean B,Lean small 1,area_um2,-3.4,-7.2,0.4,tie
+Lean B,Lean small 1,mosfets_without_hold,-7.1,-13.7,-0.5,lower
+Lean B,Lean small 1,area_without_hold,-3.5,-8.7,1.8,tie
+Lean B,Lean small 2,delay_ns,-8.2,-12.7,-3.7,lower
+Lean B,Lean small 2,mosfets,0.7,-1.4,2.7,tie
+Lean B,Lean small 2,area_um2,1.7,-0.1,3.4,tie
+Lean B,Lean small 2,mosfets_without_hold,2.4,-0.4,5.2,tie
+Lean B,Lean small 2,area_without_hold,4.5,2.3,6.7,higher
+Lean B,Lean small 3,delay_ns,-15.7,-19.7,-11.6,lower
+Lean B,Lean small 3,mosfets,-0.8,-5.4,3.7,tie
+Lean B,Lean small 3,area_um2,0.6,-2.8,4.0,tie
+Lean B,Lean small 3,mosfets_without_hold,1.6,-4.2,7.3,tie
+Lean B,Lean small 3,area_without_hold,4.7,0.0,9.4,higher
+Lean B,Lean small 4,delay_ns,-23.6,-26.8,-20.5,lower
+Lean B,Lean small 4,mosfets,-5.4,-9.1,-1.6,lower
+Lean B,Lean small 4,area_um2,0.1,-2.2,2.5,tie
+Lean B,Lean small 4,mosfets_without_hold,-8.0,-13.7,-2.4,lower
+Lean B,Lean small 4,area_without_hold,-2.7,-7.3,1.9,tie
+Lean B,Shared-bottom ripple,delay_ns,-70.4,-73.3,-67.6,lower
+Lean B,Shared-bottom ripple,mosfets,-17.2,-19.5,-14.9,lower
+Lean B,Shared-bottom ripple,area_um2,-4.1,-6.3,-1.9,lower
+Lean B,Shared-bottom ripple,mosfets_without_hold,-27.2,-30.0,-24.5,lower
+Lean B,Shared-bottom ripple,area_without_hold,-19.5,-22.1,-16.9,lower
+Lean B,Sum-reuse ripple,delay_ns,-79.6,-81.2,-78.1,lower
+Lean B,Sum-reuse ripple,mosfets,30.7,26.6,34.9,higher
+Lean B,Sum-reuse ripple,area_um2,45.1,41.4,48.8,higher
+Lean B,Sum-reuse ripple,mosfets_without_hold,14.9,10.2,19.6,higher
+Lean B,Sum-reuse ripple,area_without_hold,21.4,17.3,25.5,higher
+Lean C,Small hybrid,delay_ns,0.8,-1.2,2.7,tie
+Lean C,Small hybrid,mosfets,-3.2,-5.0,-1.4,lower
+Lean C,Small hybrid,area_um2,-7.6,-9.2,-6.0,lower
+Lean C,Small hybrid,mosfets_without_hold,-3.8,-5.6,-2.0,lower
+Lean C,Small hybrid,area_without_hold,-9.5,-10.8,-8.1,lower
+Lean C,Fast hybrid,delay_ns,3.7,1.5,5.9,higher
+Lean C,Fast hybrid,mosfets,-7.5,-9.1,-5.9,lower
+Lean C,Fast hybrid,area_um2,-9.7,-11.2,-8.3,lower
+Lean C,Fast hybrid,mosfets_without_hold,-10.4,-12.1,-8.7,lower
+Lean C,Fast hybrid,area_without_hold,-14.2,-15.5,-13.0,lower
+Lean C,Sklansky,delay_ns,-0.1,-3.5,3.4,tie
+Lean C,Sklansky,mosfets,-22.3,-27.1,-17.4,lower
+Lean C,Sklansky,area_um2,-24.3,-30.7,-17.8,lower
+Lean C,Sklansky,mosfets_without_hold,-21.4,-22.9,-19.8,lower
+Lean C,Sklansky,area_without_hold,-23.5,-24.7,-22.3,lower
+Lean C,Han-Carlson,delay_ns,-1.3,-3.2,0.5,tie
+Lean C,Han-Carlson,mosfets,-27.4,-31.1,-23.7,lower
+Lean C,Han-Carlson,area_um2,-28.0,-33.3,-22.7,lower
+Lean C,Han-Carlson,mosfets_without_hold,-24.7,-28.0,-21.3,lower
+Lean C,Han-Carlson,area_without_hold,-24.1,-26.7,-21.5,lower
+Lean C,Kogge-Stone,delay_ns,-2.1,-4.4,0.2,tie
+Lean C,Kogge-Stone,mosfets,-31.6,-34.1,-29.1,lower
+Lean C,Kogge-Stone,area_um2,-33.3,-36.5,-30.1,lower
+Lean C,Kogge-Stone,mosfets_without_hold,-31.1,-32.5,-29.8,lower
+Lean C,Kogge-Stone,area_without_hold,-33.0,-34.0,-32.0,lower
+Lean C,Brent-Kung,delay_ns,-6.3,-7.8,-4.8,lower
+Lean C,Brent-Kung,mosfets,-16.0,-20.2,-11.7,lower
+Lean C,Brent-Kung,area_um2,-16.0,-21.7,-10.2,lower
+Lean C,Brent-Kung,mosfets_without_hold,-14.0,-15.8,-12.3,lower
+Lean C,Brent-Kung,area_without_hold,-13.1,-14.5,-11.7,lower
+Lean C,Ripple,delay_ns,-70.9,-74.0,-67.8,lower
+Lean C,Ripple,mosfets,-28.4,-30.8,-25.9,lower
+Lean C,Ripple,area_um2,-27.1,-29.1,-25.2,lower
+Lean C,Ripple,mosfets_without_hold,-23.7,-26.9,-20.5,lower
+Lean C,Ripple,area_without_hold,-19.3,-22.1,-16.5,lower
+Lean C,"Sklansky, shared XOR",delay_ns,3.2,0.7,5.7,higher
+Lean C,"Sklansky, shared XOR",mosfets,-11.3,-12.9,-9.7,lower
+Lean C,"Sklansky, shared XOR",area_um2,-14.3,-15.6,-13.1,lower
+Lean C,"Sklansky, shared XOR",mosfets_without_hold,-13.9,-15.6,-12.2,lower
+Lean C,"Sklansky, shared XOR",area_without_hold,-18.6,-19.9,-17.2,lower
+Lean C,"Sklansky, odd bits only",delay_ns,-1.3,-3.6,0.9,tie
+Lean C,"Sklansky, odd bits only",mosfets,-8.5,-10.0,-6.9,lower
+Lean C,"Sklansky, odd bits only",area_um2,-9.1,-10.3,-7.8,lower
+Lean C,"Sklansky, odd bits only",mosfets_without_hold,-11.0,-12.6,-9.3,lower
+Lean C,"Sklansky, odd bits only",area_without_hold,-12.8,-14.1,-11.5,lower
+Lean C,Lean fast,delay_ns,2.6,-0.2,5.5,tie
+Lean C,Lean fast,mosfets,-5.5,-7.3,-3.6,lower
+Lean C,Lean fast,area_um2,-4.6,-6.0,-3.2,lower
+Lean C,Lean fast,mosfets_without_hold,-5.7,-8.2,-3.2,lower
+Lean C,Lean fast,area_without_hold,-4.7,-6.7,-2.7,lower
+Lean C,Lean A,delay_ns,-1.9,-4.0,0.2,tie
+Lean C,Lean A,mosfets,-2.7,-4.7,-0.7,tie
+Lean C,Lean A,area_um2,-1.4,-2.9,0.2,tie
+Lean C,Lean A,mosfets_without_hold,-2.6,-5.2,0.1,tie
+Lean C,Lean A,area_without_hold,-0.8,-2.8,1.3,tie
+Lean C,Lean B,delay_ns,-2.1,-5.0,0.9,tie
+Lean C,Lean B,mosfets,-1.5,-3.7,0.6,tie
+Lean C,Lean B,area_um2,-1.6,-3.4,0.2,tie
+Lean C,Lean B,mosfets_without_hold,-1.3,-4.0,1.4,tie
+Lean C,Lean B,area_without_hold,-1.3,-3.4,0.8,tie
+Lean C,Lean D,delay_ns,-0.8,-3.0,1.4,tie
+Lean C,Lean D,mosfets,-1.7,-4.0,0.5,tie
+Lean C,Lean D,area_um2,-1.9,-3.9,0.0,tie
+Lean C,Lean D,mosfets_without_hold,-1.7,-4.0,0.7,tie
+Lean C,Lean D,area_without_hold,-1.9,-3.7,-0.0,tie
+Lean C,Lean E,delay_ns,3.7,1.2,6.2,higher
+Lean C,Lean E,mosfets,-5.8,-8.1,-3.5,lower
+Lean C,Lean E,area_um2,-4.6,-7.0,-2.2,lower
+Lean C,Lean E,mosfets_without_hold,-7.0,-9.1,-5.0,lower
+Lean C,Lean E,area_without_hold,-6.1,-7.7,-4.5,lower
+Lean C,Lean F,delay_ns,-0.9,-3.4,1.6,tie
+Lean C,Lean F,mosfets,-10.9,-12.9,-8.9,lower
+Lean C,Lean F,area_um2,-10.8,-12.6,-9.0,lower
+Lean C,Lean F,mosfets_without_hold,-9.2,-11.4,-7.0,lower
+Lean C,Lean F,area_without_hold,-8.2,-9.9,-6.6,lower
+Lean C,"Jump 2-6-14-8, a",delay_ns,3.0,1.2,4.7,tie
+Lean C,"Jump 2-6-14-8, a",mosfets,-0.4,-2.2,1.5,tie
+Lean C,"Jump 2-6-14-8, a",area_um2,-2.7,-4.3,-1.1,tie
+Lean C,"Jump 2-6-14-8, a",mosfets_without_hold,2.2,0.3,4.2,tie
+Lean C,"Jump 2-6-14-8, a",area_without_hold,0.3,-1.2,1.8,tie
+Lean C,"Jump 2-6-14-8, b",delay_ns,3.2,1.4,5.0,higher
+Lean C,"Jump 2-6-14-8, b",mosfets,1.1,-2.0,4.1,tie
+Lean C,"Jump 2-6-14-8, b",area_um2,-2.2,-5.7,1.3,tie
+Lean C,"Jump 2-6-14-8, b",mosfets_without_hold,6.1,3.9,8.4,higher
+Lean C,"Jump 2-6-14-8, b",area_without_hold,3.9,2.2,5.6,higher
+Lean C,"Jump 2-6-10-12, a",delay_ns,2.8,0.7,4.8,tie
+Lean C,"Jump 2-6-10-12, a",mosfets,-0.5,-3.5,2.4,tie
+Lean C,"Jump 2-6-10-12, a",area_um2,-2.6,-4.8,-0.4,tie
+Lean C,"Jump 2-6-10-12, a",mosfets_without_hold,-1.4,-4.8,2.1,tie
+Lean C,"Jump 2-6-10-12, a",area_without_hold,-4.3,-6.9,-1.7,lower
+Lean C,"Jump 2-6-10-12, b",delay_ns,3.2,1.3,5.0,higher
+Lean C,"Jump 2-6-10-12, b",mosfets,-5.6,-7.3,-3.9,lower
+Lean C,"Jump 2-6-10-12, b",area_um2,-5.8,-7.2,-4.3,lower
+Lean C,"Jump 2-6-10-12, b",mosfets_without_hold,-6.2,-8.2,-4.3,lower
+Lean C,"Jump 2-6-10-12, b",area_without_hold,-6.7,-8.3,-5.1,lower
+Lean C,Lean small 1,delay_ns,-9.2,-11.9,-6.5,lower
+Lean C,Lean small 1,mosfets,-7.9,-13.1,-2.7,lower
+Lean C,Lean small 1,area_um2,-4.9,-8.7,-1.2,lower
+Lean C,Lean small 1,mosfets_without_hold,-8.3,-14.8,-1.7,lower
+Lean C,Lean small 1,area_without_hold,-4.7,-9.9,0.5,tie
+Lean C,Lean small 2,delay_ns,-10.1,-14.3,-5.9,lower
+Lean C,Lean small 2,mosfets,-0.9,-2.9,1.1,tie
+Lean C,Lean small 2,area_um2,0.0,-1.6,1.6,tie
+Lean C,Lean small 2,mosfets_without_hold,1.0,-1.4,3.5,tie
+Lean C,Lean small 2,area_without_hold,3.2,1.2,5.1,higher
+Lean C,Lean small 3,delay_ns,-17.4,-21.2,-13.6,lower
+Lean C,Lean small 3,mosfets,-2.4,-6.9,2.1,tie
+Lean C,Lean small 3,area_um2,-1.0,-4.4,2.3,tie
+Lean C,Lean small 3,mosfets_without_hold,0.2,-5.4,5.9,tie
+Lean C,Lean small 3,area_without_hold,3.4,-1.3,8.0,tie
+Lean C,Lean small 4,delay_ns,-25.2,-28.0,-22.4,lower
+Lean C,Lean small 4,mosfets,-6.8,-10.6,-3.1,lower
+Lean C,Lean small 4,area_um2,-1.5,-3.8,0.8,tie
+Lean C,Lean small 4,mosfets_without_hold,-9.2,-14.8,-3.7,lower
+Lean C,Lean small 4,area_without_hold,-4.0,-8.5,0.6,tie
+Lean C,Shared-bottom ripple,delay_ns,-71.0,-73.8,-68.2,lower
+Lean C,Shared-bottom ripple,mosfets,-18.5,-20.8,-16.2,lower
+Lean C,Shared-bottom ripple,area_um2,-5.6,-7.8,-3.5,lower
+Lean C,Shared-bottom ripple,mosfets_without_hold,-28.2,-30.9,-25.6,lower
+Lean C,Shared-bottom ripple,area_without_hold,-20.6,-23.0,-18.1,lower
+Lean C,Sum-reuse ripple,delay_ns,-80.1,-81.6,-78.5,lower
+Lean C,Sum-reuse ripple,mosfets,28.7,24.5,32.9,higher
+Lean C,Sum-reuse ripple,area_um2,42.8,39.1,46.4,higher
+Lean C,Sum-reuse ripple,mosfets_without_hold,13.4,8.8,17.9,higher
+Lean C,Sum-reuse ripple,area_without_hold,19.8,15.9,23.8,higher
+Lean D,Small hybrid,delay_ns,1.6,-0.5,3.7,tie
+Lean D,Small hybrid,mosfets,-1.5,-3.5,0.4,tie
+Lean D,Small hybrid,area_um2,-5.8,-7.7,-3.9,lower
+Lean D,Small hybrid,mosfets_without_hold,-2.2,-4.0,-0.3,tie
+Lean D,Small hybrid,area_without_hold,-7.7,-9.1,-6.4,lower
+Lean D,Fast hybrid,delay_ns,4.5,2.2,6.9,higher
+Lean D,Fast hybrid,mosfets,-5.9,-7.6,-4.1,lower
+Lean D,Fast hybrid,area_um2,-8.0,-9.7,-6.2,lower
+Lean D,Fast hybrid,mosfets_without_hold,-8.9,-10.5,-7.2,lower
+Lean D,Fast hybrid,area_without_hold,-12.6,-13.8,-11.3,lower
+Lean D,Sklansky,delay_ns,0.8,-2.8,4.3,tie
+Lean D,Sklansky,mosfets,-20.9,-25.8,-16.0,lower
+Lean D,Sklansky,area_um2,-22.8,-29.2,-16.3,lower
+Lean D,Sklansky,mosfets_without_hold,-20.0,-21.5,-18.5,lower
+Lean D,Sklansky,area_without_hold,-22.1,-23.2,-20.9,lower
+Lean D,Han-Carlson,delay_ns,-0.5,-2.6,1.5,tie
+Lean D,Han-Carlson,mosfets,-26.1,-29.8,-22.4,lower
+Lean D,Han-Carlson,area_um2,-26.5,-31.8,-21.2,lower
+Lean D,Han-Carlson,mosfets_without_hold,-23.4,-26.8,-20.0,lower
+Lean D,Han-Carlson,area_without_hold,-22.7,-25.3,-20.1,lower
+Lean D,Kogge-Stone,delay_ns,-1.3,-3.7,1.2,tie
+Lean D,Kogge-Stone,mosfets,-30.4,-33.0,-27.9,lower
+Lean D,Kogge-Stone,area_um2,-32.0,-35.2,-28.8,lower
+Lean D,Kogge-Stone,mosfets_without_hold,-29.9,-31.3,-28.6,lower
+Lean D,Kogge-Stone,area_without_hold,-31.7,-32.7,-30.7,lower
+Lean D,Brent-Kung,delay_ns,-5.5,-7.3,-3.8,lower
+Lean D,Brent-Kung,mosfets,-14.5,-18.7,-10.2,lower
+Lean D,Brent-Kung,area_um2,-14.3,-20.1,-8.5,lower
+Lean D,Brent-Kung,mosfets_without_hold,-12.6,-14.4,-10.8,lower
+Lean D,Brent-Kung,area_without_hold,-11.5,-12.9,-10.1,lower
+Lean D,Ripple,delay_ns,-70.7,-73.8,-67.6,lower
+Lean D,Ripple,mosfets,-27.1,-29.6,-24.6,lower
+Lean D,Ripple,area_um2,-25.7,-27.8,-23.6,lower
+Lean D,Ripple,mosfets_without_hold,-22.4,-25.6,-19.2,lower
+Lean D,Ripple,area_without_hold,-17.7,-20.6,-14.9,lower
+Lean D,"Sklansky, shared XOR",delay_ns,4.0,1.4,6.7,higher
+Lean D,"Sklansky, shared XOR",mosfets,-9.7,-11.5,-8.0,lower
+Lean D,"Sklansky, shared XOR",area_um2,-12.6,-14.2,-11.1,lower
+Lean D,"Sklansky, shared XOR",mosfets_without_hold,-12.4,-14.2,-10.7,lower
+Lean D,"Sklansky, shared XOR",area_without_hold,-17.0,-18.3,-15.7,lower
+Lean D,"Sklansky, odd bits only",delay_ns,-0.5,-2.9,1.8,tie
+Lean D,"Sklansky, odd bits only",mosfets,-6.8,-8.5,-5.1,lower
+Lean D,"Sklansky, odd bits only",area_um2,-7.3,-8.9,-5.6,lower
+Lean D,"Sklansky, odd bits only",mosfets_without_hold,-9.5,-11.1,-7.8,lower
+Lean D,"Sklansky, odd bits only",area_without_hold,-11.1,-12.4,-9.8,lower
+Lean D,Lean fast,delay_ns,3.5,0.6,6.4,higher
+Lean D,Lean fast,mosfets,-3.8,-5.8,-1.8,lower
+Lean D,Lean fast,area_um2,-2.7,-4.5,-0.9,tie
+Lean D,Lean fast,mosfets_without_hold,-4.1,-6.6,-1.6,lower
+Lean D,Lean fast,area_without_hold,-2.9,-4.9,-0.9,tie
+Lean D,Lean A,delay_ns,-1.1,-3.4,1.2,tie
+Lean D,Lean A,mosfets,-1.0,-3.1,1.1,tie
+Lean D,Lean A,area_um2,0.6,-1.3,2.5,tie
+Lean D,Lean A,mosfets_without_hold,-0.9,-3.5,1.7,tie
+Lean D,Lean A,area_without_hold,1.1,-0.9,3.2,tie
+Lean D,Lean B,delay_ns,-1.3,-4.3,1.8,tie
+Lean D,Lean B,mosfets,0.2,-2.0,2.4,tie
+Lean D,Lean B,area_um2,0.3,-1.7,2.4,tie
+Lean D,Lean B,mosfets_without_hold,0.4,-2.3,3.1,tie
+Lean D,Lean B,area_without_hold,0.6,-1.5,2.7,tie
+Lean D,Lean C,delay_ns,0.8,-1.4,3.1,tie
+Lean D,Lean C,mosfets,1.8,-0.5,4.0,tie
+Lean D,Lean C,area_um2,2.0,-0.0,4.0,tie
+Lean D,Lean C,mosfets_without_hold,1.7,-0.7,4.1,tie
+Lean D,Lean C,area_without_hold,1.9,0.0,3.8,tie
+Lean D,Lean E,delay_ns,4.6,1.9,7.2,higher
+Lean D,Lean E,mosfets,-4.1,-6.5,-1.7,lower
+Lean D,Lean E,area_um2,-2.7,-5.3,-0.1,tie
+Lean D,Lean E,mosfets_without_hold,-5.4,-7.5,-3.4,lower
+Lean D,Lean E,area_without_hold,-4.3,-5.9,-2.7,lower
+Lean D,Lean F,delay_ns,-0.1,-2.7,2.6,tie
+Lean D,Lean F,mosfets,-9.3,-11.4,-7.2,lower
+Lean D,Lean F,area_um2,-9.0,-11.0,-7.0,lower
+Lean D,Lean F,mosfets_without_hold,-7.7,-9.8,-5.5,lower
+Lean D,Lean F,area_without_hold,-6.5,-8.1,-4.8,lower
+Lean D,"Jump 2-6-14-8, a",delay_ns,3.8,1.8,5.8,higher
+Lean D,"Jump 2-6-14-8, a",mosfets,1.4,-0.6,3.4,tie
+Lean D,"Jump 2-6-14-8, a",area_um2,-0.8,-2.7,1.2,tie
+Lean D,"Jump 2-6-14-8, a",mosfets_without_hold,3.9,2.0,5.9,higher
+Lean D,"Jump 2-6-14-8, a",area_without_hold,2.2,0.7,3.7,tie
+Lean D,"Jump 2-6-14-8, b",delay_ns,4.1,2.0,6.1,higher
+Lean D,"Jump 2-6-14-8, b",mosfets,2.9,-0.2,6.0,tie
+Lean D,"Jump 2-6-14-8, b",area_um2,-0.3,-3.8,3.3,tie
+Lean D,"Jump 2-6-14-8, b",mosfets_without_hold,7.9,5.7,10.2,higher
+Lean D,"Jump 2-6-14-8, b",area_without_hold,5.9,4.2,7.6,higher
+Lean D,"Jump 2-6-10-12, a",delay_ns,3.6,1.4,5.9,higher
+Lean D,"Jump 2-6-10-12, a",mosfets,1.2,-1.8,4.3,tie
+Lean D,"Jump 2-6-10-12, a",area_um2,-0.7,-3.1,1.8,tie
+Lean D,"Jump 2-6-10-12, a",mosfets_without_hold,0.3,-3.1,3.7,tie
+Lean D,"Jump 2-6-10-12, a",area_without_hold,-2.4,-5.0,0.2,tie
+Lean D,"Jump 2-6-10-12, b",delay_ns,4.0,1.9,6.1,higher
+Lean D,"Jump 2-6-10-12, b",mosfets,-4.0,-5.8,-2.1,lower
+Lean D,"Jump 2-6-10-12, b",area_um2,-3.9,-5.7,-2.1,lower
+Lean D,"Jump 2-6-10-12, b",mosfets_without_hold,-4.6,-6.6,-2.7,lower
+Lean D,"Jump 2-6-10-12, b",area_without_hold,-4.9,-6.5,-3.3,lower
+Lean D,Lean small 1,delay_ns,-8.5,-11.3,-5.7,lower
+Lean D,Lean small 1,mosfets,-6.3,-11.5,-1.1,lower
+Lean D,Lean small 1,area_um2,-3.1,-6.9,0.8,tie
+Lean D,Lean small 1,mosfets_without_hold,-6.7,-13.3,-0.2,lower
+Lean D,Lean small 1,area_without_hold,-2.9,-8.1,2.4,tie
+Lean D,Lean small 2,delay_ns,-9.4,-13.6,-5.1,lower
+Lean D,Lean small 2,mosfets,0.9,-1.3,3.0,tie
+Lean D,Lean small 2,area_um2,2.0,0.1,3.9,tie
+Lean D,Lean small 2,mosfets_without_hold,2.7,0.3,5.2,tie
+Lean D,Lean small 2,area_without_hold,5.1,3.2,7.1,higher
+Lean D,Lean small 3,delay_ns,-16.7,-20.6,-12.9,lower
+Lean D,Lean small 3,mosfets,-0.6,-5.2,3.9,tie
+Lean D,Lean small 3,area_um2,0.9,-2.6,4.4,tie
+Lean D,Lean small 3,mosfets_without_hold,1.9,-3.7,7.6,tie
+Lean D,Lean small 3,area_without_hold,5.3,0.7,10.0,higher
+Lean D,Lean small 4,delay_ns,-24.6,-27.5,-21.7,lower
+Lean D,Lean small 4,mosfets,-5.2,-9.0,-1.4,lower
+Lean D,Lean small 4,area_um2,0.5,-2.0,3.0,tie
+Lean D,Lean small 4,mosfets_without_hold,-7.7,-13.3,-2.1,lower
+Lean D,Lean small 4,area_without_hold,-2.1,-6.7,2.4,tie
+Lean D,Shared-bottom ripple,delay_ns,-70.8,-73.6,-68.0,lower
+Lean D,Shared-bottom ripple,mosfets,-17.0,-19.4,-14.7,lower
+Lean D,Shared-bottom ripple,area_um2,-3.8,-6.1,-1.4,lower
+Lean D,Shared-bottom ripple,mosfets_without_hold,-27.0,-29.6,-24.3,lower
+Lean D,Shared-bottom ripple,area_without_hold,-19.0,-21.5,-16.5,lower
+Lean D,Sum-reuse ripple,delay_ns,-79.9,-81.5,-78.3,lower
+Lean D,Sum-reuse ripple,mosfets,31.0,26.8,35.3,higher
+Lean D,Sum-reuse ripple,area_um2,45.6,41.7,49.5,higher
+Lean D,Sum-reuse ripple,mosfets_without_hold,15.3,10.8,19.9,higher
+Lean D,Sum-reuse ripple,area_without_hold,22.2,18.2,26.1,higher
+Lean E,Small hybrid,delay_ns,-2.9,-5.2,-0.6,tie
+Lean E,Small hybrid,mosfets,2.7,0.5,4.9,tie
+Lean E,Small hybrid,area_um2,-3.2,-5.5,-0.8,lower
+Lean E,Small hybrid,mosfets_without_hold,3.4,1.9,5.0,higher
+Lean E,Small hybrid,area_without_hold,-3.6,-4.7,-2.5,lower
+Lean E,Fast hybrid,delay_ns,-0.0,-2.6,2.5,tie
+Lean E,Fast hybrid,mosfets,-1.8,-3.8,0.2,tie
+Lean E,Fast hybrid,area_um2,-5.4,-7.6,-3.1,lower
+Lean E,Fast hybrid,mosfets_without_hold,-3.6,-5.0,-2.2,lower
+Lean E,Fast hybrid,area_without_hold,-8.7,-9.6,-7.7,lower
+Lean E,Sklansky,delay_ns,-3.6,-7.2,-0.1,lower
+Lean E,Sklansky,mosfets,-17.5,-22.4,-12.6,lower
+Lean E,Sklansky,area_um2,-20.6,-27.1,-14.1,lower
+Lean E,Sklansky,mosfets_without_hold,-15.4,-16.7,-14.1,lower
+Lean E,Sklansky,area_without_hold,-18.5,-19.5,-17.6,lower
+Lean E,Han-Carlson,delay_ns,-4.9,-7.1,-2.7,lower
+Lean E,Han-Carlson,mosfets,-22.9,-26.7,-19.2,lower
+Lean E,Han-Carlson,area_um2,-24.5,-29.8,-19.1,lower
+Lean E,Han-Carlson,mosfets_without_hold,-19.0,-22.3,-15.7,lower
+Lean E,Han-Carlson,area_without_hold,-19.2,-21.7,-16.6,lower
+Lean E,Kogge-Stone,delay_ns,-5.6,-8.2,-3.0,lower
+Lean E,Kogge-Stone,mosfets,-27.4,-30.0,-24.8,lower
+Lean E,Kogge-Stone,area_um2,-30.1,-33.4,-26.8,lower
+Lean E,Kogge-Stone,mosfets_without_hold,-25.9,-27.1,-24.7,lower
+Lean E,Kogge-Stone,area_without_hold,-28.6,-29.5,-27.8,lower
+Lean E,Brent-Kung,delay_ns,-9.7,-11.6,-7.7,lower
+Lean E,Brent-Kung,mosfets,-10.8,-15.0,-6.5,lower
+Lean E,Brent-Kung,area_um2,-11.9,-17.7,-6.1,lower
+Lean E,Brent-Kung,mosfets_without_hold,-7.6,-9.2,-6.0,lower
+Lean E,Brent-Kung,area_without_hold,-7.5,-8.7,-6.3,lower
+Lean E,Ripple,delay_ns,-71.9,-75.0,-68.8,lower
+Lean E,Ripple,mosfets,-24.0,-26.5,-21.4,lower
+Lean E,Ripple,area_um2,-23.6,-25.9,-21.3,lower
+Lean E,Ripple,mosfets_without_hold,-17.9,-21.1,-14.8,lower
+Lean E,Ripple,area_without_hold,-14.0,-16.8,-11.3,lower
+Lean E,"Sklansky, shared XOR",delay_ns,-0.5,-3.3,2.3,tie
+Lean E,"Sklansky, shared XOR",mosfets,-5.9,-7.8,-3.9,lower
+Lean E,"Sklansky, shared XOR",area_um2,-10.2,-12.3,-8.1,lower
+Lean E,"Sklansky, shared XOR",mosfets_without_hold,-7.4,-8.9,-5.9,lower
+Lean E,"Sklansky, shared XOR",area_without_hold,-13.3,-14.3,-12.2,lower
+Lean E,"Sklansky, odd bits only",delay_ns,-4.9,-7.4,-2.4,lower
+Lean E,"Sklansky, odd bits only",mosfets,-2.8,-4.8,-0.9,tie
+Lean E,"Sklansky, odd bits only",area_um2,-4.7,-6.9,-2.5,lower
+Lean E,"Sklansky, odd bits only",mosfets_without_hold,-4.3,-5.7,-2.9,lower
+Lean E,"Sklansky, odd bits only",area_without_hold,-7.1,-8.1,-6.1,lower
+Lean E,Lean fast,delay_ns,-1.0,-4.1,2.0,tie
+Lean E,Lean fast,mosfets,0.4,-1.8,2.6,tie
+Lean E,Lean fast,area_um2,0.0,-2.3,2.3,tie
+Lean E,Lean fast,mosfets_without_hold,1.4,-1.0,3.8,tie
+Lean E,Lean fast,area_without_hold,1.5,-0.3,3.3,tie
+Lean E,Lean A,delay_ns,-5.4,-7.8,-3.0,lower
+Lean E,Lean A,mosfets,3.3,1.0,5.6,higher
+Lean E,Lean A,area_um2,3.4,0.9,5.8,higher
+Lean E,Lean A,mosfets_without_hold,4.8,2.3,7.3,higher
+Lean E,Lean A,area_without_hold,5.7,3.8,7.6,higher
+Lean E,Lean B,delay_ns,-5.6,-8.7,-2.4,lower
+Lean E,Lean B,mosfets,4.5,2.1,6.9,higher
+Lean E,Lean B,area_um2,3.1,0.6,5.7,higher
+Lean E,Lean B,mosfets_without_hold,6.1,3.6,8.7,higher
+Lean E,Lean B,area_without_hold,5.1,3.2,7.1,higher
+Lean E,Lean C,delay_ns,-3.6,-6.0,-1.2,lower
+Lean E,Lean C,mosfets,6.2,3.7,8.6,higher
+Lean E,Lean C,area_um2,4.8,2.3,7.4,higher
+Lean E,Lean C,mosfets_without_hold,7.5,5.3,9.7,higher
+Lean E,Lean C,area_without_hold,6.5,4.8,8.2,higher
+Lean E,Lean D,delay_ns,-4.4,-6.9,-1.8,lower
+Lean E,Lean D,mosfets,4.3,1.8,6.8,higher
+Lean E,Lean D,area_um2,2.8,0.1,5.5,tie
+Lean E,Lean D,mosfets_without_hold,5.7,3.6,7.9,higher
+Lean E,Lean D,area_without_hold,4.5,2.8,6.2,higher
+Lean E,Lean F,delay_ns,-4.4,-7.2,-1.7,lower
+Lean E,Lean F,mosfets,-5.4,-7.7,-3.1,lower
+Lean E,Lean F,area_um2,-6.5,-8.9,-4.0,lower
+Lean E,Lean F,mosfets_without_hold,-2.4,-4.4,-0.3,tie
+Lean E,Lean F,area_without_hold,-2.3,-3.7,-0.8,tie
+Lean E,"Jump 2-6-14-8, a",delay_ns,-0.7,-2.9,1.5,tie
+Lean E,"Jump 2-6-14-8, a",mosfets,5.8,3.6,8.0,higher
+Lean E,"Jump 2-6-14-8, a",area_um2,2.0,-0.5,4.5,tie
+Lean E,"Jump 2-6-14-8, a",mosfets_without_hold,9.9,8.2,11.6,higher
+Lean E,"Jump 2-6-14-8, a",area_without_hold,6.8,5.6,8.0,higher
+Lean E,"Jump 2-6-14-8, b",delay_ns,-0.5,-2.7,1.8,tie
+Lean E,"Jump 2-6-14-8, b",mosfets,7.3,4.1,10.5,higher
+Lean E,"Jump 2-6-14-8, b",area_um2,2.5,-1.2,6.3,tie
+Lean E,"Jump 2-6-14-8, b",mosfets_without_hold,14.1,12.1,16.1,higher
+Lean E,"Jump 2-6-14-8, b",area_without_hold,10.7,9.3,12.1,higher
+Lean E,"Jump 2-6-10-12, a",delay_ns,-0.9,-3.3,1.5,tie
+Lean E,"Jump 2-6-10-12, a",mosfets,5.6,2.4,8.7,higher
+Lean E,"Jump 2-6-10-12, a",area_um2,2.1,-0.7,4.9,tie
+Lean E,"Jump 2-6-10-12, a",mosfets_without_hold,6.1,2.8,9.4,higher
+Lean E,"Jump 2-6-10-12, a",area_without_hold,2.0,-0.5,4.5,tie
+Lean E,"Jump 2-6-10-12, b",delay_ns,-0.5,-2.8,1.7,tie
+Lean E,"Jump 2-6-10-12, b",mosfets,0.2,-1.9,2.2,tie
+Lean E,"Jump 2-6-10-12, b",area_um2,-1.2,-3.5,1.1,tie
+Lean E,"Jump 2-6-10-12, b",mosfets_without_hold,0.8,-0.9,2.5,tie
+Lean E,"Jump 2-6-10-12, b",area_without_hold,-0.6,-2.0,0.7,tie
+Lean E,Lean small 1,delay_ns,-12.5,-15.4,-9.6,lower
+Lean E,Lean small 1,mosfets,-2.2,-7.5,3.0,tie
+Lean E,Lean small 1,area_um2,-0.3,-4.4,3.7,tie
+Lean E,Lean small 1,mosfets_without_hold,-1.4,-7.9,5.2,tie
+Lean E,Lean small 1,area_without_hold,1.5,-3.7,6.7,tie
+Lean E,Lean small 2,delay_ns,-13.3,-17.6,-9.0,lower
+Lean E,Lean small 2,mosfets,5.2,2.9,7.6,higher
+Lean E,Lean small 2,area_um2,4.9,2.4,7.4,higher
+Lean E,Lean small 2,mosfets_without_hold,8.6,6.4,10.9,higher
+Lean E,Lean small 2,area_without_hold,9.9,8.1,11.6,higher
+Lean E,Lean small 3,delay_ns,-20.4,-24.3,-16.5,lower
+Lean E,Lean small 3,mosfets,3.6,-1.0,8.2,tie
+Lean E,Lean small 3,area_um2,3.7,0.0,7.5,higher
+Lean E,Lean small 3,mosfets_without_hold,7.8,2.1,13.4,higher
+Lean E,Lean small 3,area_without_hold,10.1,5.5,14.7,higher
+Lean E,Lean small 4,delay_ns,-27.9,-30.8,-25.0,lower
+Lean E,Lean small 4,mosfets,-1.1,-5.0,2.8,tie
+Lean E,Lean small 4,area_um2,3.3,0.4,6.2,higher
+Lean E,Lean small 4,mosfets_without_hold,-2.4,-8.0,3.1,tie
+Lean E,Lean small 4,area_without_hold,2.3,-2.2,6.8,tie
+Lean E,Shared-bottom ripple,delay_ns,-72.1,-74.9,-69.2,lower
+Lean E,Shared-bottom ripple,mosfets,-13.5,-15.9,-11.0,lower
+Lean E,Shared-bottom ripple,area_um2,-1.1,-3.8,1.6,tie
+Lean E,Shared-bottom ripple,mosfets_without_hold,-22.8,-25.4,-20.2,lower
+Lean E,Shared-bottom ripple,area_without_hold,-15.4,-17.8,-12.9,lower
+Lean E,Sum-reuse ripple,delay_ns,-80.8,-82.3,-79.2,lower
+Lean E,Sum-reuse ripple,mosfets,36.6,32.3,41.0,higher
+Lean E,Sum-reuse ripple,area_um2,49.7,45.3,54.0,higher
+Lean E,Sum-reuse ripple,mosfets_without_hold,21.9,17.5,26.4,higher
+Lean E,Sum-reuse ripple,area_without_hold,27.6,23.8,31.5,higher
+Lean F,Small hybrid,delay_ns,1.7,-0.8,4.1,tie
+Lean F,Small hybrid,mosfets,8.6,6.6,10.6,higher
+Lean F,Small hybrid,area_um2,3.5,1.6,5.4,higher
+Lean F,Small hybrid,mosfets_without_hold,5.9,4.1,7.8,higher
+Lean F,Small hybrid,area_without_hold,-1.4,-2.6,-0.1,tie
+Lean F,Fast hybrid,delay_ns,4.6,1.9,7.3,higher
+Lean F,Fast hybrid,mosfets,3.8,2.0,5.6,higher
+Lean F,Fast hybrid,area_um2,1.2,-0.6,2.9,tie
+Lean F,Fast hybrid,mosfets_without_hold,-1.3,-3.0,0.4,tie
+Lean F,Fast hybrid,area_without_hold,-6.5,-7.7,-5.4,lower
+Lean F,Sklansky,delay_ns,0.8,-2.8,4.5,tie
+Lean F,Sklansky,mosfets,-12.8,-17.7,-7.9,lower
+Lean F,Sklansky,area_um2,-15.1,-21.6,-8.7,lower
+Lean F,Sklansky,mosfets_without_hold,-13.4,-14.9,-11.9,lower
+Lean F,Sklansky,area_without_hold,-16.7,-17.8,-15.6,lower
+Lean F,Han-Carlson,delay_ns,-0.5,-2.8,1.9,tie
+Lean F,Han-Carlson,mosfets,-18.5,-22.2,-14.8,lower
+Lean F,Han-Carlson,area_um2,-19.3,-24.6,-14.0,lower
+Lean F,Han-Carlson,mosfets_without_hold,-17.0,-20.4,-13.7,lower
+Lean F,Han-Carlson,area_without_hold,-17.3,-19.9,-14.7,lower
+Lean F,Kogge-Stone,delay_ns,-1.2,-3.9,1.5,tie
+Lean F,Kogge-Stone,mosfets,-23.3,-25.8,-20.7,lower
+Lean F,Kogge-Stone,area_um2,-25.2,-28.5,-22.0,lower
+Lean F,Kogge-Stone,mosfets_without_hold,-24.1,-25.5,-22.8,lower
+Lean F,Kogge-Stone,area_without_hold,-27.0,-27.9,-26.0,lower
+Lean F,Brent-Kung,delay_ns,-5.5,-7.6,-3.3,lower
+Lean F,Brent-Kung,mosfets,-5.7,-9.9,-1.4,lower
+Lean F,Brent-Kung,area_um2,-5.8,-11.6,-0.1,lower
+Lean F,Brent-Kung,mosfets_without_hold,-5.3,-7.1,-3.5,lower
+Lean F,Brent-Kung,area_without_hold,-5.3,-6.7,-4.0,lower
+Lean F,Ripple,delay_ns,-70.6,-73.7,-67.5,lower
+Lean F,Ripple,mosfets,-19.6,-22.1,-17.1,lower
+Lean F,Ripple,area_um2,-18.3,-20.4,-16.2,lower
+Lean F,Ripple,mosfets_without_hold,-15.9,-19.1,-12.7,lower
+Lean F,Ripple,area_without_hold,-12.0,-14.8,-9.3,lower
+Lean F,"Sklansky, shared XOR",delay_ns,4.1,1.2,7.0,higher
+Lean F,"Sklansky, shared XOR",mosfets,-0.5,-2.3,1.3,tie
+Lean F,"Sklansky, shared XOR",area_um2,-4.0,-5.6,-2.4,lower
+Lean F,"Sklansky, shared XOR",mosfets_without_hold,-5.2,-6.9,-3.4,lower
+Lean F,"Sklansky, shared XOR",area_without_hold,-11.2,-12.5,-10.0,lower
+Lean F,"Sklansky, odd bits only",delay_ns,-0.5,-3.1,2.2,tie
+Lean F,"Sklansky, odd bits only",mosfets,2.7,1.0,4.5,tie
+Lean F,"Sklansky, odd bits only",area_um2,1.9,0.3,3.6,tie
+Lean F,"Sklansky, odd bits only",mosfets_without_hold,-1.9,-3.6,-0.3,tie
+Lean F,"Sklansky, odd bits only",area_without_hold,-5.0,-6.2,-3.8,lower
+Lean F,Lean fast,delay_ns,3.6,0.4,6.7,higher
+Lean F,Lean fast,mosfets,6.1,4.1,8.1,higher
+Lean F,Lean fast,area_um2,6.9,5.1,8.7,higher
+Lean F,Lean fast,mosfets_without_hold,3.9,1.3,6.4,higher
+Lean F,Lean fast,area_without_hold,3.8,1.9,5.8,higher
+Lean F,Lean A,delay_ns,-1.0,-3.6,1.5,tie
+Lean F,Lean A,mosfets,9.2,7.0,11.3,higher
+Lean F,Lean A,area_um2,10.5,8.6,12.5,higher
+Lean F,Lean A,mosfets_without_hold,7.3,4.7,10.0,higher
+Lean F,Lean A,area_without_hold,8.1,6.1,10.1,higher
+Lean F,Lean B,delay_ns,-1.2,-4.4,2.1,tie
+Lean F,Lean B,mosfets,10.5,8.2,12.8,higher
+Lean F,Lean B,area_um2,10.3,8.2,12.4,higher
+Lean F,Lean B,mosfets_without_hold,8.7,6.0,11.4,higher
+Lean F,Lean B,area_without_hold,7.6,5.5,9.6,higher
+Lean F,Lean C,delay_ns,0.9,-1.7,3.4,tie
+Lean F,Lean C,mosfets,12.2,9.9,14.5,higher
+Lean F,Lean C,area_um2,12.1,10.0,14.1,higher
+Lean F,Lean C,mosfets_without_hold,10.1,7.7,12.5,higher
+Lean F,Lean C,area_without_hold,9.0,7.2,10.8,higher
+Lean F,Lean D,delay_ns,0.1,-2.6,2.7,tie
+Lean F,Lean D,mosfets,10.3,7.9,12.6,higher
+Lean F,Lean D,area_um2,9.9,7.7,12.1,higher
+Lean F,Lean D,mosfets_without_hold,8.3,5.9,10.6,higher
+Lean F,Lean D,area_without_hold,6.9,5.1,8.7,higher
+Lean F,Lean E,delay_ns,4.6,1.7,7.5,higher
+Lean F,Lean E,mosfets,5.7,3.3,8.1,higher
+Lean F,Lean E,area_um2,6.9,4.3,9.5,higher
+Lean F,Lean E,mosfets_without_hold,2.4,0.4,4.5,tie
+Lean F,Lean E,area_without_hold,2.3,0.8,3.8,tie
+Lean F,"Jump 2-6-14-8, a",delay_ns,3.9,1.5,6.3,higher
+Lean F,"Jump 2-6-14-8, a",mosfets,11.8,9.8,13.8,higher
+Lean F,"Jump 2-6-14-8, a",area_um2,9.0,7.1,11.0,higher
+Lean F,"Jump 2-6-14-8, a",mosfets_without_hold,12.6,10.6,14.5,higher
+Lean F,"Jump 2-6-14-8, a",area_without_hold,9.3,7.9,10.7,higher
+Lean F,"Jump 2-6-14-8, b",delay_ns,4.1,1.7,6.6,higher
+Lean F,"Jump 2-6-14-8, b",mosfets,13.4,10.3,16.6,higher
+Lean F,"Jump 2-6-14-8, b",area_um2,9.6,6.1,13.2,higher
+Lean F,"Jump 2-6-14-8, b",mosfets_without_hold,16.9,14.6,19.1,higher
+Lean F,"Jump 2-6-14-8, b",area_without_hold,13.3,11.6,14.9,higher
+Lean F,"Jump 2-6-10-12, a",delay_ns,3.7,1.1,6.3,higher
+Lean F,"Jump 2-6-10-12, a",mosfets,11.6,8.6,14.7,higher
+Lean F,"Jump 2-6-10-12, a",area_um2,9.2,6.7,11.6,higher
+Lean F,"Jump 2-6-10-12, a",mosfets_without_hold,8.6,5.2,12.1,higher
+Lean F,"Jump 2-6-10-12, a",area_without_hold,4.3,1.8,6.9,higher
+Lean F,"Jump 2-6-10-12, b",delay_ns,4.1,1.6,6.5,higher
+Lean F,"Jump 2-6-10-12, b",mosfets,5.9,4.0,7.8,higher
+Lean F,"Jump 2-6-10-12, b",area_um2,5.6,3.8,7.4,higher
+Lean F,"Jump 2-6-10-12, b",mosfets_without_hold,3.3,1.3,5.2,higher
+Lean F,"Jump 2-6-10-12, b",area_without_hold,1.7,0.2,3.2,tie
+Lean F,Lean small 1,delay_ns,-8.4,-11.4,-5.5,lower
+Lean F,Lean small 1,mosfets,3.3,-1.9,8.5,tie
+Lean F,Lean small 1,area_um2,6.5,2.7,10.4,higher
+Lean F,Lean small 1,mosfets_without_hold,1.0,-5.5,7.6,tie
+Lean F,Lean small 1,area_without_hold,3.9,-1.4,9.1,tie
+Lean F,Lean small 2,delay_ns,-9.3,-13.7,-4.9,lower
+Lean F,Lean small 2,mosfets,11.2,9.1,13.4,higher
+Lean F,Lean small 2,area_um2,12.1,10.2,14.1,higher
+Lean F,Lean small 2,mosfets_without_hold,11.3,8.8,13.7,higher
+Lean F,Lean small 2,area_without_hold,12.4,10.5,14.3,higher
+Lean F,Lean small 3,delay_ns,-16.7,-20.6,-12.8,lower
+Lean F,Lean small 3,mosfets,9.6,5.0,14.1,higher
+Lean F,Lean small 3,area_um2,10.9,7.4,14.4,higher
+Lean F,Lean small 3,mosfets_without_hold,10.4,4.7,16.1,higher
+Lean F,Lean small 3,area_without_hold,12.6,8.0,17.3,higher
+Lean F,Lean small 4,delay_ns,-24.5,-27.5,-21.6,lower
+Lean F,Lean small 4,mosfets,4.6,0.7,8.4,higher
+Lean F,Lean small 4,area_um2,10.4,7.9,12.9,higher
+Lean F,Lean small 4,mosfets_without_hold,-0.0,-5.6,5.5,tie
+Lean F,Lean small 4,area_without_hold,4.6,0.1,9.2,higher
+Lean F,Shared-bottom ripple,delay_ns,-70.8,-73.6,-67.9,lower
+Lean F,Shared-bottom ripple,mosfets,-8.5,-10.9,-6.2,lower
+Lean F,Shared-bottom ripple,area_um2,5.8,3.4,8.1,higher
+Lean F,Shared-bottom ripple,mosfets_without_hold,-20.9,-23.6,-18.3,lower
+Lean F,Shared-bottom ripple,area_without_hold,-13.4,-15.9,-10.9,lower
+Lean F,Sum-reuse ripple,delay_ns,-79.9,-81.5,-78.3,lower
+Lean F,Sum-reuse ripple,mosfets,44.5,40.2,48.7,higher
+Lean F,Sum-reuse ripple,area_um2,60.0,56.1,63.9,higher
+Lean F,Sum-reuse ripple,mosfets_without_hold,24.9,20.3,29.4,higher
+Lean F,Sum-reuse ripple,area_without_hold,30.6,26.7,34.6,higher
+"Jump 2-6-14-8, a",Small hybrid,delay_ns,-2.2,-3.6,-0.7,tie
+"Jump 2-6-14-8, a",Small hybrid,mosfets,-2.9,-4.3,-1.5,tie
+"Jump 2-6-14-8, a",Small hybrid,area_um2,-5.1,-6.7,-3.5,lower
+"Jump 2-6-14-8, a",Small hybrid,mosfets_without_hold,-5.9,-6.7,-5.0,lower
+"Jump 2-6-14-8, a",Small hybrid,area_without_hold,-9.7,-10.4,-9.1,lower
+"Jump 2-6-14-8, a",Fast hybrid,delay_ns,0.7,-1.2,2.6,tie
+"Jump 2-6-14-8, a",Fast hybrid,mosfets,-7.2,-8.4,-6.0,lower
+"Jump 2-6-14-8, a",Fast hybrid,area_um2,-7.2,-8.6,-5.8,lower
+"Jump 2-6-14-8, a",Fast hybrid,mosfets_without_hold,-12.3,-13.0,-11.6,lower
+"Jump 2-6-14-8, a",Fast hybrid,area_without_hold,-14.5,-15.0,-14.0,lower
+"Jump 2-6-14-8, a",Sklansky,delay_ns,-2.9,-6.3,0.4,tie
+"Jump 2-6-14-8, a",Sklansky,mosfets,-22.0,-26.8,-17.1,lower
+"Jump 2-6-14-8, a",Sklansky,area_um2,-22.2,-28.6,-15.7,lower
+"Jump 2-6-14-8, a",Sklansky,mosfets_without_hold,-23.1,-23.9,-22.2,lower
+"Jump 2-6-14-8, a",Sklansky,area_without_hold,-23.7,-24.4,-23.1,lower
+"Jump 2-6-14-8, a",Han-Carlson,delay_ns,-4.2,-5.6,-2.8,lower
+"Jump 2-6-14-8, a",Han-Carlson,mosfets,-27.1,-30.8,-23.5,lower
+"Jump 2-6-14-8, a",Han-Carlson,area_um2,-26.0,-31.3,-20.7,lower
+"Jump 2-6-14-8, a",Han-Carlson,mosfets_without_hold,-26.3,-29.6,-23.0,lower
+"Jump 2-6-14-8, a",Han-Carlson,area_without_hold,-24.3,-26.9,-21.8,lower
+"Jump 2-6-14-8, a",Kogge-Stone,delay_ns,-4.9,-7.0,-2.9,lower
+"Jump 2-6-14-8, a",Kogge-Stone,mosfets,-31.4,-33.8,-29.0,lower
+"Jump 2-6-14-8, a",Kogge-Stone,area_um2,-31.4,-34.6,-28.3,lower
+"Jump 2-6-14-8, a",Kogge-Stone,mosfets_without_hold,-32.6,-33.4,-31.8,lower
+"Jump 2-6-14-8, a",Kogge-Stone,area_without_hold,-33.2,-33.8,-32.6,lower
+"Jump 2-6-14-8, a",Brent-Kung,delay_ns,-9.0,-9.9,-8.1,lower
+"Jump 2-6-14-8, a",Brent-Kung,mosfets,-15.6,-19.8,-11.5,lower
+"Jump 2-6-14-8, a",Brent-Kung,area_um2,-13.6,-19.4,-7.9,lower
+"Jump 2-6-14-8, a",Brent-Kung,mosfets_without_hold,-15.9,-17.1,-14.7,lower
+"Jump 2-6-14-8, a",Brent-Kung,area_without_hold,-13.4,-14.3,-12.5,lower
+"Jump 2-6-14-8, a",Ripple,delay_ns,-71.7,-74.8,-68.7,lower
+"Jump 2-6-14-8, a",Ripple,mosfets,-28.1,-30.5,-25.7,lower
+"Jump 2-6-14-8, a",Ripple,area_um2,-25.1,-27.1,-23.1,lower
+"Jump 2-6-14-8, a",Ripple,mosfets_without_hold,-25.3,-28.4,-22.2,lower
+"Jump 2-6-14-8, a",Ripple,area_without_hold,-19.5,-22.2,-16.8,lower
+"Jump 2-6-14-8, a","Sklansky, shared XOR",delay_ns,0.2,-2.1,2.5,tie
+"Jump 2-6-14-8, a","Sklansky, shared XOR",mosfets,-11.0,-12.2,-9.8,lower
+"Jump 2-6-14-8, a","Sklansky, shared XOR",area_um2,-12.0,-13.2,-10.7,lower
+"Jump 2-6-14-8, a","Sklansky, shared XOR",mosfets_without_hold,-15.8,-16.8,-14.7,lower
+"Jump 2-6-14-8, a","Sklansky, shared XOR",area_without_hold,-18.8,-19.6,-18.0,lower
+"Jump 2-6-14-8, a","Sklansky, odd bits only",delay_ns,-4.2,-6.1,-2.2,lower
+"Jump 2-6-14-8, a","Sklansky, odd bits only",mosfets,-8.1,-9.2,-7.1,lower
+"Jump 2-6-14-8, a","Sklansky, odd bits only",area_um2,-6.5,-7.7,-5.3,lower
+"Jump 2-6-14-8, a","Sklansky, odd bits only",mosfets_without_hold,-12.9,-13.6,-12.2,lower
+"Jump 2-6-14-8, a","Sklansky, odd bits only",area_without_hold,-13.0,-13.6,-12.5,lower
+"Jump 2-6-14-8, a",Lean fast,delay_ns,-0.3,-2.9,2.3,tie
+"Jump 2-6-14-8, a",Lean fast,mosfets,-5.1,-6.7,-3.6,lower
+"Jump 2-6-14-8, a",Lean fast,area_um2,-2.0,-3.3,-0.6,tie
+"Jump 2-6-14-8, a",Lean fast,mosfets_without_hold,-7.7,-9.9,-5.5,lower
+"Jump 2-6-14-8, a",Lean fast,area_without_hold,-5.0,-6.7,-3.3,lower
+"Jump 2-6-14-8, a",Lean A,delay_ns,-4.7,-6.5,-2.9,lower
+"Jump 2-6-14-8, a",Lean A,mosfets,-2.4,-4.0,-0.7,tie
+"Jump 2-6-14-8, a",Lean A,area_um2,1.4,-0.1,2.9,tie
+"Jump 2-6-14-8, a",Lean A,mosfets_without_hold,-4.7,-7.0,-2.4,lower
+"Jump 2-6-14-8, a",Lean A,area_without_hold,-1.1,-2.8,0.7,tie
+"Jump 2-6-14-8, a",Lean B,delay_ns,-4.9,-7.7,-2.1,lower
+"Jump 2-6-14-8, a",Lean B,mosfets,-1.2,-3.0,0.6,tie
+"Jump 2-6-14-8, a",Lean B,area_um2,1.1,-0.7,2.9,tie
+"Jump 2-6-14-8, a",Lean B,mosfets_without_hold,-3.4,-5.8,-1.1,lower
+"Jump 2-6-14-8, a",Lean B,area_without_hold,-1.6,-3.4,0.3,tie
+"Jump 2-6-14-8, a",Lean C,delay_ns,-2.9,-4.6,-1.2,tie
+"Jump 2-6-14-8, a",Lean C,mosfets,0.4,-1.5,2.2,tie
+"Jump 2-6-14-8, a",Lean C,area_um2,2.8,1.1,4.4,tie
+"Jump 2-6-14-8, a",Lean C,mosfets_without_hold,-2.2,-4.1,-0.2,tie
+"Jump 2-6-14-8, a",Lean C,area_without_hold,-0.3,-1.8,1.2,tie
+"Jump 2-6-14-8, a",Lean D,delay_ns,-3.7,-5.6,-1.7,lower
+"Jump 2-6-14-8, a",Lean D,mosfets,-1.4,-3.3,0.6,tie
+"Jump 2-6-14-8, a",Lean D,area_um2,0.8,-1.2,2.7,tie
+"Jump 2-6-14-8, a",Lean D,mosfets_without_hold,-3.8,-5.7,-1.9,lower
+"Jump 2-6-14-8, a",Lean D,area_without_hold,-2.2,-3.6,-0.7,tie
+"Jump 2-6-14-8, a",Lean E,delay_ns,0.7,-1.5,3.0,tie
+"Jump 2-6-14-8, a",Lean E,mosfets,-5.5,-7.5,-3.4,lower
+"Jump 2-6-14-8, a",Lean E,area_um2,-2.0,-4.4,0.4,tie
+"Jump 2-6-14-8, a",Lean E,mosfets_without_hold,-9.0,-10.5,-7.5,lower
+"Jump 2-6-14-8, a",Lean E,area_without_hold,-6.4,-7.5,-5.2,lower
+"Jump 2-6-14-8, a",Lean F,delay_ns,-3.7,-6.1,-1.4,lower
+"Jump 2-6-14-8, a",Lean F,mosfets,-10.6,-12.4,-8.8,lower
+"Jump 2-6-14-8, a",Lean F,area_um2,-8.3,-10.1,-6.5,lower
+"Jump 2-6-14-8, a",Lean F,mosfets_without_hold,-11.2,-12.9,-9.4,lower
+"Jump 2-6-14-8, a",Lean F,area_without_hold,-8.5,-9.8,-7.2,lower
+"Jump 2-6-14-8, a","Jump 2-6-14-8, b",delay_ns,0.2,-1.0,1.5,tie
+"Jump 2-6-14-8, a","Jump 2-6-14-8, b",mosfets,1.4,-1.5,4.3,tie
+"Jump 2-6-14-8, a","Jump 2-6-14-8, b",area_um2,0.5,-2.9,4.0,tie
+"Jump 2-6-14-8, a","Jump 2-6-14-8, b",mosfets_without_hold,3.8,2.3,5.4,higher
+"Jump 2-6-14-8, a","Jump 2-6-14-8, b",area_without_hold,3.6,2.5,4.8,higher
+"Jump 2-6-14-8, a","Jump 2-6-10-12, a",delay_ns,-0.2,-1.9,1.5,tie
+"Jump 2-6-14-8, a","Jump 2-6-10-12, a",mosfets,-0.2,-3.0,2.6,tie
+"Jump 2-6-14-8, a","Jump 2-6-10-12, a",area_um2,0.1,-2.1,2.3,tie
+"Jump 2-6-14-8, a","Jump 2-6-10-12, a",mosfets_without_hold,-3.5,-6.7,-0.3,lower
+"Jump 2-6-14-8, a","Jump 2-6-10-12, a",area_without_hold,-4.5,-7.0,-2.1,lower
+"Jump 2-6-14-8, a","Jump 2-6-10-12, b",delay_ns,0.2,-1.1,1.5,tie
+"Jump 2-6-14-8, a","Jump 2-6-10-12, b",mosfets,-5.3,-6.6,-4.0,lower
+"Jump 2-6-14-8, a","Jump 2-6-10-12, b",area_um2,-3.1,-4.6,-1.7,lower
+"Jump 2-6-14-8, a","Jump 2-6-10-12, b",mosfets_without_hold,-8.3,-9.5,-7.0,lower
+"Jump 2-6-14-8, a","Jump 2-6-10-12, b",area_without_hold,-6.9,-8.1,-5.8,lower
+"Jump 2-6-14-8, a",Lean small 1,delay_ns,-11.8,-14.4,-9.3,lower
+"Jump 2-6-14-8, a",Lean small 1,mosfets,-7.6,-12.7,-2.4,lower
+"Jump 2-6-14-8, a",Lean small 1,area_um2,-2.3,-6.1,1.5,tie
+"Jump 2-6-14-8, a",Lean small 1,mosfets_without_hold,-10.3,-16.8,-3.8,lower
+"Jump 2-6-14-8, a",Lean small 1,area_without_hold,-5.0,-10.2,0.2,tie
+"Jump 2-6-14-8, a",Lean small 2,delay_ns,-12.7,-16.9,-8.5,lower
+"Jump 2-6-14-8, a",Lean small 2,mosfets,-0.5,-2.2,1.2,tie
+"Jump 2-6-14-8, a",Lean small 2,area_um2,2.8,1.3,4.4,tie
+"Jump 2-6-14-8, a",Lean small 2,mosfets_without_hold,-1.2,-3.2,0.8,tie
+"Jump 2-6-14-8, a",Lean small 2,area_without_hold,2.9,1.3,4.5,tie
+"Jump 2-6-14-8, a",Lean small 3,delay_ns,-19.8,-23.5,-16.1,lower
+"Jump 2-6-14-8, a",Lean small 3,mosfets,-2.0,-6.5,2.4,tie
+"Jump 2-6-14-8, a",Lean small 3,area_um2,1.7,-1.7,5.1,tie
+"Jump 2-6-14-8, a",Lean small 3,mosfets_without_hold,-1.9,-7.5,3.7,tie
+"Jump 2-6-14-8, a",Lean small 3,area_without_hold,3.1,-1.5,7.6,tie
+"Jump 2-6-14-8, a",Lean small 4,delay_ns,-27.4,-30.1,-24.6,lower
+"Jump 2-6-14-8, a",Lean small 4,mosfets,-6.5,-10.2,-2.8,lower
+"Jump 2-6-14-8, a",Lean small 4,area_um2,1.3,-1.0,3.5,tie
+"Jump 2-6-14-8, a",Lean small 4,mosfets_without_hold,-11.2,-16.7,-5.7,lower
+"Jump 2-6-14-8, a",Lean small 4,area_without_hold,-4.2,-8.7,0.3,tie
+"Jump 2-6-14-8, a",Shared-bottom ripple,delay_ns,-71.9,-74.7,-69.0,lower
+"Jump 2-6-14-8, a",Shared-bottom ripple,mosfets,-18.2,-20.3,-16.0,lower
+"Jump 2-6-14-8, a",Shared-bottom ripple,area_um2,-3.0,-5.1,-0.9,lower
+"Jump 2-6-14-8, a",Shared-bottom ripple,mosfets_without_hold,-29.7,-32.3,-27.2,lower
+"Jump 2-6-14-8, a",Shared-bottom ripple,area_without_hold,-20.8,-23.2,-18.4,lower
+"Jump 2-6-14-8, a",Sum-reuse ripple,delay_ns,-80.6,-82.2,-79.1,lower
+"Jump 2-6-14-8, a",Sum-reuse ripple,mosfets,29.2,25.2,33.2,higher
+"Jump 2-6-14-8, a",Sum-reuse ripple,area_um2,46.7,43.1,50.3,higher
+"Jump 2-6-14-8, a",Sum-reuse ripple,mosfets_without_hold,10.9,6.6,15.3,higher
+"Jump 2-6-14-8, a",Sum-reuse ripple,area_without_hold,19.5,15.7,23.3,higher
+"Jump 2-6-14-8, b",Small hybrid,delay_ns,-2.4,-3.9,-0.9,tie
+"Jump 2-6-14-8, b",Small hybrid,mosfets,-4.3,-7.1,-1.5,lower
+"Jump 2-6-14-8, b",Small hybrid,area_um2,-5.6,-8.8,-2.3,lower
+"Jump 2-6-14-8, b",Small hybrid,mosfets_without_hold,-9.4,-10.7,-8.0,lower
+"Jump 2-6-14-8, b",Small hybrid,area_without_hold,-12.9,-13.8,-12.0,lower
+"Jump 2-6-14-8, b",Fast hybrid,delay_ns,0.5,-1.4,2.3,tie
+"Jump 2-6-14-8, b",Fast hybrid,mosfets,-8.5,-11.1,-5.9,lower
+"Jump 2-6-14-8, b",Fast hybrid,area_um2,-7.7,-10.9,-4.5,lower
+"Jump 2-6-14-8, b",Fast hybrid,mosfets_without_hold,-15.6,-16.8,-14.3,lower
+"Jump 2-6-14-8, b",Fast hybrid,area_without_hold,-17.5,-18.3,-16.6,lower
+"Jump 2-6-14-8, b",Sklansky,delay_ns,-3.2,-6.5,0.1,tie
+"Jump 2-6-14-8, b",Sklansky,mosfets,-23.1,-28.1,-18.1,lower
+"Jump 2-6-14-8, b",Sklansky,area_um2,-22.6,-29.2,-16.0,lower
+"Jump 2-6-14-8, b",Sklansky,mosfets_without_hold,-25.9,-27.1,-24.7,lower
+"Jump 2-6-14-8, b",Sklansky,area_without_hold,-26.4,-27.3,-25.6,lower
+"Jump 2-6-14-8, b",Han-Carlson,delay_ns,-4.4,-5.8,-3.0,lower
+"Jump 2-6-14-8, b",Han-Carlson,mosfets,-28.2,-32.0,-24.3,lower
+"Jump 2-6-14-8, b",Han-Carlson,area_um2,-26.3,-31.8,-20.9,lower
+"Jump 2-6-14-8, b",Han-Carlson,mosfets_without_hold,-29.0,-32.3,-25.7,lower
+"Jump 2-6-14-8, b",Han-Carlson,area_without_hold,-27.0,-29.5,-24.4,lower
+"Jump 2-6-14-8, b",Kogge-Stone,delay_ns,-5.1,-7.2,-3.1,lower
+"Jump 2-6-14-8, b",Kogge-Stone,mosfets,-32.4,-35.2,-29.6,lower
+"Jump 2-6-14-8, b",Kogge-Stone,area_um2,-31.8,-35.4,-28.2,lower
+"Jump 2-6-14-8, b",Kogge-Stone,mosfets_without_hold,-35.1,-36.2,-34.0,lower
+"Jump 2-6-14-8, b",Kogge-Stone,area_without_hold,-35.5,-36.3,-34.8,lower
+"Jump 2-6-14-8, b",Brent-Kung,delay_ns,-9.2,-10.2,-8.2,lower
+"Jump 2-6-14-8, b",Brent-Kung,mosfets,-16.8,-21.3,-12.4,lower
+"Jump 2-6-14-8, b",Brent-Kung,area_um2,-14.1,-20.1,-8.1,lower
+"Jump 2-6-14-8, b",Brent-Kung,mosfets_without_hold,-19.0,-20.5,-17.5,lower
+"Jump 2-6-14-8, b",Brent-Kung,area_without_hold,-16.4,-17.5,-15.3,lower
+"Jump 2-6-14-8, b",Ripple,delay_ns,-71.8,-74.9,-68.7,lower
+"Jump 2-6-14-8, b",Ripple,mosfets,-29.1,-31.9,-26.3,lower
+"Jump 2-6-14-8, b",Ripple,area_um2,-25.5,-28.3,-22.6,lower
+"Jump 2-6-14-8, b",Ripple,mosfets_without_hold,-28.1,-31.2,-24.9,lower
+"Jump 2-6-14-8, b",Ripple,area_without_hold,-22.3,-25.1,-19.6,lower
+"Jump 2-6-14-8, b","Sklansky, shared XOR",delay_ns,-0.0,-2.3,2.3,tie
+"Jump 2-6-14-8, b","Sklansky, shared XOR",mosfets,-12.3,-14.8,-9.7,lower
+"Jump 2-6-14-8, b","Sklansky, shared XOR",area_um2,-12.4,-15.4,-9.4,lower
+"Jump 2-6-14-8, b","Sklansky, shared XOR",mosfets_without_hold,-18.9,-20.3,-17.5,lower
+"Jump 2-6-14-8, b","Sklansky, shared XOR",area_without_hold,-21.6,-22.6,-20.6,lower
+"Jump 2-6-14-8, b","Sklansky, odd bits only",delay_ns,-4.4,-6.4,-2.5,lower
+"Jump 2-6-14-8, b","Sklansky, odd bits only",mosfets,-9.4,-12.0,-6.9,lower
+"Jump 2-6-14-8, b","Sklansky, odd bits only",area_um2,-7.0,-10.2,-3.9,lower
+"Jump 2-6-14-8, b","Sklansky, odd bits only",mosfets_without_hold,-16.1,-17.4,-14.9,lower
+"Jump 2-6-14-8, b","Sklansky, odd bits only",area_without_hold,-16.1,-17.0,-15.2,lower
+"Jump 2-6-14-8, b",Lean fast,delay_ns,-0.6,-3.2,2.1,tie
+"Jump 2-6-14-8, b",Lean fast,mosfets,-6.5,-9.2,-3.7,lower
+"Jump 2-6-14-8, b",Lean fast,area_um2,-2.5,-5.8,0.9,tie
+"Jump 2-6-14-8, b",Lean fast,mosfets_without_hold,-11.1,-13.5,-8.8,lower
+"Jump 2-6-14-8, b",Lean fast,area_without_hold,-8.3,-10.1,-6.5,lower
+"Jump 2-6-14-8, b",Lean A,delay_ns,-5.0,-6.8,-3.1,lower
+"Jump 2-6-14-8, b",Lean A,mosfets,-3.8,-6.6,-0.9,lower
+"Jump 2-6-14-8, b",Lean A,area_um2,0.8,-2.6,4.3,tie
+"Jump 2-6-14-8, b",Lean A,mosfets_without_hold,-8.2,-10.6,-5.8,lower
+"Jump 2-6-14-8, b",Lean A,area_without_hold,-4.5,-6.4,-2.7,lower
+"Jump 2-6-14-8, b",Lean B,delay_ns,-5.1,-8.0,-2.3,lower
+"Jump 2-6-14-8, b",Lean B,mosfets,-2.6,-5.6,0.4,tie
+"Jump 2-6-14-8, b",Lean B,area_um2,0.6,-2.9,4.1,tie
+"Jump 2-6-14-8, b",Lean B,mosfets_without_hold,-7.0,-9.5,-4.5,lower
+"Jump 2-6-14-8, b",Lean B,area_without_hold,-5.0,-6.9,-3.1,lower
+"Jump 2-6-14-8, b",Lean C,delay_ns,-3.1,-4.9,-1.4,lower
+"Jump 2-6-14-8, b",Lean C,mosfets,-1.1,-4.1,1.9,tie
+"Jump 2-6-14-8, b",Lean C,area_um2,2.2,-1.3,5.8,tie
+"Jump 2-6-14-8, b",Lean C,mosfets_without_hold,-5.8,-7.9,-3.7,lower
+"Jump 2-6-14-8, b",Lean C,area_without_hold,-3.8,-5.4,-2.1,lower
+"Jump 2-6-14-8, b",Lean D,delay_ns,-3.9,-5.9,-1.9,lower
+"Jump 2-6-14-8, b",Lean D,mosfets,-2.8,-5.8,0.2,tie
+"Jump 2-6-14-8, b",Lean D,area_um2,0.3,-3.3,3.8,tie
+"Jump 2-6-14-8, b",Lean D,mosfets_without_hold,-7.3,-9.4,-5.3,lower
+"Jump 2-6-14-8, b",Lean D,area_without_hold,-5.6,-7.2,-4.0,lower
+"Jump 2-6-14-8, b",Lean E,delay_ns,0.5,-1.8,2.7,tie
+"Jump 2-6-14-8, b",Lean E,mosfets,-6.8,-9.8,-3.8,lower
+"Jump 2-6-14-8, b",Lean E,area_um2,-2.5,-6.1,1.2,tie
+"Jump 2-6-14-8, b",Lean E,mosfets_without_hold,-12.4,-14.1,-10.6,lower
+"Jump 2-6-14-8, b",Lean E,area_without_hold,-9.7,-10.9,-8.4,lower
+"Jump 2-6-14-8, b",Lean F,delay_ns,-4.0,-6.3,-1.7,lower
+"Jump 2-6-14-8, b",Lean F,mosfets,-11.8,-14.6,-9.1,lower
+"Jump 2-6-14-8, b",Lean F,area_um2,-8.8,-12.0,-5.5,lower
+"Jump 2-6-14-8, b",Lean F,mosfets_without_hold,-14.4,-16.4,-12.5,lower
+"Jump 2-6-14-8, b",Lean F,area_without_hold,-11.7,-13.1,-10.3,lower
+"Jump 2-6-14-8, b","Jump 2-6-14-8, a",delay_ns,-0.2,-1.5,1.0,tie
+"Jump 2-6-14-8, b","Jump 2-6-14-8, a",mosfets,-1.4,-4.3,1.4,tie
+"Jump 2-6-14-8, b","Jump 2-6-14-8, a",area_um2,-0.5,-3.9,2.9,tie
+"Jump 2-6-14-8, b","Jump 2-6-14-8, a",mosfets_without_hold,-3.7,-5.2,-2.2,lower
+"Jump 2-6-14-8, b","Jump 2-6-14-8, a",area_without_hold,-3.5,-4.6,-2.4,lower
+"Jump 2-6-14-8, b","Jump 2-6-10-12, a",delay_ns,-0.4,-2.1,1.3,tie
+"Jump 2-6-14-8, b","Jump 2-6-10-12, a",mosfets,-1.6,-5.1,1.9,tie
+"Jump 2-6-14-8, b","Jump 2-6-10-12, a",area_um2,-0.4,-4.0,3.2,tie
+"Jump 2-6-14-8, b","Jump 2-6-10-12, a",mosfets_without_hold,-7.0,-10.3,-3.8,lower
+"Jump 2-6-14-8, b","Jump 2-6-10-12, a",area_without_hold,-7.9,-10.4,-5.4,lower
+"Jump 2-6-14-8, b","Jump 2-6-10-12, b",delay_ns,-0.1,-1.4,1.3,tie
+"Jump 2-6-14-8, b","Jump 2-6-10-12, b",mosfets,-6.6,-9.3,-3.9,lower
+"Jump 2-6-14-8, b","Jump 2-6-10-12, b",area_um2,-3.6,-6.9,-0.3,lower
+"Jump 2-6-14-8, b","Jump 2-6-10-12, b",mosfets_without_hold,-11.7,-13.2,-10.1,lower
+"Jump 2-6-14-8, b","Jump 2-6-10-12, b",area_without_hold,-10.2,-11.5,-8.9,lower
+"Jump 2-6-14-8, b",Lean small 1,delay_ns,-12.1,-14.6,-9.5,lower
+"Jump 2-6-14-8, b",Lean small 1,mosfets,-8.9,-14.3,-3.5,lower
+"Jump 2-6-14-8, b",Lean small 1,area_um2,-2.8,-7.3,1.7,tie
+"Jump 2-6-14-8, b",Lean small 1,mosfets_without_hold,-13.6,-20.1,-7.0,lower
+"Jump 2-6-14-8, b",Lean small 1,area_without_hold,-8.3,-13.5,-3.1,lower
+"Jump 2-6-14-8, b",Lean small 2,delay_ns,-12.9,-17.1,-8.7,lower
+"Jump 2-6-14-8, b",Lean small 2,mosfets,-1.9,-4.9,1.0,tie
+"Jump 2-6-14-8, b",Lean small 2,area_um2,2.3,-1.2,5.8,tie
+"Jump 2-6-14-8, b",Lean small 2,mosfets_without_hold,-4.8,-7.0,-2.6,lower
+"Jump 2-6-14-8, b",Lean small 2,area_without_hold,-0.7,-2.4,1.0,tie
+"Jump 2-6-14-8, b",Lean small 3,delay_ns,-20.0,-23.7,-16.3,lower
+"Jump 2-6-14-8, b",Lean small 3,mosfets,-3.4,-8.2,1.4,tie
+"Jump 2-6-14-8, b",Lean small 3,area_um2,1.2,-3.1,5.5,tie
+"Jump 2-6-14-8, b",Lean small 3,mosfets_without_hold,-5.5,-11.2,0.1,tie
+"Jump 2-6-14-8, b",Lean small 3,area_without_hold,-0.5,-5.1,4.0,tie
+"Jump 2-6-14-8, b",Lean small 4,delay_ns,-27.5,-30.3,-24.8,lower
+"Jump 2-6-14-8, b",Lean small 4,mosfets,-7.8,-11.9,-3.7,lower
+"Jump 2-6-14-8, b",Lean small 4,area_um2,0.7,-3.0,4.4,tie
+"Jump 2-6-14-8, b",Lean small 4,mosfets_without_hold,-14.5,-20.0,-8.9,lower
+"Jump 2-6-14-8, b",Lean small 4,area_without_hold,-7.6,-12.1,-3.1,lower
+"Jump 2-6-14-8, b",Shared-bottom ripple,delay_ns,-71.9,-74.7,-69.1,lower
+"Jump 2-6-14-8, b",Shared-bottom ripple,mosfets,-19.4,-22.2,-16.5,lower
+"Jump 2-6-14-8, b",Shared-bottom ripple,area_um2,-3.5,-7.0,-0.0,lower
+"Jump 2-6-14-8, b",Shared-bottom ripple,mosfets_without_hold,-32.3,-34.9,-29.8,lower
+"Jump 2-6-14-8, b",Shared-bottom ripple,area_without_hold,-23.6,-26.0,-21.1,lower
+"Jump 2-6-14-8, b",Sum-reuse ripple,delay_ns,-80.7,-82.2,-79.1,lower
+"Jump 2-6-14-8, b",Sum-reuse ripple,mosfets,27.4,22.5,32.2,higher
+"Jump 2-6-14-8, b",Sum-reuse ripple,area_um2,46.0,40.5,51.5,higher
+"Jump 2-6-14-8, b",Sum-reuse ripple,mosfets_without_hold,6.8,2.4,11.3,higher
+"Jump 2-6-14-8, b",Sum-reuse ripple,area_without_hold,15.3,11.5,19.2,higher
+"Jump 2-6-10-12, a",Small hybrid,delay_ns,-2.0,-3.8,-0.1,tie
+"Jump 2-6-10-12, a",Small hybrid,mosfets,-2.7,-5.5,0.0,tie
+"Jump 2-6-10-12, a",Small hybrid,area_um2,-5.2,-7.3,-3.0,lower
+"Jump 2-6-10-12, a",Small hybrid,mosfets_without_hold,-2.5,-5.6,0.6,tie
+"Jump 2-6-10-12, a",Small hybrid,area_without_hold,-5.5,-7.8,-3.2,lower
+"Jump 2-6-10-12, a",Fast hybrid,delay_ns,0.9,-1.3,3.0,tie
+"Jump 2-6-10-12, a",Fast hybrid,mosfets,-7.0,-9.6,-4.4,lower
+"Jump 2-6-10-12, a",Fast hybrid,area_um2,-7.3,-9.4,-5.3,lower
+"Jump 2-6-10-12, a",Fast hybrid,mosfets_without_hold,-9.1,-12.0,-6.3,lower
+"Jump 2-6-10-12, a",Fast hybrid,area_without_hold,-10.4,-12.6,-8.3,lower
+"Jump 2-6-10-12, a",Sklansky,delay_ns,-2.8,-6.2,0.6,tie
+"Jump 2-6-10-12, a",Sklansky,mosfets,-21.8,-26.8,-16.8,lower
+"Jump 2-6-10-12, a",Sklansky,area_um2,-22.2,-28.7,-15.8,lower
+"Jump 2-6-10-12, a",Sklansky,mosfets_without_hold,-20.3,-22.8,-17.7,lower
+"Jump 2-6-10-12, a",Sklansky,area_without_hold,-20.1,-22.1,-18.2,lower
+"Jump 2-6-10-12, a",Han-Carlson,delay_ns,-4.0,-5.8,-2.2,lower
+"Jump 2-6-10-12, a",Han-Carlson,mosfets,-27.0,-30.9,-23.1,lower
+"Jump 2-6-10-12, a",Han-Carlson,area_um2,-26.1,-31.4,-20.7,lower
+"Jump 2-6-10-12, a",Han-Carlson,mosfets_without_hold,-23.6,-27.4,-19.9,lower
+"Jump 2-6-10-12, a",Han-Carlson,area_without_hold,-20.8,-23.6,-17.9,lower
+"Jump 2-6-10-12, a",Kogge-Stone,delay_ns,-4.7,-7.0,-2.5,lower
+"Jump 2-6-10-12, a",Kogge-Stone,mosfets,-31.3,-34.0,-28.5,lower
+"Jump 2-6-10-12, a",Kogge-Stone,area_um2,-31.5,-34.8,-28.3,lower
+"Jump 2-6-10-12, a",Kogge-Stone,mosfets_without_hold,-30.2,-32.4,-27.9,lower
+"Jump 2-6-10-12, a",Kogge-Stone,area_without_hold,-30.0,-31.7,-28.3,lower
+"Jump 2-6-10-12, a",Brent-Kung,delay_ns,-8.8,-10.3,-7.4,lower
+"Jump 2-6-10-12, a",Brent-Kung,mosfets,-15.5,-19.9,-11.1,lower
+"Jump 2-6-10-12, a",Brent-Kung,area_um2,-13.7,-19.5,-7.9,lower
+"Jump 2-6-10-12, a",Brent-Kung,mosfets_without_hold,-12.9,-15.7,-10.0,lower
+"Jump 2-6-10-12, a",Brent-Kung,area_without_hold,-9.3,-11.5,-7.0,lower
+"Jump 2-6-10-12, a",Ripple,delay_ns,-71.7,-74.8,-68.6,lower
+"Jump 2-6-10-12, a",Ripple,mosfets,-28.0,-30.8,-25.2,lower
+"Jump 2-6-10-12, a",Ripple,area_um2,-25.2,-27.4,-23.0,lower
+"Jump 2-6-10-12, a",Ripple,mosfets_without_hold,-22.6,-26.2,-19.0,lower
+"Jump 2-6-10-12, a",Ripple,area_without_hold,-15.7,-18.8,-12.6,lower
+"Jump 2-6-10-12, a","Sklansky, shared XOR",delay_ns,0.4,-2.1,2.9,tie
+"Jump 2-6-10-12, a","Sklansky, shared XOR",mosfets,-10.8,-13.3,-8.3,lower
+"Jump 2-6-10-12, a","Sklansky, shared XOR",area_um2,-12.1,-13.9,-10.2,lower
+"Jump 2-6-10-12, a","Sklansky, shared XOR",mosfets_without_hold,-12.7,-15.5,-9.9,lower
+"Jump 2-6-10-12, a","Sklansky, shared XOR",area_without_hold,-14.9,-17.0,-12.8,lower
+"Jump 2-6-10-12, a","Sklansky, odd bits only",delay_ns,-4.0,-6.2,-1.8,lower
+"Jump 2-6-10-12, a","Sklansky, odd bits only",mosfets,-8.0,-10.5,-5.4,lower
+"Jump 2-6-10-12, a","Sklansky, odd bits only",area_um2,-6.6,-8.6,-4.7,lower
+"Jump 2-6-10-12, a","Sklansky, odd bits only",mosfets_without_hold,-9.8,-12.6,-6.9,lower
+"Jump 2-6-10-12, a","Sklansky, odd bits only",area_without_hold,-8.9,-11.1,-6.7,lower
+"Jump 2-6-10-12, a",Lean fast,delay_ns,-0.1,-2.9,2.6,tie
+"Jump 2-6-10-12, a",Lean fast,mosfets,-4.9,-7.7,-2.2,lower
+"Jump 2-6-10-12, a",Lean fast,area_um2,-2.1,-4.2,0.0,tie
+"Jump 2-6-10-12, a",Lean fast,mosfets_without_hold,-4.4,-7.8,-1.0,lower
+"Jump 2-6-10-12, a",Lean fast,area_without_hold,-0.5,-3.2,2.2,tie
+"Jump 2-6-10-12, a",Lean A,delay_ns,-4.6,-6.6,-2.5,lower
+"Jump 2-6-10-12, a",Lean A,mosfets,-2.2,-5.0,0.7,tie
+"Jump 2-6-10-12, a",Lean A,area_um2,1.3,-0.9,3.4,tie
+"Jump 2-6-10-12, a",Lean A,mosfets_without_hold,-1.2,-4.8,2.3,tie
+"Jump 2-6-10-12, a",Lean A,area_without_hold,3.6,0.8,6.4,higher
+"Jump 2-6-10-12, a",Lean B,delay_ns,-4.7,-7.7,-1.8,lower
+"Jump 2-6-10-12, a",Lean B,mosfets,-1.0,-3.9,1.9,tie
+"Jump 2-6-10-12, a",Lean B,area_um2,1.0,-1.3,3.3,tie
+"Jump 2-6-10-12, a",Lean B,mosfets_without_hold,0.0,-3.6,3.7,tie
+"Jump 2-6-10-12, a",Lean B,area_without_hold,3.1,0.3,5.9,higher
+"Jump 2-6-10-12, a",Lean C,delay_ns,-2.7,-4.7,-0.7,tie
+"Jump 2-6-10-12, a",Lean C,mosfets,0.5,-2.4,3.5,tie
+"Jump 2-6-10-12, a",Lean C,area_um2,2.7,0.4,5.0,tie
+"Jump 2-6-10-12, a",Lean C,mosfets_without_hold,1.4,-2.1,4.8,tie
+"Jump 2-6-10-12, a",Lean C,area_without_hold,4.4,1.7,7.2,higher
+"Jump 2-6-10-12, a",Lean D,delay_ns,-3.5,-5.7,-1.3,lower
+"Jump 2-6-10-12, a",Lean D,mosfets,-1.2,-4.2,1.8,tie
+"Jump 2-6-10-12, a",Lean D,area_um2,0.7,-1.8,3.1,tie
+"Jump 2-6-10-12, a",Lean D,mosfets_without_hold,-0.3,-3.7,3.1,tie
+"Jump 2-6-10-12, a",Lean D,area_without_hold,2.5,-0.2,5.1,tie
+"Jump 2-6-10-12, a",Lean E,delay_ns,0.9,-1.5,3.4,tie
+"Jump 2-6-10-12, a",Lean E,mosfets,-5.3,-8.3,-2.3,lower
+"Jump 2-6-10-12, a",Lean E,area_um2,-2.1,-4.8,0.7,tie
+"Jump 2-6-10-12, a",Lean E,mosfets_without_hold,-5.7,-8.9,-2.6,lower
+"Jump 2-6-10-12, a",Lean E,area_without_hold,-1.9,-4.4,0.5,tie
+"Jump 2-6-10-12, a",Lean F,delay_ns,-3.6,-6.1,-1.1,lower
+"Jump 2-6-10-12, a",Lean F,mosfets,-10.4,-13.1,-7.7,lower
+"Jump 2-6-10-12, a",Lean F,area_um2,-8.4,-10.6,-6.2,lower
+"Jump 2-6-10-12, a",Lean F,mosfets_without_hold,-8.0,-11.1,-4.8,lower
+"Jump 2-6-10-12, a",Lean F,area_without_hold,-4.2,-6.6,-1.7,lower
+"Jump 2-6-10-12, a","Jump 2-6-14-8, a",delay_ns,0.2,-1.5,1.9,tie
+"Jump 2-6-10-12, a","Jump 2-6-14-8, a",mosfets,0.2,-2.6,3.0,tie
+"Jump 2-6-10-12, a","Jump 2-6-14-8, a",area_um2,-0.1,-2.3,2.1,tie
+"Jump 2-6-10-12, a","Jump 2-6-14-8, a",mosfets_without_hold,3.6,0.3,6.9,higher
+"Jump 2-6-10-12, a","Jump 2-6-14-8, a",area_without_hold,4.7,2.2,7.3,higher
+"Jump 2-6-10-12, a","Jump 2-6-14-8, b",delay_ns,0.4,-1.3,2.2,tie
+"Jump 2-6-10-12, a","Jump 2-6-14-8, b",mosfets,1.6,-2.0,5.2,tie
+"Jump 2-6-10-12, a","Jump 2-6-14-8, b",area_um2,0.4,-3.3,4.1,tie
+"Jump 2-6-10-12, a","Jump 2-6-14-8, b",mosfets_without_hold,7.6,4.0,11.1,higher
+"Jump 2-6-10-12, a","Jump 2-6-14-8, b",area_without_hold,8.5,5.8,11.2,higher
+"Jump 2-6-10-12, a","Jump 2-6-10-12, b",delay_ns,0.4,-1.4,2.1,tie
+"Jump 2-6-10-12, a","Jump 2-6-10-12, b",mosfets,-5.1,-7.8,-2.5,lower
+"Jump 2-6-10-12, a","Jump 2-6-10-12, b",area_um2,-3.3,-5.3,-1.2,lower
+"Jump 2-6-10-12, a","Jump 2-6-10-12, b",mosfets_without_hold,-5.0,-8.1,-1.9,lower
+"Jump 2-6-10-12, a","Jump 2-6-10-12, b",area_without_hold,-2.5,-5.0,-0.1,tie
+"Jump 2-6-10-12, a",Lean small 1,delay_ns,-11.7,-14.4,-9.0,lower
+"Jump 2-6-10-12, a",Lean small 1,mosfets,-7.4,-12.8,-2.1,lower
+"Jump 2-6-10-12, a",Lean small 1,area_um2,-2.4,-6.3,1.5,tie
+"Jump 2-6-10-12, a",Lean small 1,mosfets_without_hold,-7.0,-13.8,-0.3,lower
+"Jump 2-6-10-12, a",Lean small 1,area_without_hold,-0.5,-5.9,4.9,tie
+"Jump 2-6-10-12, a",Lean small 2,delay_ns,-12.5,-16.8,-8.3,lower
+"Jump 2-6-10-12, a",Lean small 2,mosfets,-0.3,-3.2,2.6,tie
+"Jump 2-6-10-12, a",Lean small 2,area_um2,2.7,0.5,4.9,tie
+"Jump 2-6-10-12, a",Lean small 2,mosfets_without_hold,2.4,-1.1,5.9,tie
+"Jump 2-6-10-12, a",Lean small 2,area_without_hold,7.7,4.9,10.6,higher
+"Jump 2-6-10-12, a",Lean small 3,delay_ns,-19.7,-23.4,-15.9,lower
+"Jump 2-6-10-12, a",Lean small 3,mosfets,-1.8,-6.6,2.9,tie
+"Jump 2-6-10-12, a",Lean small 3,area_um2,1.6,-2.0,5.2,tie
+"Jump 2-6-10-12, a",Lean small 3,mosfets_without_hold,1.6,-4.4,7.6,tie
+"Jump 2-6-10-12, a",Lean small 3,area_without_hold,7.9,3.1,12.8,higher
+"Jump 2-6-10-12, a",Lean small 4,delay_ns,-27.2,-30.0,-24.4,lower
+"Jump 2-6-10-12, a",Lean small 4,mosfets,-6.3,-10.4,-2.2,lower
+"Jump 2-6-10-12, a",Lean small 4,area_um2,1.1,-1.5,3.8,tie
+"Jump 2-6-10-12, a",Lean small 4,mosfets_without_hold,-8.0,-13.8,-2.2,lower
+"Jump 2-6-10-12, a",Lean small 4,area_without_hold,0.3,-4.5,5.1,tie
+"Jump 2-6-10-12, a",Shared-bottom ripple,delay_ns,-71.8,-74.6,-69.0,lower
+"Jump 2-6-10-12, a",Shared-bottom ripple,mosfets,-18.0,-20.8,-15.3,lower
+"Jump 2-6-10-12, a",Shared-bottom ripple,area_um2,-3.1,-5.6,-0.6,lower
+"Jump 2-6-10-12, a",Shared-bottom ripple,mosfets_without_hold,-27.2,-30.3,-24.1,lower
+"Jump 2-6-10-12, a",Shared-bottom ripple,area_without_hold,-17.0,-19.9,-14.2,lower
+"Jump 2-6-10-12, a",Sum-reuse ripple,delay_ns,-80.6,-82.2,-79.1,lower
+"Jump 2-6-10-12, a",Sum-reuse ripple,mosfets,29.4,24.6,34.2,higher
+"Jump 2-6-10-12, a",Sum-reuse ripple,area_um2,46.6,42.4,50.7,higher
+"Jump 2-6-10-12, a",Sum-reuse ripple,mosfets_without_hold,14.9,9.8,20.1,higher
+"Jump 2-6-10-12, a",Sum-reuse ripple,area_without_hold,25.2,20.7,29.6,higher
+"Jump 2-6-10-12, b",Small hybrid,delay_ns,-2.3,-3.9,-0.8,tie
+"Jump 2-6-10-12, b",Small hybrid,mosfets,2.5,1.1,3.9,tie
+"Jump 2-6-10-12, b",Small hybrid,area_um2,-2.0,-3.5,-0.5,tie
+"Jump 2-6-10-12, b",Small hybrid,mosfets_without_hold,2.6,1.4,3.8,tie
+"Jump 2-6-10-12, b",Small hybrid,area_without_hold,-3.0,-4.0,-2.0,tie
+"Jump 2-6-10-12, b",Fast hybrid,delay_ns,0.5,-1.4,2.4,tie
+"Jump 2-6-10-12, b",Fast hybrid,mosfets,-2.0,-3.1,-0.8,tie
+"Jump 2-6-10-12, b",Fast hybrid,area_um2,-4.2,-5.5,-2.9,lower
+"Jump 2-6-10-12, b",Fast hybrid,mosfets_without_hold,-4.4,-5.5,-3.3,lower
+"Jump 2-6-10-12, b",Fast hybrid,area_without_hold,-8.1,-9.1,-7.1,lower
+"Jump 2-6-10-12, b",Sklansky,delay_ns,-3.1,-6.5,0.2,tie
+"Jump 2-6-10-12, b",Sklansky,mosfets,-17.6,-22.5,-12.8,lower
+"Jump 2-6-10-12, b",Sklansky,area_um2,-19.6,-26.0,-13.2,lower
+"Jump 2-6-10-12, b",Sklansky,mosfets_without_hold,-16.1,-17.2,-15.0,lower
+"Jump 2-6-10-12, b",Sklansky,area_without_hold,-18.0,-19.0,-17.1,lower
+"Jump 2-6-10-12, b",Han-Carlson,delay_ns,-4.4,-5.8,-2.9,lower
+"Jump 2-6-10-12, b",Han-Carlson,mosfets,-23.1,-26.7,-19.4,lower
+"Jump 2-6-10-12, b",Han-Carlson,area_um2,-23.6,-28.8,-18.3,lower
+"Jump 2-6-10-12, b",Han-Carlson,mosfets_without_hold,-19.7,-23.0,-16.3,lower
+"Jump 2-6-10-12, b",Han-Carlson,area_without_hold,-18.7,-21.2,-16.1,lower
+"Jump 2-6-10-12, b",Kogge-Stone,delay_ns,-5.1,-7.2,-3.0,lower
+"Jump 2-6-10-12, b",Kogge-Stone,mosfets,-27.6,-30.0,-25.1,lower
+"Jump 2-6-10-12, b",Kogge-Stone,area_um2,-29.2,-32.4,-26.0,lower
+"Jump 2-6-10-12, b",Kogge-Stone,mosfets_without_hold,-26.5,-27.5,-25.5,lower
+"Jump 2-6-10-12, b",Kogge-Stone,area_without_hold,-28.2,-29.0,-27.4,lower
+"Jump 2-6-10-12, b",Brent-Kung,delay_ns,-9.2,-10.2,-8.1,lower
+"Jump 2-6-10-12, b",Brent-Kung,mosfets,-10.9,-15.1,-6.8,lower
+"Jump 2-6-10-12, b",Brent-Kung,area_um2,-10.8,-16.6,-5.1,lower
+"Jump 2-6-10-12, b",Brent-Kung,mosfets_without_hold,-8.3,-9.7,-6.9,lower
+"Jump 2-6-10-12, b",Brent-Kung,area_without_hold,-6.9,-8.1,-5.8,lower
+"Jump 2-6-10-12, b",Ripple,delay_ns,-71.8,-74.9,-68.7,lower
+"Jump 2-6-10-12, b",Ripple,mosfets,-24.1,-26.5,-21.7,lower
+"Jump 2-6-10-12, b",Ripple,area_um2,-22.7,-24.6,-20.7,lower
+"Jump 2-6-10-12, b",Ripple,mosfets_without_hold,-18.6,-21.7,-15.5,lower
+"Jump 2-6-10-12, b",Ripple,area_without_hold,-13.5,-16.3,-10.8,lower
+"Jump 2-6-10-12, b","Sklansky, shared XOR",delay_ns,0.0,-2.3,2.4,tie
+"Jump 2-6-10-12, b","Sklansky, shared XOR",mosfets,-6.0,-7.2,-4.8,lower
+"Jump 2-6-10-12, b","Sklansky, shared XOR",area_um2,-9.1,-10.2,-8.0,lower
+"Jump 2-6-10-12, b","Sklansky, shared XOR",mosfets_without_hold,-8.2,-9.5,-6.8,lower
+"Jump 2-6-10-12, b","Sklansky, shared XOR",area_without_hold,-12.7,-13.8,-11.6,lower
+"Jump 2-6-10-12, b","Sklansky, odd bits only",delay_ns,-4.4,-6.4,-2.4,lower
+"Jump 2-6-10-12, b","Sklansky, odd bits only",mosfets,-3.0,-4.0,-2.0,lower
+"Jump 2-6-10-12, b","Sklansky, odd bits only",area_um2,-3.5,-4.5,-2.5,lower
+"Jump 2-6-10-12, b","Sklansky, odd bits only",mosfets_without_hold,-5.0,-6.2,-3.9,lower
+"Jump 2-6-10-12, b","Sklansky, odd bits only",area_without_hold,-6.5,-7.5,-5.6,lower
+"Jump 2-6-10-12, b",Lean fast,delay_ns,-0.5,-3.1,2.1,tie
+"Jump 2-6-10-12, b",Lean fast,mosfets,0.2,-1.3,1.7,tie
+"Jump 2-6-10-12, b",Lean fast,area_um2,1.2,-0.0,2.5,tie
+"Jump 2-6-10-12, b",Lean fast,mosfets_without_hold,0.6,-1.7,2.9,tie
+"Jump 2-6-10-12, b",Lean fast,area_without_hold,2.1,0.3,3.9,tie
+"Jump 2-6-10-12, b",Lean A,delay_ns,-4.9,-6.7,-3.0,lower
+"Jump 2-6-10-12, b",Lean A,mosfets,3.1,1.4,4.8,higher
+"Jump 2-6-10-12, b",Lean A,area_um2,4.7,3.3,6.0,higher
+"Jump 2-6-10-12, b",Lean A,mosfets_without_hold,3.9,1.5,6.3,higher
+"Jump 2-6-10-12, b",Lean A,area_without_hold,6.3,4.4,8.2,higher
+"Jump 2-6-10-12, b",Lean B,delay_ns,-5.1,-7.9,-2.2,lower
+"Jump 2-6-10-12, b",Lean B,mosfets,4.3,2.5,6.1,higher
+"Jump 2-6-10-12, b",Lean B,area_um2,4.4,2.7,6.1,higher
+"Jump 2-6-10-12, b",Lean B,mosfets_without_hold,5.3,2.8,7.7,higher
+"Jump 2-6-10-12, b",Lean B,area_without_hold,5.8,3.8,7.7,higher
+"Jump 2-6-10-12, b",Lean C,delay_ns,-3.1,-4.8,-1.3,lower
+"Jump 2-6-10-12, b",Lean C,mosfets,6.0,4.2,7.8,higher
+"Jump 2-6-10-12, b",Lean C,area_um2,6.1,4.6,7.7,higher
+"Jump 2-6-10-12, b",Lean C,mosfets_without_hold,6.7,4.6,8.7,higher
+"Jump 2-6-10-12, b",Lean C,area_without_hold,7.2,5.5,8.9,higher
+"Jump 2-6-10-12, b",Lean D,delay_ns,-3.8,-5.8,-1.9,lower
+"Jump 2-6-10-12, b",Lean D,mosfets,4.1,2.2,6.1,higher
+"Jump 2-6-10-12, b",Lean D,area_um2,4.1,2.2,5.9,higher
+"Jump 2-6-10-12, b",Lean D,mosfets_without_hold,4.9,2.9,6.9,higher
+"Jump 2-6-10-12, b",Lean D,area_without_hold,5.1,3.5,6.8,higher
+"Jump 2-6-10-12, b",Lean E,delay_ns,0.5,-1.7,2.8,tie
+"Jump 2-6-10-12, b",Lean E,mosfets,-0.2,-2.2,1.9,tie
+"Jump 2-6-10-12, b",Lean E,area_um2,1.2,-1.1,3.6,tie
+"Jump 2-6-10-12, b",Lean E,mosfets_without_hold,-0.8,-2.5,0.9,tie
+"Jump 2-6-10-12, b",Lean E,area_without_hold,0.6,-0.7,2.0,tie
+"Jump 2-6-10-12, b",Lean F,delay_ns,-3.9,-6.3,-1.6,lower
+"Jump 2-6-10-12, b",Lean F,mosfets,-5.6,-7.4,-3.8,lower
+"Jump 2-6-10-12, b",Lean F,area_um2,-5.3,-7.0,-3.6,lower
+"Jump 2-6-10-12, b",Lean F,mosfets_without_hold,-3.2,-5.0,-1.3,lower
+"Jump 2-6-10-12, b",Lean F,area_without_hold,-1.7,-3.1,-0.2,tie
+"Jump 2-6-10-12, b","Jump 2-6-14-8, a",delay_ns,-0.2,-1.5,1.1,tie
+"Jump 2-6-10-12, b","Jump 2-6-14-8, a",mosfets,5.6,4.2,7.0,higher
+"Jump 2-6-10-12, b","Jump 2-6-14-8, a",area_um2,3.2,1.8,4.7,higher
+"Jump 2-6-10-12, b","Jump 2-6-14-8, a",mosfets_without_hold,9.0,7.7,10.4,higher
+"Jump 2-6-10-12, b","Jump 2-6-14-8, a",area_without_hold,7.5,6.3,8.7,higher
+"Jump 2-6-10-12, b","Jump 2-6-14-8, b",delay_ns,0.1,-1.3,1.4,tie
+"Jump 2-6-10-12, b","Jump 2-6-14-8, b",mosfets,7.1,4.2,10.0,higher
+"Jump 2-6-10-12, b","Jump 2-6-14-8, b",area_um2,3.8,0.4,7.2,higher
+"Jump 2-6-10-12, b","Jump 2-6-14-8, b",mosfets_without_hold,13.2,11.4,15.0,higher
+"Jump 2-6-10-12, b","Jump 2-6-14-8, b",area_without_hold,11.4,9.9,12.8,higher
+"Jump 2-6-10-12, b","Jump 2-6-10-12, a",delay_ns,-0.4,-2.1,1.4,tie
+"Jump 2-6-10-12, b","Jump 2-6-10-12, a",mosfets,5.4,2.6,8.2,higher
+"Jump 2-6-10-12, b","Jump 2-6-10-12, a",area_um2,3.4,1.2,5.5,higher
+"Jump 2-6-10-12, b","Jump 2-6-10-12, a",mosfets_without_hold,5.2,2.0,8.5,higher
+"Jump 2-6-10-12, b","Jump 2-6-10-12, a",area_without_hold,2.6,0.1,5.1,tie
+"Jump 2-6-10-12, b",Lean small 1,delay_ns,-12.0,-14.6,-9.4,lower
+"Jump 2-6-10-12, b",Lean small 1,mosfets,-2.4,-7.5,2.7,tie
+"Jump 2-6-10-12, b",Lean small 1,area_um2,0.9,-2.9,4.6,tie
+"Jump 2-6-10-12, b",Lean small 1,mosfets_without_hold,-2.2,-8.7,4.4,tie
+"Jump 2-6-10-12, b",Lean small 1,area_without_hold,2.1,-3.1,7.3,tie
+"Jump 2-6-10-12, b",Lean small 2,delay_ns,-12.9,-17.0,-8.7,lower
+"Jump 2-6-10-12, b",Lean small 2,mosfets,5.0,3.4,6.7,higher
+"Jump 2-6-10-12, b",Lean small 2,area_um2,6.2,4.7,7.6,higher
+"Jump 2-6-10-12, b",Lean small 2,mosfets_without_hold,7.8,5.6,9.9,higher
+"Jump 2-6-10-12, b",Lean small 2,area_without_hold,10.6,8.8,12.3,higher
+"Jump 2-6-10-12, b",Lean small 3,delay_ns,-20.0,-23.7,-16.2,lower
+"Jump 2-6-10-12, b",Lean small 3,mosfets,3.4,-1.0,7.9,tie
+"Jump 2-6-10-12, b",Lean small 3,area_um2,5.0,1.7,8.4,higher
+"Jump 2-6-10-12, b",Lean small 3,mosfets_without_hold,6.9,1.3,12.5,higher
+"Jump 2-6-10-12, b",Lean small 3,area_without_hold,10.8,6.2,15.4,higher
+"Jump 2-6-10-12, b",Lean small 4,delay_ns,-27.5,-30.2,-24.7,lower
+"Jump 2-6-10-12, b",Lean small 4,mosfets,-1.3,-4.9,2.4,tie
+"Jump 2-6-10-12, b",Lean small 4,area_um2,4.5,2.3,6.8,higher
+"Jump 2-6-10-12, b",Lean small 4,mosfets_without_hold,-3.2,-8.7,2.3,tie
+"Jump 2-6-10-12, b",Lean small 4,area_without_hold,2.9,-1.6,7.4,tie
+"Jump 2-6-10-12, b",Shared-bottom ripple,delay_ns,-71.9,-74.7,-69.1,lower
+"Jump 2-6-10-12, b",Shared-bottom ripple,mosfets,-13.6,-15.8,-11.5,lower
+"Jump 2-6-10-12, b",Shared-bottom ripple,area_um2,0.1,-1.9,2.2,tie
+"Jump 2-6-10-12, b",Shared-bottom ripple,mosfets_without_hold,-23.4,-26.0,-20.9,lower
+"Jump 2-6-10-12, b",Shared-bottom ripple,area_without_hold,-14.9,-17.3,-12.4,lower
+"Jump 2-6-10-12, b",Sum-reuse ripple,delay_ns,-80.7,-82.2,-79.1,lower
+"Jump 2-6-10-12, b",Sum-reuse ripple,mosfets,36.4,32.4,40.4,higher
+"Jump 2-6-10-12, b",Sum-reuse ripple,area_um2,51.5,48.0,55.0,higher
+"Jump 2-6-10-12, b",Sum-reuse ripple,mosfets_without_hold,20.9,16.5,25.3,higher
+"Jump 2-6-10-12, b",Sum-reuse ripple,area_without_hold,28.4,24.5,32.3,higher
+Lean small 1,Small hybrid,delay_ns,11.0,8.1,13.9,higher
+Lean small 1,Small hybrid,mosfets,5.1,-0.3,10.5,tie
+Lean small 1,Small hybrid,area_um2,-2.8,-6.5,0.8,tie
+Lean small 1,Small hybrid,mosfets_without_hold,4.9,-1.9,11.7,tie
+Lean small 1,Small hybrid,area_without_hold,-5.0,-10.0,-0.1,lower
+Lean small 1,Fast hybrid,delay_ns,14.2,11.1,17.3,higher
+Lean small 1,Fast hybrid,mosfets,0.4,-4.7,5.6,tie
+Lean small 1,Fast hybrid,area_um2,-5.1,-8.6,-1.5,lower
+Lean small 1,Fast hybrid,mosfets_without_hold,-2.3,-8.6,4.1,tie
+Lean small 1,Fast hybrid,area_without_hold,-10.0,-14.7,-5.3,lower
+Lean small 1,Sklansky,delay_ns,10.1,6.2,14.0,higher
+Lean small 1,Sklansky,mosfets,-15.6,-21.5,-9.7,lower
+Lean small 1,Sklansky,area_um2,-20.3,-27.0,-13.7,lower
+Lean small 1,Sklansky,mosfets_without_hold,-14.3,-19.8,-8.7,lower
+Lean small 1,Sklansky,area_without_hold,-19.8,-23.9,-15.6,lower
+Lean small 1,Han-Carlson,delay_ns,8.7,5.9,11.5,higher
+Lean small 1,Han-Carlson,mosfets,-21.2,-26.1,-16.2,lower
+Lean small 1,Han-Carlson,area_um2,-24.2,-29.8,-18.7,lower
+Lean small 1,Han-Carlson,mosfets_without_hold,-17.9,-23.7,-12.1,lower
+Lean small 1,Han-Carlson,area_without_hold,-20.4,-24.9,-15.9,lower
+Lean small 1,Kogge-Stone,delay_ns,7.9,4.8,10.9,higher
+Lean small 1,Kogge-Stone,mosfets,-25.8,-29.9,-21.6,lower
+Lean small 1,Kogge-Stone,area_um2,-29.8,-33.5,-26.1,lower
+Lean small 1,Kogge-Stone,mosfets_without_hold,-24.9,-29.8,-20.0,lower
+Lean small 1,Kogge-Stone,area_without_hold,-29.7,-33.3,-26.0,lower
+Lean small 1,Brent-Kung,delay_ns,3.2,0.6,5.8,higher
+Lean small 1,Brent-Kung,mosfets,-8.7,-14.4,-3.1,lower
+Lean small 1,Brent-Kung,area_um2,-11.6,-17.7,-5.5,lower
+Lean small 1,Brent-Kung,mosfets_without_hold,-6.3,-12.4,-0.2,lower
+Lean small 1,Brent-Kung,area_without_hold,-8.9,-13.6,-4.1,lower
+Lean small 1,Ripple,delay_ns,-67.9,-71.0,-64.8,lower
+Lean small 1,Ripple,mosfets,-22.2,-26.5,-18.0,lower
+Lean small 1,Ripple,area_um2,-23.3,-26.5,-20.2,lower
+Lean small 1,Ripple,mosfets_without_hold,-16.8,-22.6,-11.0,lower
+Lean small 1,Ripple,area_without_hold,-15.3,-20.1,-10.5,lower
+Lean small 1,"Sklansky, shared XOR",delay_ns,13.7,10.4,17.0,higher
+Lean small 1,"Sklansky, shared XOR",mosfets,-3.7,-8.6,1.2,tie
+Lean small 1,"Sklansky, shared XOR",area_um2,-9.9,-13.3,-6.5,lower
+Lean small 1,"Sklansky, shared XOR",mosfets_without_hold,-6.1,-12.2,0.0,tie
+Lean small 1,"Sklansky, shared XOR",area_without_hold,-14.5,-19.0,-10.1,lower
+Lean small 1,"Sklansky, odd bits only",delay_ns,8.7,5.6,11.7,higher
+Lean small 1,"Sklansky, odd bits only",mosfets,-0.6,-5.7,4.5,tie
+Lean small 1,"Sklansky, odd bits only",area_um2,-4.3,-7.9,-0.8,lower
+Lean small 1,"Sklansky, odd bits only",mosfets_without_hold,-2.9,-9.3,3.4,tie
+Lean small 1,"Sklansky, odd bits only",area_without_hold,-8.5,-13.2,-3.8,lower
+Lean small 1,Lean fast,delay_ns,13.1,9.6,16.6,higher
+Lean small 1,Lean fast,mosfets,2.7,-2.6,8.0,tie
+Lean small 1,Lean fast,area_um2,0.3,-3.4,4.1,tie
+Lean small 1,Lean fast,mosfets_without_hold,2.8,-4.0,9.6,tie
+Lean small 1,Lean fast,area_without_hold,-0.0,-5.3,5.2,tie
+Lean small 1,Lean A,delay_ns,8.1,5.1,11.0,higher
+Lean small 1,Lean A,mosfets,5.6,0.2,11.1,higher
+Lean small 1,Lean A,area_um2,3.7,-0.1,7.6,tie
+Lean small 1,Lean A,mosfets_without_hold,6.2,-0.8,13.2,tie
+Lean small 1,Lean A,area_without_hold,4.1,-1.4,9.6,tie
+Lean small 1,Lean B,delay_ns,7.9,4.4,11.4,higher
+Lean small 1,Lean B,mosfets,6.9,1.4,12.4,higher
+Lean small 1,Lean B,area_um2,3.5,-0.4,7.4,tie
+Lean small 1,Lean B,mosfets_without_hold,7.6,0.5,14.7,higher
+Lean small 1,Lean B,area_without_hold,3.6,-1.9,9.0,tie
+Lean small 1,Lean C,delay_ns,10.2,7.2,13.1,higher
+Lean small 1,Lean C,mosfets,8.6,3.0,14.2,higher
+Lean small 1,Lean C,area_um2,5.2,1.2,9.2,higher
+Lean small 1,Lean C,mosfets_without_hold,9.0,1.9,16.2,higher
+Lean small 1,Lean C,area_without_hold,4.9,-0.6,10.4,tie
+Lean small 1,Lean D,delay_ns,9.3,6.2,12.3,higher
+Lean small 1,Lean D,mosfets,6.7,1.2,12.2,higher
+Lean small 1,Lean D,area_um2,3.2,-0.8,7.1,tie
+Lean small 1,Lean D,mosfets_without_hold,7.2,0.2,14.2,higher
+Lean small 1,Lean D,area_without_hold,2.9,-2.4,8.3,tie
+Lean small 1,Lean E,delay_ns,14.3,11.0,17.5,higher
+Lean small 1,Lean E,mosfets,2.3,-3.0,7.6,tie
+Lean small 1,Lean E,area_um2,0.3,-3.7,4.4,tie
+Lean small 1,Lean E,mosfets_without_hold,1.4,-5.2,8.0,tie
+Lean small 1,Lean E,area_without_hold,-1.5,-6.6,3.6,tie
+Lean small 1,Lean F,delay_ns,9.2,6.0,12.4,higher
+Lean small 1,Lean F,mosfets,-3.2,-8.3,1.8,tie
+Lean small 1,Lean F,area_um2,-6.1,-9.8,-2.5,lower
+Lean small 1,Lean F,mosfets_without_hold,-1.0,-7.5,5.5,tie
+Lean small 1,Lean F,area_without_hold,-3.7,-8.8,1.3,tie
+Lean small 1,"Jump 2-6-14-8, a",delay_ns,13.4,10.5,16.3,higher
+Lean small 1,"Jump 2-6-14-8, a",mosfets,8.2,2.6,13.7,higher
+Lean small 1,"Jump 2-6-14-8, a",area_um2,2.4,-1.5,6.2,tie
+Lean small 1,"Jump 2-6-14-8, a",mosfets_without_hold,11.4,4.2,18.7,higher
+Lean small 1,"Jump 2-6-14-8, a",area_without_hold,5.2,-0.2,10.7,tie
+Lean small 1,"Jump 2-6-14-8, b",delay_ns,13.7,10.8,16.6,higher
+Lean small 1,"Jump 2-6-14-8, b",mosfets,9.8,3.9,15.7,higher
+Lean small 1,"Jump 2-6-14-8, b",area_um2,2.9,-1.7,7.5,tie
+Lean small 1,"Jump 2-6-14-8, b",mosfets_without_hold,15.7,8.1,23.3,higher
+Lean small 1,"Jump 2-6-14-8, b",area_without_hold,9.0,3.4,14.7,higher
+Lean small 1,"Jump 2-6-10-12, a",delay_ns,13.2,10.2,16.3,higher
+Lean small 1,"Jump 2-6-10-12, a",mosfets,8.0,2.2,13.8,higher
+Lean small 1,"Jump 2-6-10-12, a",area_um2,2.5,-1.6,6.5,tie
+Lean small 1,"Jump 2-6-10-12, a",mosfets_without_hold,7.6,0.3,14.8,higher
+Lean small 1,"Jump 2-6-10-12, a",area_without_hold,0.5,-5.0,5.9,tie
+Lean small 1,"Jump 2-6-10-12, b",delay_ns,13.6,10.7,16.6,higher
+Lean small 1,"Jump 2-6-10-12, b",mosfets,2.5,-2.8,7.7,tie
+Lean small 1,"Jump 2-6-10-12, b",area_um2,-0.9,-4.6,2.8,tie
+Lean small 1,"Jump 2-6-10-12, b",mosfets_without_hold,2.2,-4.4,8.9,tie
+Lean small 1,"Jump 2-6-10-12, b",area_without_hold,-2.1,-7.2,3.0,tie
+Lean small 1,Lean small 2,delay_ns,-1.0,-5.5,3.5,tie
+Lean small 1,Lean small 2,mosfets,7.6,2.1,13.2,higher
+Lean small 1,Lean small 2,area_um2,5.2,1.3,9.2,higher
+Lean small 1,Lean small 2,mosfets_without_hold,10.1,2.9,17.4,higher
+Lean small 1,Lean small 2,area_without_hold,8.2,2.6,13.9,higher
+Lean small 1,Lean small 3,delay_ns,-9.0,-13.1,-5.0,lower
+Lean small 1,Lean small 3,mosfets,6.0,-0.4,12.4,tie
+Lean small 1,Lean small 3,area_um2,4.1,-0.5,8.7,tie
+Lean small 1,Lean small 3,mosfets_without_hold,9.3,1.0,17.5,higher
+Lean small 1,Lean small 3,area_without_hold,8.5,1.9,15.0,higher
+Lean small 1,Lean small 4,delay_ns,-17.6,-20.7,-14.5,lower
+Lean small 1,Lean small 4,mosfets,1.2,-4.6,7.0,tie
+Lean small 1,Lean small 4,area_um2,3.6,-0.4,7.7,tie
+Lean small 1,Lean small 4,mosfets_without_hold,-1.1,-8.7,6.6,tie
+Lean small 1,Lean small 4,area_without_hold,0.8,-5.5,7.0,tie
+Lean small 1,Shared-bottom ripple,delay_ns,-68.1,-70.9,-65.2,lower
+Lean small 1,Shared-bottom ripple,mosfets,-11.5,-16.2,-6.8,lower
+Lean small 1,Shared-bottom ripple,area_um2,-0.7,-4.6,3.2,tie
+Lean small 1,Shared-bottom ripple,mosfets_without_hold,-21.7,-27.0,-16.4,lower
+Lean small 1,Shared-bottom ripple,area_without_hold,-16.6,-21.2,-12.0,lower
+Lean small 1,Sum-reuse ripple,delay_ns,-78.0,-79.6,-76.5,lower
+Lean small 1,Sum-reuse ripple,mosfets,39.8,32.2,47.4,higher
+Lean small 1,Sum-reuse ripple,area_um2,50.2,44.1,56.2,higher
+Lean small 1,Sum-reuse ripple,mosfets_without_hold,23.6,15.1,32.1,higher
+Lean small 1,Sum-reuse ripple,area_without_hold,25.8,18.7,32.8,higher
+Lean small 2,Small hybrid,delay_ns,12.1,7.4,16.8,higher
+Lean small 2,Small hybrid,mosfets,-2.4,-4.1,-0.7,tie
+Lean small 2,Small hybrid,area_um2,-7.7,-9.2,-6.1,lower
+Lean small 2,Small hybrid,mosfets_without_hold,-4.8,-6.7,-2.9,lower
+Lean small 2,Small hybrid,area_without_hold,-12.3,-13.6,-10.9,lower
+Lean small 2,Fast hybrid,delay_ns,15.3,10.4,20.2,higher
+Lean small 2,Fast hybrid,mosfets,-6.7,-8.2,-5.2,lower
+Lean small 2,Fast hybrid,area_um2,-9.8,-11.1,-8.4,lower
+Lean small 2,Fast hybrid,mosfets_without_hold,-11.3,-13.0,-9.6,lower
+Lean small 2,Fast hybrid,area_without_hold,-16.9,-18.1,-15.6,lower
+Lean small 2,Sklansky,delay_ns,11.2,6.0,16.4,higher
+Lean small 2,Sklansky,mosfets,-21.6,-26.4,-16.7,lower
+Lean small 2,Sklansky,area_um2,-24.3,-30.7,-17.9,lower
+Lean small 2,Sklansky,mosfets_without_hold,-22.2,-23.7,-20.6,lower
+Lean small 2,Sklansky,area_without_hold,-25.9,-27.1,-24.7,lower
+Lean small 2,Han-Carlson,delay_ns,9.8,5.1,14.4,higher
+Lean small 2,Han-Carlson,mosfets,-26.8,-30.4,-23.1,lower
+Lean small 2,Han-Carlson,area_um2,-28.0,-33.3,-22.7,lower
+Lean small 2,Han-Carlson,mosfets_without_hold,-25.4,-28.8,-22.0,lower
+Lean small 2,Han-Carlson,area_without_hold,-26.4,-29.1,-23.8,lower
+Lean small 2,Kogge-Stone,delay_ns,8.9,4.2,13.6,higher
+Lean small 2,Kogge-Stone,mosfets,-31.0,-33.5,-28.6,lower
+Lean small 2,Kogge-Stone,area_um2,-33.3,-36.5,-30.1,lower
+Lean small 2,Kogge-Stone,mosfets_without_hold,-31.8,-33.2,-30.4,lower
+Lean small 2,Kogge-Stone,area_without_hold,-35.0,-36.1,-34.0,lower
+Lean small 2,Brent-Kung,delay_ns,4.2,-0.1,8.6,tie
+Lean small 2,Brent-Kung,mosfets,-15.2,-19.4,-11.0,lower
+Lean small 2,Brent-Kung,area_um2,-16.0,-21.7,-10.3,lower
+Lean small 2,Brent-Kung,mosfets_without_hold,-14.9,-16.8,-13.1,lower
+Lean small 2,Brent-Kung,area_without_hold,-15.8,-17.2,-14.4,lower
+Lean small 2,Ripple,delay_ns,-67.6,-70.8,-64.4,lower
+Lean small 2,Ripple,mosfets,-27.7,-30.2,-25.3,lower
+Lean small 2,Ripple,area_um2,-27.1,-29.1,-25.2,lower
+Lean small 2,Ripple,mosfets_without_hold,-24.4,-27.6,-21.2,lower
+Lean small 2,Ripple,area_without_hold,-21.8,-24.6,-19.0,lower
+Lean small 2,"Sklansky, shared XOR",delay_ns,14.8,9.8,19.7,higher
+Lean small 2,"Sklansky, shared XOR",mosfets,-10.5,-12.0,-9.0,lower
+Lean small 2,"Sklansky, shared XOR",area_um2,-14.4,-15.5,-13.2,lower
+Lean small 2,"Sklansky, shared XOR",mosfets_without_hold,-14.8,-16.6,-13.0,lower
+Lean small 2,"Sklansky, shared XOR",area_without_hold,-21.0,-22.4,-19.7,lower
+Lean small 2,"Sklansky, odd bits only",delay_ns,9.7,5.0,14.4,higher
+Lean small 2,"Sklansky, odd bits only",mosfets,-7.7,-9.1,-6.3,lower
+Lean small 2,"Sklansky, odd bits only",area_um2,-9.1,-10.2,-8.0,lower
+Lean small 2,"Sklansky, odd bits only",mosfets_without_hold,-11.9,-13.6,-10.1,lower
+Lean small 2,"Sklansky, odd bits only",area_without_hold,-15.5,-16.8,-14.2,lower
+Lean small 2,Lean fast,delay_ns,14.2,9.1,19.2,higher
+Lean small 2,Lean fast,mosfets,-4.6,-6.4,-2.8,lower
+Lean small 2,Lean fast,area_um2,-4.6,-5.9,-3.3,lower
+Lean small 2,Lean fast,mosfets_without_hold,-6.6,-9.2,-4.1,lower
+Lean small 2,Lean fast,area_without_hold,-7.6,-9.6,-5.7,lower
+Lean small 2,Lean A,delay_ns,9.1,4.5,13.8,higher
+Lean small 2,Lean A,mosfets,-1.9,-3.8,0.1,tie
+Lean small 2,Lean A,area_um2,-1.4,-2.8,0.0,tie
+Lean small 2,Lean A,mosfets_without_hold,-3.6,-6.2,-0.9,lower
+Lean small 2,Lean A,area_without_hold,-3.8,-5.9,-1.8,lower
+Lean small 2,Lean B,delay_ns,8.9,4.0,13.8,higher
+Lean small 2,Lean B,mosfets,-0.7,-2.7,1.4,tie
+Lean small 2,Lean B,area_um2,-1.7,-3.4,0.1,tie
+Lean small 2,Lean B,mosfets_without_hold,-2.3,-5.0,0.4,tie
+Lean small 2,Lean B,area_without_hold,-4.3,-6.4,-2.2,lower
+Lean small 2,Lean C,delay_ns,11.2,6.5,15.9,higher
+Lean small 2,Lean C,mosfets,0.9,-1.2,2.9,tie
+Lean small 2,Lean C,area_um2,-0.0,-1.6,1.6,tie
+Lean small 2,Lean C,mosfets_without_hold,-1.0,-3.4,1.4,tie
+Lean small 2,Lean C,area_without_hold,-3.1,-5.0,-1.2,lower
+Lean small 2,Lean D,delay_ns,10.3,5.6,15.1,higher
+Lean small 2,Lean D,mosfets,-0.9,-3.0,1.3,tie
+Lean small 2,Lean D,area_um2,-2.0,-3.9,-0.1,tie
+Lean small 2,Lean D,mosfets_without_hold,-2.7,-5.1,-0.3,tie
+Lean small 2,Lean D,area_without_hold,-4.9,-6.8,-3.0,lower
+Lean small 2,Lean E,delay_ns,15.4,10.4,20.3,higher
+Lean small 2,Lean E,mosfets,-5.0,-7.2,-2.7,lower
+Lean small 2,Lean E,area_um2,-4.6,-7.0,-2.3,lower
+Lean small 2,Lean E,mosfets_without_hold,-8.0,-10.1,-5.8,lower
+Lean small 2,Lean E,area_without_hold,-9.0,-10.6,-7.4,lower
+Lean small 2,Lean F,delay_ns,10.2,5.5,15.0,higher
+Lean small 2,Lean F,mosfets,-10.1,-12.1,-8.1,lower
+Lean small 2,Lean F,area_um2,-10.8,-12.6,-9.1,lower
+Lean small 2,Lean F,mosfets_without_hold,-10.1,-12.3,-7.9,lower
+Lean small 2,Lean F,area_without_hold,-11.1,-12.7,-9.4,lower
+Lean small 2,"Jump 2-6-14-8, a",delay_ns,14.5,9.8,19.3,higher
+Lean small 2,"Jump 2-6-14-8, a",mosfets,0.5,-1.2,2.2,tie
+Lean small 2,"Jump 2-6-14-8, a",area_um2,-2.7,-4.2,-1.2,tie
+Lean small 2,"Jump 2-6-14-8, a",mosfets_without_hold,1.2,-0.9,3.2,tie
+Lean small 2,"Jump 2-6-14-8, a",area_without_hold,-2.8,-4.3,-1.3,tie
+Lean small 2,"Jump 2-6-14-8, b",delay_ns,14.8,10.0,19.6,higher
+Lean small 2,"Jump 2-6-14-8, b",mosfets,2.0,-1.0,5.0,tie
+Lean small 2,"Jump 2-6-14-8, b",area_um2,-2.2,-5.7,1.2,tie
+Lean small 2,"Jump 2-6-14-8, b",mosfets_without_hold,5.0,2.7,7.3,higher
+Lean small 2,"Jump 2-6-14-8, b",area_without_hold,0.7,-1.0,2.5,tie
+Lean small 2,"Jump 2-6-10-12, a",delay_ns,14.3,9.5,19.2,higher
+Lean small 2,"Jump 2-6-10-12, a",mosfets,0.3,-2.6,3.2,tie
+Lean small 2,"Jump 2-6-10-12, a",area_um2,-2.6,-4.8,-0.4,tie
+Lean small 2,"Jump 2-6-10-12, a",mosfets_without_hold,-2.4,-5.8,1.1,tie
+Lean small 2,"Jump 2-6-10-12, a",area_without_hold,-7.2,-9.8,-4.6,lower
+Lean small 2,"Jump 2-6-10-12, b",delay_ns,14.7,9.9,19.6,higher
+Lean small 2,"Jump 2-6-10-12, b",mosfets,-4.8,-6.4,-3.2,lower
+Lean small 2,"Jump 2-6-10-12, b",area_um2,-5.8,-7.2,-4.4,lower
+Lean small 2,"Jump 2-6-10-12, b",mosfets_without_hold,-7.2,-9.2,-5.2,lower
+Lean small 2,"Jump 2-6-10-12, b",area_without_hold,-9.5,-11.1,-8.0,lower
+Lean small 2,Lean small 1,delay_ns,1.0,-3.6,5.5,tie
+Lean small 2,Lean small 1,mosfets,-7.1,-12.3,-1.9,lower
+Lean small 2,Lean small 1,area_um2,-5.0,-8.7,-1.2,lower
+Lean small 2,Lean small 1,mosfets_without_hold,-9.2,-15.8,-2.6,lower
+Lean small 2,Lean small 1,area_without_hold,-7.6,-12.9,-2.4,lower
+Lean small 2,Lean small 3,delay_ns,-8.1,-13.0,-3.3,lower
+Lean small 2,Lean small 3,mosfets,-1.5,-6.0,3.0,tie
+Lean small 2,Lean small 3,area_um2,-1.1,-4.4,2.3,tie
+Lean small 2,Lean small 3,mosfets_without_hold,-0.8,-6.5,4.9,tie
+Lean small 2,Lean small 3,area_without_hold,0.2,-4.4,4.8,tie
+Lean small 2,Lean small 4,delay_ns,-16.8,-20.8,-12.8,lower
+Lean small 2,Lean small 4,mosfets,-6.0,-9.7,-2.3,lower
+Lean small 2,Lean small 4,area_um2,-1.5,-3.8,0.7,tie
+Lean small 2,Lean small 4,mosfets_without_hold,-10.2,-15.8,-4.6,lower
+Lean small 2,Lean small 4,area_without_hold,-6.9,-11.5,-2.4,lower
+Lean small 2,Shared-bottom ripple,delay_ns,-67.8,-70.7,-64.8,lower
+Lean small 2,Shared-bottom ripple,mosfets,-17.8,-20.0,-15.5,lower
+Lean small 2,Shared-bottom ripple,area_um2,-5.7,-7.7,-3.6,lower
+Lean small 2,Shared-bottom ripple,mosfets_without_hold,-28.9,-31.6,-26.3,lower
+Lean small 2,Shared-bottom ripple,area_without_hold,-23.0,-25.5,-20.5,lower
+Lean small 2,Sum-reuse ripple,delay_ns,-77.8,-79.5,-76.2,lower
+Lean small 2,Sum-reuse ripple,mosfets,29.9,25.7,34.0,higher
+Lean small 2,Sum-reuse ripple,area_um2,42.7,39.1,46.3,higher
+Lean small 2,Sum-reuse ripple,mosfets_without_hold,12.2,7.7,16.8,higher
+Lean small 2,Sum-reuse ripple,area_without_hold,16.2,12.2,20.1,higher
+Lean small 3,Small hybrid,delay_ns,22.0,17.4,26.6,higher
+Lean small 3,Small hybrid,mosfets,-0.9,-5.3,3.5,tie
+Lean small 3,Small hybrid,area_um2,-6.7,-9.8,-3.5,lower
+Lean small 3,Small hybrid,mosfets_without_hold,-4.0,-9.4,1.3,tie
+Lean small 3,Small hybrid,area_without_hold,-12.4,-16.4,-8.4,lower
+Lean small 3,Fast hybrid,delay_ns,25.6,20.8,30.4,higher
+Lean small 3,Fast hybrid,mosfets,-5.3,-9.5,-1.0,lower
+Lean small 3,Fast hybrid,area_um2,-8.8,-11.9,-5.7,lower
+Lean small 3,Fast hybrid,mosfets_without_hold,-10.6,-15.6,-5.6,lower
+Lean small 3,Fast hybrid,area_without_hold,-17.0,-20.8,-13.2,lower
+Lean small 3,Sklansky,delay_ns,21.0,15.9,26.1,higher
+Lean small 3,Sklansky,mosfets,-20.4,-25.8,-14.9,lower
+Lean small 3,Sklansky,area_um2,-23.5,-30.0,-16.9,lower
+Lean small 3,Sklansky,mosfets_without_hold,-21.5,-25.9,-17.1,lower
+Lean small 3,Sklansky,area_without_hold,-26.0,-29.4,-22.6,lower
+Lean small 3,Han-Carlson,delay_ns,19.5,15.0,24.0,higher
+Lean small 3,Han-Carlson,mosfets,-25.6,-30.1,-21.2,lower
+Lean small 3,Han-Carlson,area_um2,-27.2,-32.7,-21.7,lower
+Lean small 3,Han-Carlson,mosfets_without_hold,-24.8,-29.7,-20.0,lower
+Lean small 3,Han-Carlson,area_without_hold,-26.6,-30.4,-22.8,lower
+Lean small 3,Kogge-Stone,delay_ns,18.6,14.0,23.1,higher
+Lean small 3,Kogge-Stone,mosfets,-30.0,-33.6,-26.4,lower
+Lean small 3,Kogge-Stone,area_um2,-32.6,-36.1,-29.1,lower
+Lean small 3,Kogge-Stone,mosfets_without_hold,-31.3,-35.1,-27.4,lower
+Lean small 3,Kogge-Stone,area_without_hold,-35.2,-38.1,-32.2,lower
+Lean small 3,Brent-Kung,delay_ns,13.5,9.2,17.7,higher
+Lean small 3,Brent-Kung,mosfets,-13.9,-19.0,-8.8,lower
+Lean small 3,Brent-Kung,area_um2,-15.1,-21.1,-9.1,lower
+Lean small 3,Brent-Kung,mosfets_without_hold,-14.2,-19.1,-9.4,lower
+Lean small 3,Brent-Kung,area_without_hold,-16.0,-19.8,-12.1,lower
+Lean small 3,Ripple,delay_ns,-64.8,-67.9,-61.6,lower
+Lean small 3,Ripple,mosfets,-26.6,-30.3,-23.0,lower
+Lean small 3,Ripple,area_um2,-26.4,-29.2,-23.6,lower
+Lean small 3,Ripple,mosfets_without_hold,-23.8,-28.6,-19.0,lower
+Lean small 3,Ripple,area_without_hold,-21.9,-26.0,-17.8,lower
+Lean small 3,"Sklansky, shared XOR",delay_ns,25.0,20.1,29.8,higher
+Lean small 3,"Sklansky, shared XOR",mosfets,-9.1,-13.2,-5.1,lower
+Lean small 3,"Sklansky, shared XOR",area_um2,-13.4,-16.3,-10.6,lower
+Lean small 3,"Sklansky, shared XOR",mosfets_without_hold,-14.1,-18.9,-9.3,lower
+Lean small 3,"Sklansky, shared XOR",area_without_hold,-21.2,-24.8,-17.6,lower
+Lean small 3,"Sklansky, odd bits only",delay_ns,19.5,14.9,24.0,higher
+Lean small 3,"Sklansky, odd bits only",mosfets,-6.2,-10.4,-2.1,lower
+Lean small 3,"Sklansky, odd bits only",area_um2,-8.1,-11.1,-5.1,lower
+Lean small 3,"Sklansky, odd bits only",mosfets_without_hold,-11.2,-16.1,-6.2,lower
+Lean small 3,"Sklansky, odd bits only",area_without_hold,-15.6,-19.5,-11.8,lower
+Lean small 3,Lean fast,delay_ns,24.3,19.4,29.2,higher
+Lean small 3,Lean fast,mosfets,-3.2,-7.5,1.2,tie
+Lean small 3,Lean fast,area_um2,-3.6,-6.8,-0.4,lower
+Lean small 3,Lean fast,mosfets_without_hold,-5.9,-11.3,-0.5,lower
+Lean small 3,Lean fast,area_without_hold,-7.8,-12.1,-3.5,lower
+Lean small 3,Lean A,delay_ns,18.8,14.3,23.3,higher
+Lean small 3,Lean A,mosfets,-0.3,-4.8,4.2,tie
+Lean small 3,Lean A,area_um2,-0.3,-3.7,3.0,tie
+Lean small 3,Lean A,mosfets_without_hold,-2.8,-8.4,2.8,tie
+Lean small 3,Lean A,area_without_hold,-4.0,-8.5,0.5,tie
+Lean small 3,Lean B,delay_ns,18.6,13.8,23.4,higher
+Lean small 3,Lean B,mosfets,0.9,-3.7,5.4,tie
+Lean small 3,Lean B,area_um2,-0.6,-4.0,2.8,tie
+Lean small 3,Lean B,mosfets_without_hold,-1.5,-7.2,4.1,tie
+Lean small 3,Lean B,area_without_hold,-4.5,-9.0,-0.0,lower
+Lean small 3,Lean C,delay_ns,21.1,16.5,25.7,higher
+Lean small 3,Lean C,mosfets,2.4,-2.2,7.1,tie
+Lean small 3,Lean C,area_um2,1.0,-2.4,4.5,tie
+Lean small 3,Lean C,mosfets_without_hold,-0.2,-5.9,5.4,tie
+Lean small 3,Lean C,area_without_hold,-3.2,-7.7,1.2,tie
+Lean small 3,Lean D,delay_ns,20.1,15.5,24.7,higher
+Lean small 3,Lean D,mosfets,0.6,-3.9,5.2,tie
+Lean small 3,Lean D,area_um2,-0.9,-4.4,2.5,tie
+Lean small 3,Lean D,mosfets_without_hold,-1.9,-7.5,3.7,tie
+Lean small 3,Lean D,area_without_hold,-5.1,-9.5,-0.7,lower
+Lean small 3,Lean E,delay_ns,25.6,20.7,30.5,higher
+Lean small 3,Lean E,mosfets,-3.5,-7.9,0.9,tie
+Lean small 3,Lean E,area_um2,-3.6,-7.2,-0.0,lower
+Lean small 3,Lean E,mosfets_without_hold,-7.2,-12.5,-2.0,lower
+Lean small 3,Lean E,area_without_hold,-9.2,-13.3,-5.0,lower
+Lean small 3,Lean F,delay_ns,20.0,15.3,24.7,higher
+Lean small 3,Lean F,mosfets,-8.7,-12.9,-4.6,lower
+Lean small 3,Lean F,area_um2,-9.8,-13.0,-6.7,lower
+Lean small 3,Lean F,mosfets_without_hold,-9.4,-14.6,-4.3,lower
+Lean small 3,Lean F,area_without_hold,-11.2,-15.3,-7.1,lower
+Lean small 3,"Jump 2-6-14-8, a",delay_ns,24.7,20.0,29.4,higher
+Lean small 3,"Jump 2-6-14-8, a",mosfets,2.1,-2.5,6.6,tie
+Lean small 3,"Jump 2-6-14-8, a",area_um2,-1.7,-5.0,1.6,tie
+Lean small 3,"Jump 2-6-14-8, a",mosfets_without_hold,2.0,-3.7,7.7,tie
+Lean small 3,"Jump 2-6-14-8, a",area_without_hold,-3.0,-7.4,1.5,tie
+Lean small 3,"Jump 2-6-14-8, b",delay_ns,25.0,20.3,29.7,higher
+Lean small 3,"Jump 2-6-14-8, b",mosfets,3.5,-1.4,8.5,tie
+Lean small 3,"Jump 2-6-14-8, b",area_um2,-1.2,-5.4,3.1,tie
+Lean small 3,"Jump 2-6-14-8, b",mosfets_without_hold,5.9,-0.1,11.8,tie
+Lean small 3,"Jump 2-6-14-8, b",area_without_hold,0.5,-4.1,5.2,tie
+Lean small 3,"Jump 2-6-10-12, a",delay_ns,24.5,19.8,29.2,higher
+Lean small 3,"Jump 2-6-10-12, a",mosfets,1.9,-3.0,6.8,tie
+Lean small 3,"Jump 2-6-10-12, a",area_um2,-1.6,-5.1,2.0,tie
+Lean small 3,"Jump 2-6-10-12, a",mosfets_without_hold,-1.6,-7.5,4.3,tie
+Lean small 3,"Jump 2-6-10-12, a",area_without_hold,-7.4,-11.9,-2.8,lower
+Lean small 3,"Jump 2-6-10-12, b",delay_ns,24.9,20.2,29.6,higher
+Lean small 3,"Jump 2-6-10-12, b",mosfets,-3.3,-7.6,1.0,tie
+Lean small 3,"Jump 2-6-10-12, b",area_um2,-4.8,-8.0,-1.6,lower
+Lean small 3,"Jump 2-6-10-12, b",mosfets_without_hold,-6.5,-11.7,-1.2,lower
+Lean small 3,"Jump 2-6-10-12, b",area_without_hold,-9.7,-13.9,-5.6,lower
+Lean small 3,Lean small 1,delay_ns,9.9,5.5,14.4,higher
+Lean small 3,Lean small 1,mosfets,-5.7,-11.7,0.3,tie
+Lean small 3,Lean small 1,area_um2,-3.9,-8.4,0.5,tie
+Lean small 3,Lean small 1,mosfets_without_hold,-8.5,-16.0,-1.0,lower
+Lean small 3,Lean small 1,area_without_hold,-7.8,-13.9,-1.7,lower
+Lean small 3,Lean small 2,delay_ns,8.9,3.6,14.1,higher
+Lean small 3,Lean small 2,mosfets,1.5,-3.0,6.1,tie
+Lean small 3,Lean small 2,area_um2,1.1,-2.3,4.5,tie
+Lean small 3,Lean small 2,mosfets_without_hold,0.8,-4.9,6.5,tie
+Lean small 3,Lean small 2,area_without_hold,-0.2,-4.8,4.4,tie
+Lean small 3,Lean small 4,delay_ns,-9.4,-13.4,-5.5,lower
+Lean small 3,Lean small 4,mosfets,-4.6,-9.6,0.5,tie
+Lean small 3,Lean small 4,area_um2,-0.4,-4.0,3.2,tie
+Lean small 3,Lean small 4,mosfets_without_hold,-9.5,-16.2,-2.7,lower
+Lean small 3,Lean small 4,area_without_hold,-7.1,-12.7,-1.5,lower
+Lean small 3,Shared-bottom ripple,delay_ns,-64.9,-67.8,-62.0,lower
+Lean small 3,Shared-bottom ripple,mosfets,-16.5,-20.5,-12.5,lower
+Lean small 3,Shared-bottom ripple,area_um2,-4.6,-8.1,-1.2,lower
+Lean small 3,Shared-bottom ripple,mosfets_without_hold,-28.4,-32.7,-24.0,lower
+Lean small 3,Shared-bottom ripple,area_without_hold,-23.1,-27.0,-19.2,lower
+Lean small 3,Sum-reuse ripple,delay_ns,-75.9,-77.5,-74.2,lower
+Lean small 3,Sum-reuse ripple,mosfets,31.9,25.4,38.3,higher
+Lean small 3,Sum-reuse ripple,area_um2,44.3,38.9,49.6,higher
+Lean small 3,Sum-reuse ripple,mosfets_without_hold,13.1,6.1,20.2,higher
+Lean small 3,Sum-reuse ripple,area_without_hold,16.0,10.0,21.9,higher
+Lean small 4,Small hybrid,delay_ns,34.7,31.0,38.4,higher
+Lean small 4,Small hybrid,mosfets,3.9,0.0,7.7,higher
+Lean small 4,Small hybrid,area_um2,-6.2,-8.4,-4.1,lower
+Lean small 4,Small hybrid,mosfets_without_hold,6.0,0.2,11.8,higher
+Lean small 4,Small hybrid,area_without_hold,-5.7,-10.0,-1.5,lower
+Lean small 4,Fast hybrid,delay_ns,38.6,34.7,42.5,higher
+Lean small 4,Fast hybrid,mosfets,-0.7,-4.4,2.9,tie
+Lean small 4,Fast hybrid,area_um2,-8.4,-10.4,-6.3,lower
+Lean small 4,Fast hybrid,mosfets_without_hold,-1.2,-6.7,4.2,tie
+Lean small 4,Fast hybrid,area_without_hold,-10.7,-14.7,-6.7,lower
+Lean small 4,Sklansky,delay_ns,33.6,29.2,38.0,higher
+Lean small 4,Sklansky,mosfets,-16.6,-21.8,-11.3,lower
+Lean small 4,Sklansky,area_um2,-23.1,-29.6,-16.7,lower
+Lean small 4,Sklansky,mosfets_without_hold,-13.3,-18.1,-8.6,lower
+Lean small 4,Sklansky,area_without_hold,-20.4,-23.9,-16.8,lower
+Lean small 4,Han-Carlson,delay_ns,31.9,28.3,35.6,higher
+Lean small 4,Han-Carlson,mosfets,-22.1,-26.3,-17.9,lower
+Lean small 4,Han-Carlson,area_um2,-26.9,-32.2,-21.6,lower
+Lean small 4,Han-Carlson,mosfets_without_hold,-17.0,-22.1,-11.8,lower
+Lean small 4,Han-Carlson,area_without_hold,-21.0,-25.0,-17.0,lower
+Lean small 4,Kogge-Stone,delay_ns,30.9,27.1,34.7,higher
+Lean small 4,Kogge-Stone,mosfets,-26.6,-29.9,-23.4,lower
+Lean small 4,Kogge-Stone,area_um2,-32.3,-35.6,-29.0,lower
+Lean small 4,Kogge-Stone,mosfets_without_hold,-24.1,-28.3,-19.9,lower
+Lean small 4,Kogge-Stone,area_without_hold,-30.2,-33.4,-27.1,lower
+Lean small 4,Brent-Kung,delay_ns,25.3,21.9,28.7,higher
+Lean small 4,Brent-Kung,mosfets,-9.8,-14.6,-5.0,lower
+Lean small 4,Brent-Kung,area_um2,-14.7,-20.5,-8.9,lower
+Lean small 4,Brent-Kung,mosfets_without_hold,-5.3,-10.5,-0.0,lower
+Lean small 4,Brent-Kung,area_without_hold,-9.5,-13.6,-5.5,lower
+Lean small 4,Ripple,delay_ns,-61.1,-64.2,-58.0,lower
+Lean small 4,Ripple,mosfets,-23.1,-26.5,-19.8,lower
+Lean small 4,Ripple,area_um2,-26.0,-28.2,-23.8,lower
+Lean small 4,Ripple,mosfets_without_hold,-15.9,-21.0,-10.8,lower
+Lean small 4,Ripple,area_without_hold,-16.0,-20.2,-11.7,lower
+Lean small 4,"Sklansky, shared XOR",delay_ns,38.0,33.9,42.0,higher
+Lean small 4,"Sklansky, shared XOR",mosfets,-4.8,-8.3,-1.3,lower
+Lean small 4,"Sklansky, shared XOR",area_um2,-13.1,-15.0,-11.2,lower
+Lean small 4,"Sklansky, shared XOR",mosfets_without_hold,-5.1,-10.4,0.1,tie
+Lean small 4,"Sklansky, shared XOR",area_without_hold,-15.2,-19.0,-11.4,lower
+Lean small 4,"Sklansky, odd bits only",delay_ns,31.9,28.1,35.7,higher
+Lean small 4,"Sklansky, odd bits only",mosfets,-1.8,-5.3,1.8,tie
+Lean small 4,"Sklansky, odd bits only",area_um2,-7.7,-9.7,-5.7,lower
+Lean small 4,"Sklansky, odd bits only",mosfets_without_hold,-1.9,-7.3,3.5,tie
+Lean small 4,"Sklansky, odd bits only",area_without_hold,-9.2,-13.3,-5.1,lower
+Lean small 4,Lean fast,delay_ns,37.2,33.1,41.4,higher
+Lean small 4,Lean fast,mosfets,1.5,-2.3,5.2,tie
+Lean small 4,Lean fast,area_um2,-3.2,-5.3,-1.1,lower
+Lean small 4,Lean fast,mosfets_without_hold,3.9,-1.9,9.8,tie
+Lean small 4,Lean fast,area_without_hold,-0.8,-5.3,3.8,tie
+Lean small 4,Lean A,delay_ns,31.2,27.4,34.9,higher
+Lean small 4,Lean A,mosfets,4.4,0.5,8.3,higher
+Lean small 4,Lean A,area_um2,0.1,-2.1,2.3,tie
+Lean small 4,Lean A,mosfets_without_hold,7.4,1.3,13.4,higher
+Lean small 4,Lean A,area_without_hold,3.3,-1.4,8.1,tie
+Lean small 4,Lean B,delay_ns,30.9,26.8,35.0,higher
+Lean small 4,Lean B,mosfets,5.7,1.7,9.7,higher
+Lean small 4,Lean B,area_um2,-0.1,-2.5,2.2,tie
+Lean small 4,Lean B,mosfets_without_hold,8.8,2.6,14.9,higher
+Lean small 4,Lean B,area_without_hold,2.8,-1.9,7.5,tie
+Lean small 4,Lean C,delay_ns,33.7,29.9,37.4,higher
+Lean small 4,Lean C,mosfets,7.3,3.3,11.4,higher
+Lean small 4,Lean C,area_um2,1.5,-0.8,3.8,tie
+Lean small 4,Lean C,mosfets_without_hold,10.2,4.0,16.3,higher
+Lean small 4,Lean C,area_without_hold,4.1,-0.6,8.9,tie
+Lean small 4,Lean D,delay_ns,32.6,28.8,36.4,higher
+Lean small 4,Lean D,mosfets,5.5,1.4,9.5,higher
+Lean small 4,Lean D,area_um2,-0.5,-2.9,2.0,tie
+Lean small 4,Lean D,mosfets_without_hold,8.3,2.3,14.4,higher
+Lean small 4,Lean D,area_without_hold,2.2,-2.5,6.8,tie
+Lean small 4,Lean E,delay_ns,38.7,34.6,42.7,higher
+Lean small 4,Lean E,mosfets,1.1,-2.8,5.0,tie
+Lean small 4,Lean E,area_um2,-3.2,-6.0,-0.4,lower
+Lean small 4,Lean E,mosfets_without_hold,2.5,-3.2,8.2,tie
+Lean small 4,Lean E,area_without_hold,-2.2,-6.6,2.2,tie
+Lean small 4,Lean F,delay_ns,32.5,28.6,36.4,higher
+Lean small 4,Lean F,mosfets,-4.4,-8.0,-0.7,lower
+Lean small 4,Lean F,area_um2,-9.4,-11.7,-7.2,lower
+Lean small 4,Lean F,mosfets_without_hold,0.0,-5.5,5.6,tie
+Lean small 4,Lean F,area_without_hold,-4.4,-8.8,-0.1,lower
+Lean small 4,"Jump 2-6-14-8, a",delay_ns,37.7,33.9,41.4,higher
+Lean small 4,"Jump 2-6-14-8, a",mosfets,6.9,3.0,10.9,higher
+Lean small 4,"Jump 2-6-14-8, a",area_um2,-1.2,-3.5,1.0,tie
+Lean small 4,"Jump 2-6-14-8, a",mosfets_without_hold,12.6,6.4,18.8,higher
+Lean small 4,"Jump 2-6-14-8, a",area_without_hold,4.4,-0.3,9.1,tie
+Lean small 4,"Jump 2-6-14-8, b",delay_ns,38.0,34.2,41.8,higher
+Lean small 4,"Jump 2-6-14-8, b",mosfets,8.5,4.0,12.9,higher
+Lean small 4,"Jump 2-6-14-8, b",area_um2,-0.7,-4.4,2.9,tie
+Lean small 4,"Jump 2-6-14-8, b",mosfets_without_hold,16.9,10.5,23.4,higher
+Lean small 4,"Jump 2-6-14-8, b",area_without_hold,8.2,3.3,13.1,higher
+Lean small 4,"Jump 2-6-10-12, a",delay_ns,37.4,33.6,41.3,higher
+Lean small 4,"Jump 2-6-10-12, a",mosfets,6.7,2.4,11.1,higher
+Lean small 4,"Jump 2-6-10-12, a",area_um2,-1.1,-3.8,1.5,tie
+Lean small 4,"Jump 2-6-10-12, a",mosfets_without_hold,8.7,2.4,15.0,higher
+Lean small 4,"Jump 2-6-10-12, a",area_without_hold,-0.3,-5.0,4.5,tie
+Lean small 4,"Jump 2-6-10-12, b",delay_ns,37.9,34.1,41.7,higher
+Lean small 4,"Jump 2-6-10-12, b",mosfets,1.3,-2.4,5.0,tie
+Lean small 4,"Jump 2-6-10-12, b",area_um2,-4.3,-6.5,-2.2,lower
+Lean small 4,"Jump 2-6-10-12, b",mosfets_without_hold,3.3,-2.4,9.0,tie
+Lean small 4,"Jump 2-6-10-12, b",area_without_hold,-2.8,-7.2,1.6,tie
+Lean small 4,Lean small 1,delay_ns,21.4,17.6,25.1,higher
+Lean small 4,Lean small 1,mosfets,-1.2,-6.9,4.6,tie
+Lean small 4,Lean small 1,area_um2,-3.5,-7.5,0.4,tie
+Lean small 4,Lean small 1,mosfets_without_hold,1.1,-6.7,8.8,tie
+Lean small 4,Lean small 1,area_without_hold,-0.8,-7.0,5.5,tie
+Lean small 4,Lean small 2,delay_ns,20.2,15.4,25.0,higher
+Lean small 4,Lean small 2,mosfets,6.4,2.4,10.4,higher
+Lean small 4,Lean small 2,area_um2,1.5,-0.7,3.8,tie
+Lean small 4,Lean small 2,mosfets_without_hold,11.3,5.1,17.5,higher
+Lean small 4,Lean small 2,area_without_hold,7.4,2.5,12.3,higher
+Lean small 4,Lean small 3,delay_ns,10.4,6.1,14.8,higher
+Lean small 4,Lean small 3,mosfets,4.8,-0.5,10.1,tie
+Lean small 4,Lean small 3,area_um2,0.4,-3.2,4.1,tie
+Lean small 4,Lean small 3,mosfets_without_hold,10.4,3.0,17.9,higher
+Lean small 4,Lean small 3,area_without_hold,7.6,1.6,13.7,higher
+Lean small 4,Shared-bottom ripple,delay_ns,-61.3,-64.1,-58.4,lower
+Lean small 4,Shared-bottom ripple,mosfets,-12.5,-16.0,-9.0,lower
+Lean small 4,Shared-bottom ripple,area_um2,-4.2,-6.8,-1.7,lower
+Lean small 4,Shared-bottom ripple,mosfets_without_hold,-20.9,-25.5,-16.2,lower
+Lean small 4,Shared-bottom ripple,area_without_hold,-17.3,-21.3,-13.2,lower
+Lean small 4,Sum-reuse ripple,delay_ns,-73.3,-75.0,-71.7,lower
+Lean small 4,Sum-reuse ripple,mosfets,38.2,32.3,44.0,higher
+Lean small 4,Sum-reuse ripple,area_um2,44.9,40.7,49.1,higher
+Lean small 4,Sum-reuse ripple,mosfets_without_hold,24.9,17.4,32.4,higher
+Lean small 4,Sum-reuse ripple,area_without_hold,24.8,18.6,31.0,higher
+Shared-bottom ripple,Small hybrid,delay_ns,247.7,237.9,257.5,higher
+Shared-bottom ripple,Small hybrid,mosfets,18.7,16.1,21.3,higher
+Shared-bottom ripple,Small hybrid,area_um2,-2.1,-4.2,-0.0,tie
+Shared-bottom ripple,Small hybrid,mosfets_without_hold,34.0,30.6,37.3,higher
+Shared-bottom ripple,Small hybrid,area_without_hold,13.9,11.2,16.6,higher
+Shared-bottom ripple,Fast hybrid,delay_ns,257.9,247.8,268.0,higher
+Shared-bottom ripple,Fast hybrid,mosfets,13.5,11.1,15.9,higher
+Shared-bottom ripple,Fast hybrid,area_um2,-4.3,-6.3,-2.4,lower
+Shared-bottom ripple,Fast hybrid,mosfets_without_hold,24.8,21.7,27.9,higher
+Shared-bottom ripple,Fast hybrid,area_without_hold,8.0,5.4,10.5,higher
+Shared-bottom ripple,Sklansky,delay_ns,244.9,235.0,254.8,higher
+Shared-bottom ripple,Sklansky,mosfets,-4.6,-9.6,0.3,tie
+Shared-bottom ripple,Sklansky,area_um2,-19.7,-26.2,-13.3,lower
+Shared-bottom ripple,Sklansky,mosfets_without_hold,9.5,6.8,12.3,higher
+Shared-bottom ripple,Sklansky,area_without_hold,-3.7,-6.0,-1.4,lower
+Shared-bottom ripple,Han-Carlson,delay_ns,240.5,230.9,250.1,higher
+Shared-bottom ripple,Han-Carlson,mosfets,-10.9,-14.7,-7.1,lower
+Shared-bottom ripple,Han-Carlson,area_um2,-23.7,-29.0,-18.3,lower
+Shared-bottom ripple,Han-Carlson,mosfets_without_hold,4.9,1.1,8.7,higher
+Shared-bottom ripple,Han-Carlson,area_without_hold,-4.5,-7.6,-1.4,lower
+Shared-bottom ripple,Kogge-Stone,delay_ns,237.9,228.4,247.5,higher
+Shared-bottom ripple,Kogge-Stone,mosfets,-16.1,-18.9,-13.4,lower
+Shared-bottom ripple,Kogge-Stone,area_um2,-29.3,-32.6,-26.1,lower
+Shared-bottom ripple,Kogge-Stone,mosfets_without_hold,-4.1,-6.5,-1.6,lower
+Shared-bottom ripple,Kogge-Stone,area_without_hold,-15.7,-17.7,-13.6,lower
+Shared-bottom ripple,Brent-Kung,delay_ns,223.4,214.3,232.5,higher
+Shared-bottom ripple,Brent-Kung,mosfets,3.1,-1.2,7.5,tie
+Shared-bottom ripple,Brent-Kung,area_um2,-10.9,-16.7,-5.2,lower
+Shared-bottom ripple,Brent-Kung,mosfets_without_hold,19.7,16.7,22.8,higher
+Shared-bottom ripple,Brent-Kung,area_without_hold,9.3,6.7,12.0,higher
+Shared-bottom ripple,Ripple,delay_ns,0.4,-3.4,4.2,tie
+Shared-bottom ripple,Ripple,mosfets,-12.1,-14.8,-9.4,lower
+Shared-bottom ripple,Ripple,area_um2,-22.8,-24.9,-20.6,lower
+Shared-bottom ripple,Ripple,mosfets_without_hold,6.3,2.6,10.0,higher
+Shared-bottom ripple,Ripple,area_without_hold,1.6,-1.7,4.9,tie
+Shared-bottom ripple,"Sklansky, shared XOR",delay_ns,256.1,246.0,266.2,higher
+Shared-bottom ripple,"Sklansky, shared XOR",mosfets,8.8,6.5,11.1,higher
+Shared-bottom ripple,"Sklansky, shared XOR",area_um2,-9.2,-11.1,-7.4,lower
+Shared-bottom ripple,"Sklansky, shared XOR",mosfets_without_hold,19.9,16.9,23.0,higher
+Shared-bottom ripple,"Sklansky, shared XOR",area_without_hold,2.5,0.0,5.0,tie
+Shared-bottom ripple,"Sklansky, odd bits only",delay_ns,240.5,230.9,250.1,higher
+Shared-bottom ripple,"Sklansky, odd bits only",mosfets,12.3,9.9,14.6,higher
+Shared-bottom ripple,"Sklansky, odd bits only",area_um2,-3.6,-5.5,-1.7,lower
+Shared-bottom ripple,"Sklansky, odd bits only",mosfets_without_hold,24.0,20.9,27.1,higher
+Shared-bottom ripple,"Sklansky, odd bits only",area_without_hold,9.8,7.1,12.4,higher
+Shared-bottom ripple,Lean fast,delay_ns,254.3,244.2,264.3,higher
+Shared-bottom ripple,Lean fast,mosfets,16.0,13.4,18.6,higher
+Shared-bottom ripple,Lean fast,area_um2,1.1,-1.0,3.1,tie
+Shared-bottom ripple,Lean fast,mosfets_without_hold,31.4,27.7,35.0,higher
+Shared-bottom ripple,Lean fast,area_without_hold,19.9,16.9,23.0,higher
+Shared-bottom ripple,Lean A,delay_ns,238.6,229.0,248.1,higher
+Shared-bottom ripple,Lean A,mosfets,19.4,16.7,22.0,higher
+Shared-bottom ripple,Lean A,area_um2,4.5,2.4,6.7,higher
+Shared-bottom ripple,Lean A,mosfets_without_hold,35.7,32.0,39.5,higher
+Shared-bottom ripple,Lean A,area_without_hold,24.9,21.7,28.1,higher
+Shared-bottom ripple,Lean B,delay_ns,238.0,228.4,247.6,higher
+Shared-bottom ripple,Lean B,mosfets,20.8,18.0,23.6,higher
+Shared-bottom ripple,Lean B,area_um2,4.3,2.0,6.6,higher
+Shared-bottom ripple,Lean B,mosfets_without_hold,37.5,33.6,41.3,higher
+Shared-bottom ripple,Lean B,area_without_hold,24.3,21.1,27.5,higher
+Shared-bottom ripple,Lean C,delay_ns,245.1,235.4,254.9,higher
+Shared-bottom ripple,Lean C,mosfets,22.7,19.9,25.5,higher
+Shared-bottom ripple,Lean C,area_um2,6.0,3.7,8.2,higher
+Shared-bottom ripple,Lean C,mosfets_without_hold,39.3,35.6,43.0,higher
+Shared-bottom ripple,Lean C,area_without_hold,25.9,22.7,29.0,higher
+Shared-bottom ripple,Lean D,delay_ns,242.3,232.7,252.0,higher
+Shared-bottom ripple,Lean D,mosfets,20.5,17.7,23.4,higher
+Shared-bottom ripple,Lean D,area_um2,3.9,1.5,6.3,higher
+Shared-bottom ripple,Lean D,mosfets_without_hold,36.9,33.3,40.6,higher
+Shared-bottom ripple,Lean D,area_without_hold,23.5,20.4,26.6,higher
+Shared-bottom ripple,Lean E,delay_ns,258.0,247.8,268.1,higher
+Shared-bottom ripple,Lean E,mosfets,15.6,12.7,18.4,higher
+Shared-bottom ripple,Lean E,area_um2,1.1,-1.6,3.8,tie
+Shared-bottom ripple,Lean E,mosfets_without_hold,29.5,26.2,32.9,higher
+Shared-bottom ripple,Lean E,area_without_hold,18.2,15.3,21.1,higher
+Shared-bottom ripple,Lean F,delay_ns,242.1,232.4,251.8,higher
+Shared-bottom ripple,Lean F,mosfets,9.3,6.7,11.9,higher
+Shared-bottom ripple,Lean F,area_um2,-5.4,-7.7,-3.2,lower
+Shared-bottom ripple,Lean F,mosfets_without_hold,26.5,23.1,29.8,higher
+Shared-bottom ripple,Lean F,area_without_hold,15.5,12.6,18.4,higher
+Shared-bottom ripple,"Jump 2-6-14-8, a",delay_ns,255.4,245.4,265.4,higher
+Shared-bottom ripple,"Jump 2-6-14-8, a",mosfets,22.2,19.6,24.9,higher
+Shared-bottom ripple,"Jump 2-6-14-8, a",area_um2,3.1,0.9,5.3,higher
+Shared-bottom ripple,"Jump 2-6-14-8, a",mosfets_without_hold,42.3,38.8,45.9,higher
+Shared-bottom ripple,"Jump 2-6-14-8, a",area_without_hold,26.2,23.2,29.2,higher
+Shared-bottom ripple,"Jump 2-6-14-8, b",delay_ns,256.2,246.2,266.3,higher
+Shared-bottom ripple,"Jump 2-6-14-8, b",mosfets,24.0,20.5,27.5,higher
+Shared-bottom ripple,"Jump 2-6-14-8, b",area_um2,3.6,0.0,7.3,higher
+Shared-bottom ripple,"Jump 2-6-14-8, b",mosfets_without_hold,47.8,44.0,51.6,higher
+Shared-bottom ripple,"Jump 2-6-14-8, b",area_without_hold,30.8,27.6,34.0,higher
+Shared-bottom ripple,"Jump 2-6-10-12, a",delay_ns,254.7,244.7,264.7,higher
+Shared-bottom ripple,"Jump 2-6-10-12, a",mosfets,22.0,18.6,25.4,higher
+Shared-bottom ripple,"Jump 2-6-10-12, a",area_um2,3.2,0.6,5.8,higher
+Shared-bottom ripple,"Jump 2-6-10-12, a",mosfets_without_hold,37.4,33.1,41.6,higher
+Shared-bottom ripple,"Jump 2-6-10-12, a",area_without_hold,20.5,17.1,23.9,higher
+Shared-bottom ripple,"Jump 2-6-10-12, b",delay_ns,256.0,246.0,266.0,higher
+Shared-bottom ripple,"Jump 2-6-10-12, b",mosfets,15.8,13.3,18.3,higher
+Shared-bottom ripple,"Jump 2-6-10-12, b",area_um2,-0.1,-2.2,1.9,tie
+Shared-bottom ripple,"Jump 2-6-10-12, b",mosfets_without_hold,30.6,27.2,33.9,higher
+Shared-bottom ripple,"Jump 2-6-10-12, b",area_without_hold,17.5,14.6,20.3,higher
+Shared-bottom ripple,Lean small 1,delay_ns,213.3,204.4,222.2,higher
+Shared-bottom ripple,Lean small 1,mosfets,13.0,7.7,18.3,higher
+Shared-bottom ripple,Lean small 1,area_um2,0.7,-3.2,4.7,tie
+Shared-bottom ripple,Lean small 1,mosfets_without_hold,27.7,20.9,34.5,higher
+Shared-bottom ripple,Lean small 1,area_without_hold,20.0,14.4,25.5,higher
+Shared-bottom ripple,Lean small 2,delay_ns,210.3,201.2,219.4,higher
+Shared-bottom ripple,Lean small 2,mosfets,21.6,18.9,24.3,higher
+Shared-bottom ripple,Lean small 2,area_um2,6.0,3.8,8.2,higher
+Shared-bottom ripple,Lean small 2,mosfets_without_hold,40.7,36.9,44.5,higher
+Shared-bottom ripple,Lean small 2,area_without_hold,29.8,26.6,33.1,higher
+Shared-bottom ripple,Lean small 3,delay_ns,185.0,176.7,193.3,higher
+Shared-bottom ripple,Lean small 3,mosfets,19.8,15.0,24.5,higher
+Shared-bottom ripple,Lean small 3,area_um2,4.9,1.3,8.5,higher
+Shared-bottom ripple,Lean small 3,mosfets_without_hold,39.6,33.5,45.7,higher
+Shared-bottom ripple,Lean small 3,area_without_hold,30.1,25.0,35.2,higher
+Shared-bottom ripple,Lean small 4,delay_ns,158.1,150.7,165.6,higher
+Shared-bottom ripple,Lean small 4,mosfets,14.3,10.3,18.3,higher
+Shared-bottom ripple,Lean small 4,area_um2,4.4,1.7,7.1,higher
+Shared-bottom ripple,Lean small 4,mosfets_without_hold,26.4,20.5,32.3,higher
+Shared-bottom ripple,Lean small 4,area_without_hold,20.9,16.0,25.8,higher
+Shared-bottom ripple,Sum-reuse ripple,delay_ns,-31.2,-33.5,-28.9,lower
+Shared-bottom ripple,Sum-reuse ripple,mosfets,57.9,53.2,62.6,higher
+Shared-bottom ripple,Sum-reuse ripple,area_um2,51.3,47.2,55.4,higher
+Shared-bottom ripple,Sum-reuse ripple,mosfets_without_hold,57.9,52.6,63.2,higher
+Shared-bottom ripple,Sum-reuse ripple,area_without_hold,50.9,46.1,55.6,higher
+Sum-reuse ripple,Small hybrid,delay_ns,405.4,397.5,413.2,higher
+Sum-reuse ripple,Small hybrid,mosfets,-24.8,-27.9,-21.8,lower
+Sum-reuse ripple,Small hybrid,area_um2,-35.3,-37.7,-32.9,lower
+Sum-reuse ripple,Small hybrid,mosfets_without_hold,-15.2,-18.9,-11.5,lower
+Sum-reuse ripple,Small hybrid,area_without_hold,-24.5,-27.4,-21.6,lower
+Sum-reuse ripple,Fast hybrid,delay_ns,420.1,412.1,428.2,higher
+Sum-reuse ripple,Fast hybrid,mosfets,-28.1,-31.0,-25.3,lower
+Sum-reuse ripple,Fast hybrid,area_um2,-36.8,-39.0,-34.5,lower
+Sum-reuse ripple,Fast hybrid,mosfets_without_hold,-21.0,-24.4,-17.5,lower
+Sum-reuse ripple,Fast hybrid,area_without_hold,-28.4,-31.2,-25.7,lower
+Sum-reuse ripple,Sklansky,delay_ns,401.3,393.3,409.3,higher
+Sum-reuse ripple,Sklansky,mosfets,-39.6,-44.7,-34.6,lower
+Sum-reuse ripple,Sklansky,area_um2,-46.9,-53.4,-40.5,lower
+Sum-reuse ripple,Sklansky,mosfets_without_hold,-30.6,-33.7,-27.6,lower
+Sum-reuse ripple,Sklansky,area_without_hold,-36.2,-38.6,-33.7,lower
+Sum-reuse ripple,Han-Carlson,delay_ns,394.9,387.2,402.6,higher
+Sum-reuse ripple,Han-Carlson,mosfets,-43.6,-47.5,-39.7,lower
+Sum-reuse ripple,Han-Carlson,area_um2,-49.5,-54.9,-44.2,lower
+Sum-reuse ripple,Han-Carlson,mosfets_without_hold,-33.6,-37.5,-29.6,lower
+Sum-reuse ripple,Han-Carlson,area_without_hold,-36.7,-39.9,-33.5,lower
+Sum-reuse ripple,Kogge-Stone,delay_ns,391.1,383.4,398.8,higher
+Sum-reuse ripple,Kogge-Stone,mosfets,-46.9,-49.8,-44.0,lower
+Sum-reuse ripple,Kogge-Stone,area_um2,-53.3,-56.6,-50.0,lower
+Sum-reuse ripple,Kogge-Stone,mosfets_without_hold,-39.2,-41.9,-36.6,lower
+Sum-reuse ripple,Kogge-Stone,area_without_hold,-44.1,-46.2,-41.9,lower
+Sum-reuse ripple,Brent-Kung,delay_ns,370.0,362.8,377.3,higher
+Sum-reuse ripple,Brent-Kung,mosfets,-34.7,-39.2,-30.2,lower
+Sum-reuse ripple,Brent-Kung,area_um2,-41.1,-47.0,-35.3,lower
+Sum-reuse ripple,Brent-Kung,mosfets_without_hold,-24.2,-27.5,-20.8,lower
+Sum-reuse ripple,Brent-Kung,area_without_hold,-27.5,-30.3,-24.7,lower
+Sum-reuse ripple,Ripple,delay_ns,46.0,42.5,49.5,higher
+Sum-reuse ripple,Ripple,mosfets,-44.4,-47.3,-41.5,lower
+Sum-reuse ripple,Ripple,area_um2,-49.0,-51.3,-46.6,lower
+Sum-reuse ripple,Ripple,mosfets_without_hold,-32.7,-36.5,-28.8,lower
+Sum-reuse ripple,Ripple,area_without_hold,-32.7,-36.1,-29.3,lower
+Sum-reuse ripple,"Sklansky, shared XOR",delay_ns,417.6,409.5,425.7,higher
+Sum-reuse ripple,"Sklansky, shared XOR",mosfets,-31.1,-33.9,-28.3,lower
+Sum-reuse ripple,"Sklansky, shared XOR",area_um2,-40.0,-42.1,-37.9,lower
+Sum-reuse ripple,"Sklansky, shared XOR",mosfets_without_hold,-24.1,-27.4,-20.7,lower
+Sum-reuse ripple,"Sklansky, shared XOR",area_without_hold,-32.0,-34.7,-29.4,lower
+Sum-reuse ripple,"Sklansky, odd bits only",delay_ns,394.8,387.1,402.6,higher
+Sum-reuse ripple,"Sklansky, odd bits only",mosfets,-28.9,-31.7,-26.1,lower
+Sum-reuse ripple,"Sklansky, odd bits only",area_um2,-36.3,-38.5,-34.1,lower
+Sum-reuse ripple,"Sklansky, odd bits only",mosfets_without_hold,-21.5,-24.9,-18.1,lower
+Sum-reuse ripple,"Sklansky, odd bits only",area_without_hold,-27.2,-30.0,-24.5,lower
+Sum-reuse ripple,Lean fast,delay_ns,414.9,406.8,423.0,higher
+Sum-reuse ripple,Lean fast,mosfets,-26.6,-29.6,-23.5,lower
+Sum-reuse ripple,Lean fast,area_um2,-33.2,-35.5,-30.8,lower
+Sum-reuse ripple,Lean fast,mosfets_without_hold,-16.8,-20.7,-12.9,lower
+Sum-reuse ripple,Lean fast,area_without_hold,-20.5,-23.7,-17.3,lower
+Sum-reuse ripple,Lean A,delay_ns,392.1,384.5,399.8,higher
+Sum-reuse ripple,Lean A,mosfets,-24.4,-27.6,-21.3,lower
+Sum-reuse ripple,Lean A,area_um2,-30.9,-33.4,-28.5,lower
+Sum-reuse ripple,Lean A,mosfets_without_hold,-14.1,-18.1,-10.0,lower
+Sum-reuse ripple,Lean A,area_without_hold,-17.2,-20.6,-13.9,lower
+Sum-reuse ripple,Lean B,delay_ns,391.2,383.5,399.0,higher
+Sum-reuse ripple,Lean B,mosfets,-23.5,-26.7,-20.3,lower
+Sum-reuse ripple,Lean B,area_um2,-31.1,-33.7,-28.5,lower
+Sum-reuse ripple,Lean B,mosfets_without_hold,-13.0,-17.1,-8.9,lower
+Sum-reuse ripple,Lean B,area_without_hold,-17.6,-21.0,-14.3,lower
+Sum-reuse ripple,Lean C,delay_ns,401.6,393.8,409.4,higher
+Sum-reuse ripple,Lean C,mosfets,-22.3,-25.6,-19.1,lower
+Sum-reuse ripple,Lean C,area_um2,-30.0,-32.5,-27.4,lower
+Sum-reuse ripple,Lean C,mosfets_without_hold,-11.8,-15.8,-7.8,lower
+Sum-reuse ripple,Lean C,area_without_hold,-16.6,-19.9,-13.2,lower
+Sum-reuse ripple,Lean D,delay_ns,397.5,389.8,405.3,higher
+Sum-reuse ripple,Lean D,mosfets,-23.7,-26.9,-20.4,lower
+Sum-reuse ripple,Lean D,area_um2,-31.3,-34.0,-28.7,lower
+Sum-reuse ripple,Lean D,mosfets_without_hold,-13.3,-17.2,-9.3,lower
+Sum-reuse ripple,Lean D,area_without_hold,-18.1,-21.4,-14.9,lower
+Sum-reuse ripple,Lean E,delay_ns,420.3,412.1,428.4,higher
+Sum-reuse ripple,Lean E,mosfets,-26.8,-30.0,-23.6,lower
+Sum-reuse ripple,Lean E,area_um2,-33.2,-36.1,-30.3,lower
+Sum-reuse ripple,Lean E,mosfets_without_hold,-18.0,-21.6,-14.3,lower
+Sum-reuse ripple,Lean E,area_without_hold,-21.7,-24.7,-18.6,lower
+Sum-reuse ripple,Lean F,delay_ns,397.2,389.4,404.9,higher
+Sum-reuse ripple,Lean F,mosfets,-30.8,-33.7,-27.8,lower
+Sum-reuse ripple,Lean F,area_um2,-37.5,-39.9,-35.1,lower
+Sum-reuse ripple,Lean F,mosfets_without_hold,-19.9,-23.6,-16.3,lower
+Sum-reuse ripple,Lean F,area_without_hold,-23.4,-26.5,-20.4,lower
+Sum-reuse ripple,"Jump 2-6-14-8, a",delay_ns,416.5,408.5,424.5,higher
+Sum-reuse ripple,"Jump 2-6-14-8, a",mosfets,-22.6,-25.7,-19.5,lower
+Sum-reuse ripple,"Jump 2-6-14-8, a",area_um2,-31.8,-34.3,-29.4,lower
+Sum-reuse ripple,"Jump 2-6-14-8, a",mosfets_without_hold,-9.9,-13.8,-5.9,lower
+Sum-reuse ripple,"Jump 2-6-14-8, a",area_without_hold,-16.3,-19.5,-13.1,lower
+Sum-reuse ripple,"Jump 2-6-14-8, b",delay_ns,417.8,409.7,425.8,higher
+Sum-reuse ripple,"Jump 2-6-14-8, b",mosfets,-21.5,-25.3,-17.7,lower
+Sum-reuse ripple,"Jump 2-6-14-8, b",area_um2,-31.5,-35.3,-27.7,lower
+Sum-reuse ripple,"Jump 2-6-14-8, b",mosfets_without_hold,-6.4,-10.6,-2.3,lower
+Sum-reuse ripple,"Jump 2-6-14-8, b",area_without_hold,-13.3,-16.6,-9.9,lower
+Sum-reuse ripple,"Jump 2-6-10-12, a",delay_ns,415.6,407.6,423.6,higher
+Sum-reuse ripple,"Jump 2-6-10-12, a",mosfets,-22.7,-26.5,-19.0,lower
+Sum-reuse ripple,"Jump 2-6-10-12, a",area_um2,-31.8,-34.6,-29.0,lower
+Sum-reuse ripple,"Jump 2-6-10-12, a",mosfets_without_hold,-13.0,-17.5,-8.5,lower
+Sum-reuse ripple,"Jump 2-6-10-12, a",area_without_hold,-20.1,-23.7,-16.6,lower
+Sum-reuse ripple,"Jump 2-6-10-12, b",delay_ns,417.4,409.4,425.5,higher
+Sum-reuse ripple,"Jump 2-6-10-12, b",mosfets,-26.7,-29.6,-23.8,lower
+Sum-reuse ripple,"Jump 2-6-10-12, b",area_um2,-34.0,-36.3,-31.7,lower
+Sum-reuse ripple,"Jump 2-6-10-12, b",mosfets_without_hold,-17.3,-21.0,-13.7,lower
+Sum-reuse ripple,"Jump 2-6-10-12, b",area_without_hold,-22.1,-25.2,-19.1,lower
+Sum-reuse ripple,Lean small 1,delay_ns,355.3,348.1,362.5,higher
+Sum-reuse ripple,Lean small 1,mosfets,-28.5,-33.9,-23.0,lower
+Sum-reuse ripple,Lean small 1,area_um2,-33.4,-37.4,-29.4,lower
+Sum-reuse ripple,Lean small 1,mosfets_without_hold,-19.1,-26.0,-12.2,lower
+Sum-reuse ripple,Lean small 1,area_without_hold,-20.5,-26.1,-14.9,lower
+Sum-reuse ripple,Lean small 2,delay_ns,350.9,343.4,358.5,higher
+Sum-reuse ripple,Lean small 2,mosfets,-23.0,-26.2,-19.8,lower
+Sum-reuse ripple,Lean small 2,area_um2,-29.9,-32.4,-27.4,lower
+Sum-reuse ripple,Lean small 2,mosfets_without_hold,-10.9,-15.0,-6.8,lower
+Sum-reuse ripple,Lean small 2,area_without_hold,-13.9,-17.3,-10.5,lower
+Sum-reuse ripple,Lean small 3,delay_ns,314.2,307.3,321.1,higher
+Sum-reuse ripple,Lean small 3,mosfets,-24.2,-29.1,-19.3,lower
+Sum-reuse ripple,Lean small 3,area_um2,-30.7,-34.4,-27.0,lower
+Sum-reuse ripple,Lean small 3,mosfets_without_hold,-11.6,-17.8,-5.4,lower
+Sum-reuse ripple,Lean small 3,area_without_hold,-13.8,-18.9,-8.6,lower
+Sum-reuse ripple,Lean small 4,delay_ns,275.2,269.1,281.2,higher
+Sum-reuse ripple,Lean small 4,mosfets,-27.6,-31.8,-23.4,lower
+Sum-reuse ripple,Lean small 4,area_um2,-31.0,-33.9,-28.1,lower
+Sum-reuse ripple,Lean small 4,mosfets_without_hold,-20.0,-26.0,-13.9,lower
+Sum-reuse ripple,Lean small 4,area_without_hold,-19.9,-24.9,-14.9,lower
+Sum-reuse ripple,Shared-bottom ripple,delay_ns,45.3,42.1,48.6,higher
+Sum-reuse ripple,Shared-bottom ripple,mosfets,-36.7,-39.6,-33.7,lower
+Sum-reuse ripple,Shared-bottom ripple,area_um2,-33.9,-36.6,-31.2,lower
+Sum-reuse ripple,Shared-bottom ripple,mosfets_without_hold,-36.7,-40.0,-33.3,lower
+Sum-reuse ripple,Shared-bottom ripple,area_without_hold,-33.7,-36.9,-30.6,lower

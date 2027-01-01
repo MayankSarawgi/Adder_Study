@@ -1,0 +1,4 @@
+f_mapks_s2_v0 map_ks_s2_icg_r16 rtl_core/mapks_s2_v0.v 11 DELAY_0 45
+f_sk_s2_v2 dse_sk_s2_icg_r16 rtl_core/sk_s2_v2.v 11 DELAY_0 45
+f_mapks_s2_v1 map_ks_s2_icg_r16 rtl_core/mapks_s2_v1.v 11 DELAY_0 45
+f_sk_s2_v0 dse_sk_s2_icg_r16 rtl_core/sk_s2_v0.v 11 DELAY_0 45

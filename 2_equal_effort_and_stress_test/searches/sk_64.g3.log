@@ -1,0 +1,2 @@
+start wd/sk_64.p3.v: 607 gates 3512 mos 3226 um2 4.125 ns
+x T 4.00 est 3.999 gates 513 mos 3170 area 2834 iters 1200000 acc 50087 back 1 check OK | a21o:18 a21oi:48 and2:6 inv:26 nand2:89 nand2b:9 nor2:66 nor2b:5 o21a:27 o21ai:137 or2:11 xnor2:46 xor2:25

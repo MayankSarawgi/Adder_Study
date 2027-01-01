@@ -1,0 +1,15 @@
+hybrid_small first 3 ns 3.926 sd 0.025 se 0.014 [3.91-3.95] 1574 sd 14 1423 sd 9 hold 0.11 {('0', '0')}
+hybrid_small retest 5 ns 3.983 sd 0.072 se 0.032 [3.91-4.10] 1565 sd 9 1418 sd 6 hold 0.105 {('0', '0')}
+hybrid_small all 8 ns 3.962 sd 0.063 se 0.022 [3.91-4.10] 1568 sd 11 1420 sd 7 hold 0.105 {('0', '0')}
+lean_fast first 3 ns 3.866 sd 0.051 se 0.030 [3.81-3.91] 1610 sd 9 1355 sd 6 hold 0.087 {('0', '0')}
+lean_fast retest 5 ns 3.902 sd 0.151 se 0.068 [3.77-4.14] 1593 sd 53 1345 sd 34 hold 0.089 {('0', '0')}
+lean_fast all 8 ns 3.888 sd 0.119 se 0.042 [3.77-4.14] 1600 sd 41 1349 sd 26 hold 0.087 {('0', '0')}
+hybrid_fast first 3 ns 3.860 sd 0.137 se 0.079 [3.77-4.02] 1682 sd 0 1498 sd 1 hold 0.105 {('0', '0')}
+hybrid_fast retest 5 ns 3.842 sd 0.043 se 0.019 [3.81-3.92] 1684 sd 6 1499 sd 4 hold 0.096 {('0', '0')}
+hybrid_fast all 8 ns 3.849 sd 0.081 se 0.029 [3.77-4.02] 1683 sd 5 1499 sd 3 hold 0.096 {('0', '0')}
+step_2 first 3 ns 4.760 sd 0.127 se 0.073 [4.62-4.87] 1231 sd 8 1073 sd 7 hold 0.09 {('0', '0')}
+step_2 retest 5 ns 4.720 sd 0.174 se 0.078 [4.48-4.93] 1221 sd 10 1065 sd 6 hold 0.069 {('0', '0')}
+step_2 all 8 ns 4.735 sd 0.149 se 0.053 [4.48-4.93] 1225 sd 10 1068 sd 7 hold 0.069 {('0', '0')}
+lean_c first 3 ns 3.954 sd 0.058 se 0.034 [3.89-4.01] 1531 sd 39 1301 sd 27 hold 0.09 {('0', '0')}
+lean_c retest 5 ns 4.014 sd 0.083 se 0.037 [3.95-4.16] 1495 sd 24 1276 sd 16 hold 0.084 {('0', '0')}
+lean_c all 8 ns 3.991 sd 0.077 se 0.027 [3.89-4.16] 1508 sd 34 1285 sd 23 hold 0.084 {('0', '0')}

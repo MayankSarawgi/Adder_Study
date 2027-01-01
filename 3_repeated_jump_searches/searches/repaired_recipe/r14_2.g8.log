@@ -1,0 +1,2 @@
+start f/r14_2.p8.v: 279 gates 1580 mos 1471 um2 3.518 ns
+x T 3.36 est 3.360 gates 247 mos 1534 area 1363 iters 2000000 acc 90592 back 0 check OK | a21o:12 a21oi:27 and2:2 inv:12 nand2:47 nand2b:1 nor2:45 nor2b:5 o21a:7 o21ai:51 or2:3 xnor2:21 xor2:14

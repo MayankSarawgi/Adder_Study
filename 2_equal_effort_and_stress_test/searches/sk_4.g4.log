@@ -1,0 +1,2 @@
+start fair/sk_4.p4.v: 273 gates 1608 mos 1459 um2 3.465 ns
+x T 3.36 est 3.360 gates 228 mos 1510 area 1321 iters 2000000 acc 92676 back 0 check OK | a21o:6 a21oi:29 and2:6 inv:6 nand2:41 nand2b:2 nor2:26 nor2b:5 o21a:12 o21ai:56 or2:3 xnor2:20 xor2:16

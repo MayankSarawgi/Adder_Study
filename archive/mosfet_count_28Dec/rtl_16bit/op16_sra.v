@@ -1,0 +1,1 @@
+module op16_sra(input clk,input m,input [15:0] a,b,output [15:0] y); assign y=$signed(a)>>>b[3:0]; endmodule

@@ -1,0 +1,2 @@
+start wd/jump_16.p4.v: 109 gates 650 mos 594 um2 3.017 ns
+x T 2.95 est 2.949 gates 98 mos 638 area 557 iters 2000000 acc 99612 back 0 check OK | a21o:4 a21oi:9 inv:3 nand2:18 nand2b:2 nor2:17 nor2b:1 o21a:3 o21ai:25 xnor2:9 xor2:7

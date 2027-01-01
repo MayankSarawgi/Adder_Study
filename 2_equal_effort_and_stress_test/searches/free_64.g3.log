@@ -1,0 +1,2 @@
+start wd/free_64.p3.v: 538 gates 3276 mos 2943 um2 4.283 ns
+x T 4.00 est 3.992 gates 439 mos 2878 area 2500 iters 1200000 acc 51384 back 1 check OK | a21o:6 a21oi:54 and2:3 inv:14 nand2:85 nand2b:2 nor2:65 nor2b:6 o21a:19 o21ai:113 or2:1 xnor2:37 xor2:34

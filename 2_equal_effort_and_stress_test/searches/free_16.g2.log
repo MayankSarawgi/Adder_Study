@@ -1,0 +1,2 @@
+start wd/free_16.p2.v: 119 gates 676 mos 626 um2 3.045 ns
+x T 2.95 est 2.947 gates 103 mos 662 area 587 iters 2000000 acc 98211 back 1 check OK | a21o:5 a21oi:10 and2:1 inv:4 nand2:19 nor2:12 nor2b:2 o21a:2 o21ai:25 or2:1 xnor2:16 xor2:6

@@ -1,0 +1,49 @@
+--- A: exact repeats (45%)
+jump_14_8_a 45.0 SAME {'delay_ns': (3.902, 3.902), 'mosfets': (1822, 1822.0), 'area_um2': (1710.39, 1710.4)} DRC/kDRC/LVS [0, 0, 0]
+jump_14_8_b 45.0 SAME {'delay_ns': (3.872, 3.872), 'mosfets': (1806, 1806.0), 'area_um2': (1722.902, 1722.9)} DRC/kDRC/LVS [0, 0, 0]
+jump_10_12_a 45.0 SAME {'delay_ns': (3.89, 3.89), 'mosfets': (1744, 1744.0), 'area_um2': (1629.062, 1629.1)} DRC/kDRC/LVS [0, 0, 0]
+jump_10_12_b 45.0 SAME {'delay_ns': (3.868, 3.868), 'mosfets': (1878, 1878.0), 'area_um2': (1722.902, 1722.9)} DRC/kDRC/LVS [0, 0, 0]
+hybrid_small 45.0 SAME {'delay_ns': (3.907, 3.907), 'mosfets': (1858, 1858.0), 'area_um2': (1771.699, 1771.7)} DRC/kDRC/LVS [0, 0, 0]
+hybrid_fast 45.0 SAME {'delay_ns': (3.797, 3.797), 'mosfets': (1914, 1914.0), 'area_um2': (1787.965, 1788.0)} DRC/kDRC/LVS [0, 0, 0]
+sk_sized 45.0 SAME {'delay_ns': (3.921, 3.921), 'mosfets': (2448, 2448.0), 'area_um2': (2328.483, 2328.5)} DRC/kDRC/LVS [0, 0, 0]
+--- B: new layouts
+Jump 2-6-14-8, a     n=8 delay_ns: 3.88 (locked 3.88, +0.1%, tie) mosfets: 1808.00 (locked 1790.00, +1.0%, tie) area_um2: 1677.23 (locked 1674.59, +0.2%, tie) min/max 3.77 4.05 worst hold 0.088 route/ant {(0, 0)}
+Jump 2-6-14-8, b     n=8 delay_ns: 3.92 (locked 3.87, +1.4%, tie) mosfets: 1764.00 (locked 1764.50, -0.0%, tie) area_um2: 1670.35 (locked 1665.97, +0.3%, tie) min/max 3.83 4.12 worst hold 0.084 route/ant {(0, 0)}
+Jump 2-6-10-12, a    n=8 delay_ns: 3.89 (locked 3.88, +0.3%, tie) mosfets: 1802.75 (locked 1793.25, +0.5%, tie) area_um2: 1672.39 (locked 1672.71, -0.0%, tie) min/max 3.83 3.98 worst hold 0.090 route/ant {(0, 0)}
+Jump 2-6-10-12, b    n=8 delay_ns: 3.89 (locked 3.87, +0.6%, tie) mosfets: 1884.00 (locked 1890.00, -0.3%, tie) area_um2: 1725.40 (locked 1728.99, -0.2%, tie) min/max 3.81 4.01 worst hold 0.085 route/ant {(0, 0)}
+Small hybrid         n=8 delay_ns: 3.95 (locked 3.96, -0.4%, tie) mosfets: 1840.75 (locked 1843.25, -0.1%, tie) area_um2: 1759.34 (locked 1764.04, -0.3%, tie) min/max 3.87 4.02 worst hold 0.109 route/ant {(0, 0)}
+Fast hybrid          n=8 delay_ns: 3.80 (locked 3.85, -1.2%, tie) mosfets: 1935.50 (locked 1928.25, +0.4%, tie) area_um2: 1811.11 (locked 1805.19, +0.3%, tie) min/max 3.76 3.83 worst hold 0.100 route/ant {(0, 0)}
+Sklansky             n=8 delay_ns: 3.92 (locked 3.99, -1.8%, tie) mosfets: 2272.25 (locked 2294.25, -1.0%, tie) area_um2: 2137.21 (locked 2151.11, -0.6%, tie) min/max 3.84 3.98 worst hold 0.083 route/ant {(0, 0)}
+--- verdicts
+** Jump 2-6-14-8, a vs Jump 2-6-10-12, b area_um2 locked -3.1 [-4.6,-1.7] lower | new -2.8 [-5.7,+0.1] tie
+   Jump 2-6-14-8, a vs Sklansky delay_ns locked -2.9 [-6.3,+0.4] tie | new -1.0 [-3.1,+1.1] tie
+   Jump 2-6-14-8, a vs Sklansky mosfets locked -22.0 [-26.8,-17.1] lower | new -20.4 [-26.3,-14.5] lower
+   Jump 2-6-14-8, a vs Sklansky area_um2 locked -22.2 [-28.6,-15.7] lower | new -21.5 [-28.6,-14.5] lower
+** Jump 2-6-14-8, b vs Fast hybrid delay_ns locked +0.5 [-1.4,+2.3] tie | new +3.1 [+1.0,+5.2] higher
+   Jump 2-6-14-8, b vs Sklansky delay_ns locked -3.2 [-6.5,+0.1] tie | new -0.0 [-2.2,+2.2] tie
+   Jump 2-6-14-8, b vs Sklansky mosfets locked -23.1 [-28.1,-18.1] lower | new -22.4 [-28.1,-16.6] lower
+   Jump 2-6-14-8, b vs Sklansky area_um2 locked -22.6 [-29.2,-16.0] lower | new -21.8 [-28.8,-14.9] lower
+   Jump 2-6-10-12, a vs Sklansky delay_ns locked -2.8 [-6.2,+0.6] tie | new -0.7 [-2.2,+0.8] tie
+   Jump 2-6-10-12, a vs Sklansky mosfets locked -21.8 [-26.8,-16.8] lower | new -20.7 [-26.5,-14.8] lower
+   Jump 2-6-10-12, a vs Sklansky area_um2 locked -22.2 [-28.7,-15.8] lower | new -21.7 [-28.7,-14.8] lower
+   Jump 2-6-10-12, b vs Sklansky delay_ns locked -3.1 [-6.5,+0.2] tie | new -0.7 [-2.4,+1.0] tie
+   Jump 2-6-10-12, b vs Sklansky mosfets locked -17.6 [-22.5,-12.8] lower | new -17.1 [-22.8,-11.3] lower
+   Jump 2-6-10-12, b vs Sklansky area_um2 locked -19.6 [-26.0,-13.2] lower | new -19.3 [-26.2,-12.3] lower
+** Small hybrid vs Fast hybrid delay_ns locked +2.9 [+0.9,+5.0] tie | new +3.7 [+2.5,+5.0] higher
+   Small hybrid vs Sklansky delay_ns locked -0.8 [-4.2,+2.6] tie | new +0.6 [-0.9,+2.2] tie
+   Small hybrid vs Sklansky mosfets locked -19.7 [-24.5,-14.8] lower | new -19.0 [-24.8,-13.2] lower
+   Small hybrid vs Sklansky area_um2 locked -18.0 [-24.4,-11.6] lower | new -17.7 [-24.6,-10.7] lower
+   Fast hybrid vs Sklansky delay_ns locked -3.6 [-7.1,-0.2] lower | new -3.0 [-4.3,-1.7] lower
+   Fast hybrid vs Sklansky mosfets locked -16.0 [-20.8,-11.1] lower | new -14.8 [-20.6,-9.1] lower
+   Fast hybrid vs Sklansky area_um2 locked -16.1 [-22.5,-9.7] lower | new -15.3 [-22.2,-8.3] lower
+60 of 63 verdicts the same
+--- C: redesigned
+new_14_8_b 8 delay_ns 3.87 mosfets 1967.00 area_um2 1820.34 {(0, 0)}
+new_10_12_a 8 delay_ns 3.97 mosfets 2000.00 area_um2 1849.27 {(0, 0)}
+new_14_8_a 8 delay_ns 3.90 mosfets 1938.00 area_um2 1804.39 {(0, 0)}
+new_10_12_b 8 delay_ns 3.90 mosfets 2064.75 area_um2 1867.73 {(0, 0)}
+new_sk 8 delay_ns 4.00 mosfets 2336.25 area_um2 2208.06 {(0, 0)}
+new_14_8_b vs new_sk delay_ns -3.2 [-5.3,-1.0] lower mosfets -15.8 [-20.1,-11.5] lower area_um2 -17.6 [-23.1,-12.0] lower
+new_10_12_a vs new_sk delay_ns -0.7 [-5.3,+3.9] tie mosfets -14.4 [-19.3,-9.5] lower area_um2 -16.2 [-22.1,-10.4] lower
+new_14_8_a vs new_sk delay_ns -2.5 [-4.8,-0.2] tie mosfets -17.0 [-21.4,-12.7] lower area_um2 -18.3 [-23.9,-12.7] lower
+new_10_12_b vs new_sk delay_ns -2.5 [-5.7,+0.8] tie mosfets -11.6 [-16.0,-7.3] lower area_um2 -15.4 [-21.0,-9.8] lower

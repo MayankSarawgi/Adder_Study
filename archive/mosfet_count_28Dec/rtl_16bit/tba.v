@@ -1,0 +1,2 @@
+module tba; reg [15:0] a,b; reg c; wire [15:0] s; wire co; integer i,e; add32 u(.a(a),.b(b),.cin(c),.sum(s),.cout(co));
+initial begin e=0; for(i=0;i<200000;i=i+1) begin a=$random; b=(i%4==0)? ~a ^ (1<<(i%17)) : $random; c=$random; #1; if({co,s}!=={1'b0,a}+{1'b0,b}+c) e=e+1; end $display("ADD16 errors %0d",e); $finish; end endmodule

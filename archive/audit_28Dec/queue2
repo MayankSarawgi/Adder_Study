@@ -1,0 +1,5 @@
+two r_ser1_45 ser1 /tmp/w/smart_merges_28Dec/register_reuse/ser1.v 1.5 45 OpenROAD.STAPostPNR
+two r_ser4_45 ser4 /tmp/w/smart_merges_28Dec/register_reuse/ser4.v 1.8 45 OpenROAD.STAPostPNR
+two r_ser8_45 ser8 /tmp/w/smart_merges_28Dec/register_reuse/ser8.v 2.2 45 OpenROAD.STAPostPNR
+two r_ser16_45 ser16 /tmp/w/smart_merges_28Dec/register_reuse/ser16.v 2.8 45 OpenROAD.STAPostPNR
+two r_iter_45 iter /tmp/w/smart_merges_28Dec/register_reuse/iter.v 1.5 45 OpenROAD.STAPostPNR

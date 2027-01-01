@@ -1,0 +1,2 @@
+start wd/jump_64.p3.v: 599 gates 3298 mos 3074 um2 4.172 ns
+x T 4.00 est 3.998 gates 525 mos 3168 area 2824 iters 1200000 acc 49685 back 1 check OK | a21o:8 a21oi:71 and2:3 inv:31 nand2:102 nand2b:4 nor2:86 nor2b:6 o21a:23 o21ai:117 or2:4 xnor2:40 xor2:30

@@ -1,0 +1,2 @@
+start wd/sk_16.p1.v: 118 gates 702 mos 642 um2 3.023 ns
+x T 2.95 est 2.946 gates 99 mos 682 area 596 iters 2000000 acc 97200 back 0 check OK | a21o:2 a21oi:9 and2:1 inv:3 nand2:17 nand2b:3 nor2:10 nor2b:1 o21a:5 o21ai:27 or2:1 xnor2:15 xor2:5

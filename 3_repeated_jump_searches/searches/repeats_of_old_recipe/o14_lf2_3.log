@@ -1,0 +1,3 @@
+o14_lf2_3 T 3.45 nodes 86 depth 7 est 3.476 mos 1934 area 1709 cost 2597 iters 80000
+start e/o14_lf2_3.start.v: 297 gates 1934 mos 1709 um2 3.531 ns
+o14_lf2_3 T 3.36 est 3.359 gates 250 mos 1686 area 1460 iters 2000000 acc 81601 back 0 check OK | a21o:10 a21oi:28 and2:2 inv:17 nand2:44 nand2b:4 nor2:43 nor2b:4 o21a:5 o21ai:58 or2:2 xnor2:18 xor2:15

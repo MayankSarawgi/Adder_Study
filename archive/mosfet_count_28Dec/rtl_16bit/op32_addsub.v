@@ -1,0 +1,1 @@
+module op32_addsub(input clk,input m,input [31:0] a,b,output [31:0] y); assign y= m ? a-b : a+b; endmodule

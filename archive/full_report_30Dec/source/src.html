@@ -1,0 +1,181 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Adder study report</title>
+<meta name="claude:search" content="Full report of a 32-bit adder chip study: the best designs, their drawings and layouts, how the work was done, and every proof behind the numbers. Charts and tables compare 26 adders laid out 8 times each on speed, MOSFETs and area. Blue and magenta page with a real chip layout at the top. Also a project report or results summary.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..112,400..800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#100e1f);--ink:light-dark(#15122b,#f1effb);--mut:light-dark(#5b5772,#aca7c6);--line:light-dark(#d9d6e8,#38335a);--soft:light-dark(#f3f1fc,#1b1834);--blue:#2a1fa8;--j:light-dark(#d6127e,#ee4a9e);--h:light-dark(#2f62e0,#5b86f5);--l:light-dark(#b87a00,#c98a12);--t:light-dark(#6d6985,#9b96b5);--reg:light-dark(#d5d2e4,#403b60)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Archivo,Arial,sans-serif;overflow-x:clip}
+.w{max-width:1200px;margin:auto;padding-inline:max(4vw,16px)}
+header{background:var(--blue);color:#fff;overflow:hidden}
+header .w{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);gap:36px;align-items:center;padding-block:32px}
+header img{width:100%;display:block}header figcaption{color:#d9d5ff;font-size:14px;margin-top:8px}
+h1{font-size:clamp(32px,4.3vw,50px);line-height:1.05;font-weight:800;margin:0 0 16px;text-wrap:balance}
+header p{margin:0 0 18px;max-width:56ch;color:#ecebff}
+.k{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 24px;margin:0}.k b{display:block;font-size:clamp(28px,3.4vw,38px);line-height:1.1;font-weight:800;color:#fff}.k div{font-size:14px;line-height:1.4;color:#d9d5ff}
+td.name{white-space:nowrap}.nb{white-space:nowrap}nav{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line);z-index:3}nav .w{display:flex;gap:4px 20px;overflow-x:auto}nav a{flex:none;padding:11px 0;font-weight:600;font-size:15px;color:var(--ink);text-decoration:none;min-height:44px}nav a:hover{text-decoration:underline}
+section{padding-block:36px 8px}h2{font-size:clamp(25px,3vw,33px);line-height:1.12;font-weight:800;margin:0 0 12px;max-width:30ch;text-wrap:balance}
+h3{font-size:19px;line-height:1.25;margin:30px 0 6px}p{max-width:68ch;margin:8px 0 12px}a{color:var(--h)}.n{font-size:14px;color:var(--mut);max-width:80ch}
+.g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 36px;align-items:start}.g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+dl{margin:8px 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 36px}dt{font-weight:700}dd{margin:0;font-size:15px}
+.best{background:var(--soft);padding:18px 20px}.best h3{margin:0 0 4px}.best p{font-size:15px;margin:6px 0 0}.best b.big{font-size:26px;display:block;line-height:1.2}
+.scroll{overflow-x:auto;margin:10px 0}table{border-collapse:collapse;width:100%;font-size:15px;font-variant-numeric:tabular-nums}th,td{text-align:right;padding:7px 10px;border-bottom:1px solid var(--line);vertical-align:top}th{font-size:14px;line-height:1.25;vertical-align:bottom;border-bottom:2px solid var(--ink)}th:first-child,td:first-child{text-align:left;padding-left:0}.tx th,.tx td{text-align:left}.wide{min-width:760px}td i{white-space:nowrap;font-style:normal;color:var(--mut);font-size:13px;display:block}
+.sw{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:7px}
+svg{display:block;width:100%}text{fill:var(--ink);font:13px Archivo,Arial,sans-serif}.m{fill:var(--mut)}
+figure{margin:14px 0 20px}figcaption{font-size:14px;color:var(--mut);margin-top:6px;max-width:80ch}.key{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:14px;margin:6px 0}
+.bar{display:grid;grid-template-columns:9.6em 1fr;gap:3px 10px;align-items:center;font-size:15px;margin:9px 0}.bar>div{display:flex;align-items:center;gap:8px}.bar s{display:block;height:20px;text-decoration:none;flex:none}.bar s:last-of-type{border-radius:0 4px 4px 0}.bar span{white-space:nowrap}
+ol.t{list-style:none;padding:0;margin:14px 0}ol.t li{display:grid;grid-template-columns:8em minmax(0,1fr);gap:16px;padding:12px 0;border-top:1px solid var(--line)}ol.t b{color:var(--j)}ol.t p{margin:0}ul{padding-left:1.2em;max-width:72ch}li{margin:6px 0}
+#tip{position:fixed;background:var(--ink);color:var(--bg);padding:7px 10px;font-size:13px;line-height:1.4;pointer-events:none;display:none;max-width:260px;z-index:9}
+@media(max-width:860px){header .w,.g2{grid-template-columns:minmax(0,1fr)}.g3{grid-template-columns:repeat(2,minmax(0,1fr))}header img{max-height:300px;object-fit:cover}}
+@media(max-width:560px){table{font-size:13px}th{font-size:13px}.g3,dl{grid-template-columns:minmax(0,1fr)}ol.t li{grid-template-columns:1fr;gap:2px}.bar{grid-template-columns:1fr}td.name{white-space:normal}.scroll .name{position:sticky;left:0;background:var(--bg);max-width:36vw}th,td{padding:7px 6px}}
+@media print{svg{height:auto}*{print-color-adjust:exact;-webkit-print-color-adjust:exact}@page{size:A4;margin:11mm}body{font-size:12.5px}nav{display:none}p,ul,.n,figcaption{max-width:none}header .w{grid-template-columns:1.15fr 1fr;padding:20px}h1{font-size:31px}.k b{font-size:25px}.w{padding-inline:0}section{padding-block:16px 4px}h2{font-size:22px}h2,h3{break-after:avoid}figure,.best,tr,li,.bar,dl>div{break-inside:avoid}.g3{grid-template-columns:repeat(3,minmax(0,1fr))}.g2{grid-template-columns:repeat(2,minmax(0,1fr))}.wide{min-width:0}table{font-size:11px}th{font-size:10.5px}th,td{padding:4px 5px}.scroll{overflow:visible}}
+</style></head><body>
+<header><div class="w"><div>
+<h1>Our jump adders match the best textbook adder on speed with 18 to 23% fewer MOSFETs</h1>
+<p>This report covers the whole 32-bit adder study, 25 to 30 December 2026: the designs worth putting forward, how we got there, and the proof behind each number. It holds for the adder on its own, at one clock target and in one chip library.</p>
+<div class="k"><div><b>1,764</b>MOSFETs in our smallest jump adder. Sklansky, the fastest textbook adder, needs 2,294.</div><div><b>3.87 ns</b>against 3.99 ns for Sklansky. That counts as a tie.</div><div><b>26 × 8</b>adders times layouts, all under one set of rules written down first.</div><div><b>208 of 208</b>finished layouts proven to add correctly for every possible input.</div></div>
+</div><figure style="margin:0"><img src="hero.png" alt="Finished chip layout of the 2-6-14-8 jump adder, with its metal wires in white, pink and light blue"><figcaption>The finished layout of jump adder 2-6-14-8 b, about 0.1 mm on each side. Each colour is one metal layer.</figcaption></figure></div></header>
+<nav><div class="w"><a href="#best">Best designs</a><a href="#drawings">Drawings</a><a href="#story">What we did</a><a href="#proofs">Proofs</a><a href="#rule">Jump rule</a><a href="#table">All 26 adders</a><a href="#limits">Limits</a></div></nav>
+<main class="w">
+<section id="words"><h2>The problem in one minute</h2>
+<p>An adder works like adding on paper. Each bit may pass a carry to the next bit, and bit 31 may have to wait for a carry that started at bit 0. A fast adder lets the carry skip over many bits at once. The skipping hardware costs extra MOSFETs, so the question is how to stay fast with as few as possible.</p>
+<dl><div><dt>Delay</dt><dd>The shortest clock period the layout can run at, in nanoseconds (ns), on the slowest kind of chip. Lower is better.</dd></div><div><dt>MOSFETs and area</dt><dd>Everything between the input and output registers. Lower is better.</dd></div><div><dt>Hold cells</dt><dd>Small delay cells the tool adds when a signal would arrive too early. We count them.</dd></div><div><dt>Tie</dt><dd>The averages differ by less than 3%, or the difference could be chance (its 95% range includes zero).</dd></div></dl></section>
+
+<section id="best"><h2>The designs to put forward</h2>
+<div class="g2">
+<div class="best"><h3>Fewest MOSFETs: jump 2-6-14-8, version b</h3><b class="big">3.87 ns, 1,764 MOSFETs</b><p>Ties the fastest adder in the study and uses 23% fewer MOSFETs than Sklansky. It also uses 8% fewer than our fast hybrid.</p></div>
+<div class="best"><h3>Mayank’s own pattern: jump 2-6-10-12, version a</h3><b class="big">3.88 ns, 1,793 MOSFETs</b><p>Ties both 2-6-14-8 versions on speed, MOSFETs and area, with 22% fewer MOSFETs than Sklansky. Version b is larger, at 1,890.</p></div>
+<div class="best"><h3>Small hybrid</h3><b class="big">3.96 ns, 1,843 MOSFETs</b><p>Ties Sklansky on speed with 20% fewer MOSFETs. Jump 2-6-14-8 b now beats it on MOSFETs and area.</p></div>
+<div class="best"><h3>Fast hybrid</h3><b class="big">3.85 ns, 1,928 MOSFETs</b><p>One of only two adders whose speed lead over Sklansky (3.6%) counts as a win, though only just. Lean E is the other. It has 16% fewer MOSFETs than Sklansky.</p></div></div>
+<h3>Speed against MOSFETs</h3>
+<figure><div class="key" id="key"></div><svg id="sc" role="img" aria-label="Scatter chart of delay against MOSFETs for 21 adders"></svg><figcaption>Lower left is best. Each dot is the average of 8 layouts. The axes do not start at zero. Five slow adders are off the chart: Lean small 3 and 4 (4.83 and 5.34 ns) and the three ripple adders (13.71 to 20.02 ns). They are in the full table.</figcaption></figure>
+<h3>Against each textbook adder</h3>
+<p>Negative numbers mean our design is lower, which is better. The small print under a MOSFET figure is its 95% range.</p>
+<div class="scroll"><table class="wide"><thead><tr><th class="name">Our design</th><th>Speed vs Sklansky</th><th>MOSFETs vs Sklansky</th><th>Area vs Sklansky</th><th>MOSFETs vs Han-Carlson</th><th>MOSFETs vs Kogge-Stone</th><th>MOSFETs vs Brent-Kung</th></tr></thead><tbody id="vs"></tbody></table></div>
+<p>On speed, all four jump adders also beat Han-Carlson (by about 4%), Kogge-Stone (about 5%) and Brent-Kung (about 9%). The small hybrid ties Han-Carlson and Kogge-Stone.</p>
+</section>
+
+<section id="drawings"><h2>How the carry jumps</h2>
+<p>A jump pattern lists how many bits the carry skips each time. Before it can skip a block, that block needs a summary: does it make a carry, or pass one on? Wide blocks take more steps to summarise. In 2-6-14-8 the blocks grow while the carry travels, so each summary is ready about when the carry arrives.</p>
+<figure><svg id="arc" role="img" aria-label="Carry jumps along 32 bits for three patterns, with the step count at each stop"></svg><figcaption>The circles show the step at which the carry reaches that bit. The third row uses the same jump sizes as the second, in the opposite order. It needs two more steps.</figcaption></figure>
+<h3>Every carry gate, drawn from the design files</h3>
+<p>Each dot is one gate that handles carries. Bit 31 is on the left, bit 0 on the right, and time runs downward. The magenta line is the carry’s route to the last sum bit. The jump adders have fewer dots, and that is a large part of the saving. The rest comes from a simpler bottom row.</p>
+<div class="g3" id="net"></div>
+<p class="n">The gates that prepare each bit and make the final sum are left out here. Steps in this drawing are single gates, so they are finer than the steps in the jump rule.</p>
+<h3>The finished layouts at the same scale</h3>
+<div class="key"><span><i class="sw" style="background:var(--h)"></i>Adder gates</span><span><i class="sw" style="background:var(--l)"></i>Hold cells</span><span><i class="sw" style="background:var(--reg)"></i>Test registers</span><span><i class="sw" style="border:1px solid var(--mut)"></i>Clock, pin and other buffers</span></div>
+<div class="g3" id="lay"></div>
+<p class="n">These are the layouts at 45% packing, the ones that went through DRC and LVS. The registers are only there so that the adder can be timed. A single layout can differ from the 8-layout average. Sklansky’s drawing, for example, has 63 hold cells against an average of 47.</p>
+<h3>Where the MOSFETs are</h3>
+<p>The saving does not come from how we count. Leaving out hold cells, 2-6-14-8 b is still 26% below Sklansky and 2-6-10-12 a is 20% below.</p>
+<figure><div class="key"><span><i class="sw" style="background:var(--h)"></i>As designed</span><span><i class="sw" style="background:var(--j)"></i>Bigger gates and buffers added by the layout tool</span><span><i class="sw" style="background:var(--l)"></i>Hold cells</span></div><div id="stack"></div><figcaption>The three parts add up to the locked MOSFET count.</figcaption></figure></section>
+
+<section id="story"><h2>What we did, in order</h2>
+<ol class="t">
+<li><b>25 December</b><p><strong>Textbook adders.</strong> We measured ripple, Brent-Kung, Han-Carlson, Sklansky and Kogge-Stone. The tool’s settings changed the ranking completely, because the tool rebuilds an adder written in ordinary Verilog. From then on we built adders directly from chip gates.</p></li>
+<li><b>28 December</b><p><strong>Hybrids.</strong> Mayank asked for the best speed with less area. A search program mixed patterns and gave the small and fast hybrids.</p></li>
+<li><b>28 December</b><p><strong>Simpler merges.</strong> Mayank’s idea was to question every step of a merge. This gave a cheaper bottom row (10 MOSFETs per bit instead of 14) and the Lean adders. It also gave a ripple adder that reuses each finished sum bit: 832 MOSFETs as designed, but very slow.</p></li>
+<li><b>28 December</b><p><strong>Audit.</strong> Mayank asked whether the numbers could be trusted. We rebuilt 128 old layouts and found two problems in how results were counted and compared.</p></li>
+<li><b>28 to 29 December</b><p><strong>Jump adders.</strong> Mayank proposed fixing the carry jumps at 2-6-10-12. We raced that against 2-6-14-8. The two patterns tie on speed, and 2-6-14-8 b became the smallest of the fast adders.</p></li>
+<li><b>29 December</b><p><strong>Numbers locked.</strong> We wrote the rules first, then compared all 26 adders on 8 layouts each. These are the numbers in this report.</p></li>
+<li><b>29 December</b><p><strong>Three follow-up checks.</strong> An independent re-run, an explanation of why new searches gave larger adders, and a test of which jump patterns work.</p></li></ol></section>
+
+<section id="proofs"><h2>The proofs</h2>
+<h3>1. The saving shows in every single layout</h3>
+<p>The largest of our 48 jump and hybrid layouts has 1,962 MOSFETs. The smallest of the 40 textbook layouts has 2,010. The two groups never overlap.</p>
+<figure><svg id="st" role="img" aria-label="MOSFET count of every layout for ten adders"></svg><figcaption>Small dots are the 8 layouts of each adder. The vertical mark is their average, the locked number. The axis does not start at zero. Ripple is not drawn (2,440 to 2,636).</figcaption></figure>
+<h3>2. Every adder gives the right answer</h3>
+<ul><li><b>All 26 designs</b> are proven equal to a + b + carry-in for every possible input. This is an exact proof, not a sample.</li>
+<li><b>New for this report:</b> a separately written checker proved the same for all 208 finished layouts, after the tool had resized gates and added buffers. It caught an adder that was broken on purpose.</li>
+<li><b>MOSFET counts:</b> the same checker recounted all 208 layouts, and every count matches the locked table.</li></ul>
+<h3>3. The layouts pass the factory checks</h3>
+<p>One layout of each of the 26 adders (45% packing) had zero DRC errors and zero LVS errors. DRC checks that the shapes can be made. LVS checks that the drawing matches the circuit. All 208 layouts finished with no wiring or antenna errors, and all pass the hold check.</p>
+<h3>4. An independent re-run gave the same result</h3>
+<p>We reinstalled the tools and made 8 new layouts of the 7 most important adders. Every average landed within 2% of the locked one, and 60 of 63 comparisons had the same verdict. The other three sit on the 3% line. Repeating one old layout of each gave identical delay, MOSFETs and area.</p>
+<div class="scroll"><table class="wide"><thead><tr><th class="name">Adder</th><th>Delay, locked</th><th>Delay, new</th><th>MOSFETs, locked</th><th>MOSFETs, new</th><th>Saving vs Sklansky, locked</th><th>Saving, new</th></tr></thead><tbody id="re"></tbody></table></div>
+<p>One verdict changes when all 16 layouts are combined: the small hybrid is then 3.3% slower than the fast hybrid, where the locked set calls it a tie.</p>
+<h3>5. The jump result can be found again</h3>
+<p>The jump adders come from a random search, so the re-run also searched for new ones. Those had 7 to 12% more MOSFETs than the locked ones. The cause was luck in the first search step, which picks which bits are paired. The second step keeps 92% of those pairs, so a poor start stays poor.</p>
+<p>The repaired search tries 8 starts, cleans up the best 4 and keeps the smallest. It never looks at the locked adders. Its six results have 18.5 to 25% fewer MOSFETs than Sklansky, in line with the locked ones.</p>
+<figure><svg id="se" role="img" aria-label="MOSFETs of locked jump adders, single-search adders and repaired-search adders"></svg><figcaption>Each dot is one adder, averaged over 8 layouts. The dashed line is the locked Sklansky average. The new adders are reported separately and are not part of the locked set.</figcaption></figure>
+<h3>6. We looked for our own mistakes and fixed them</h3>
+<p>The audit found that earlier counts left out hold cells, and that one adder had been given an easier clock target. The delays, areas and wire lengths themselves were right: all 128 rebuilt layouts matched exactly.</p>
+<div class="scroll"><table class="tx"><thead><tr><th>What we said before</th><th>Locked result</th></tr></thead><tbody>
+<tr><td>Small hybrid: 1,527 or 1,568 MOSFETs</td><td>1,843, because hold cells now count</td></tr>
+<tr><td>Jump 2-6-14-8: 1,451 MOSFETs. Jump 2-6-10-12: 1,578</td><td>1,764 and 1,790, against 1,890 and 1,793</td></tr>
+<tr><td>Lean fast has 10% less area and 5% fewer MOSFETs than the fast hybrid</td><td>5% less area, and MOSFETs tie</td></tr>
+<tr><td>Lean small 2 has 22% fewer MOSFETs than the small hybrid and is 20% slower</td><td>MOSFETs tie at the same clock target, and it is 12% slower</td></tr>
+<tr><td>Sum-reuse ripple: 832 MOSFETs</td><td>1,386 after layout. 832 is the design before layout</td></tr></tbody></table></div></section>
+
+<section id="rule"><h2>Which jump patterns work</h2>
+<p>We wrote down a rule and five predictions, then tested 36 patterns quickly and laid out 11 new ones, plus one search with no fixed jumps. <strong>The exact jump points matter little if the longest route stays within 7 steps.</strong> Ten patterns with 5 to 7 steps averaged 1,852 MOSFETs. Three patterns with 8 or 9 steps averaged 2,111, which is 14% more.</p>
+<p>To count steps, start at 1. For a jump of W bits, take the larger of the current count and log₂ W rounded up, then add 1.</p>
+<figure><div class="key"><span><i class="sw" style="background:var(--j)"></i>5 to 7 steps</span><span><i class="sw" style="background:var(--t)"></i>8 or 9 steps</span><span><i class="sw" style="background:var(--l)"></i>No fixed jumps</span></div><div id="ru"></div><figcaption>MOSFETs after layout, averaged over 8 layouts. The two marked * average 24 layouts from the three repaired searches, so they differ slightly from the locked values.</figcaption></figure>
+<ul><li><b>Order matters.</b> With the same four jump sizes, 12-10-6-2 needs 12% more MOSFETs than 2-6-10-12, and 10-2-12-6 needs 20% more. All three tie on speed. The search pays for the lost time with bigger gates and more merges.</li>
+<li><b>There is no single best pattern.</b> Repeating the search on 2-6-14-8 alone gave 1,718 to 1,870 MOSFETs, about as wide as most differences inside the good group.</li>
+<li><b>Fixing the jumps is not required.</b> One search without fixed jumps gave 1,759. It started from a Sklansky-like pattern, so it does not independently support the rule.</li>
+<li><b>The predictions:</b> three held, one held in part (7 steps cost nothing extra) and one is not settled (whether two or three wide jumps cost more).</li></ul>
+<p>Blocks that grow are a published idea (Guyot, Hochet and Muller, 1987, and later work). What this study adds is the measurement in finished layouts. The test itself is in <a href="../../../4_jump_point_rule/">4_jump_point_rule</a>.</p></section>
+
+<section id="table"><h2>All 26 adders, the locked table</h2>
+<p>Sorted from fastest to slowest. Every value is the average of 8 layouts at a 3.6 ns clock target. Quote the delay, MOSFET and area columns.</p>
+<div class="scroll"><table class="wide"><thead><tr><th class="name">Adder</th><th>Delay, ns</th><th>Fastest to slowest layout, ns</th><th>MOSFETs</th><th>Area, µm²</th><th>MOSFETs without hold cells</th><th>Area without hold cells, µm²</th><th>MOSFETs as designed</th></tr></thead><tbody id="all"></tbody></table></div>
+<h3>The rules behind it</h3>
+<ul><li>All adders are 32-bit, in the open sky130 library, made with LibreLane 3.0.17 and the same settings. The layouts are packed to 41 to 48%, and none was dropped.</li>
+<li>Delay is read after routing at the slowest corner: 100 °C and 1.60 V.</li>
+<li>The 3.6 ns target is meant to be just out of reach. All 208 layouts miss it at the slowest corner. An easy target would hide the real speed, because the tool stops improving once it meets it.</li></ul></section>
+
+<section id="limits"><h2>What this does not prove</h2>
+<ul><li><b>Adder alone.</b> None of our new adders has been placed inside the full ALU. Wires and neighbouring logic there may change the order and the number of hold cells.</li>
+<li><b>One setup.</b> One clock target, one width and one chip library. The 7-step limit should move with the clock.</li>
+<li><b>Related designs.</b> The locked jump adders and several Lean adders grew out of the same search history, so they are not independent discoveries. The repaired search is the independent support.</li>
+<li><b>Sklansky varies.</b> Four of its layouts got about twice as many hold cells as the other four. Against only its four smallest layouts (2,173 on average), 2-6-14-8 b still saves 19%.</li>
+<li><b>Same tools.</b> The re-run used the same layout and timing programs, so a fault inside them would not show.</li>
+<li><b>Not measured:</b> power under a real workload, and a real manufactured chip.</li></ul>
+<h3>Mismatches found while writing this report</h3>
+<p>None of these changes a locked number. They are listed so that nobody trips over them.</p>
+<ul><li><b>The 12 to 20% cost of a bad order</b> uses the repaired-search average for 2-6-10-12 (1,805). Against the two locked 2-6-10-12 adders (1,842 on average) it is 10 to 17%.</li>
+<li><b>The re-run page is out of date on one point.</b> It says the 18 to 23% saving belongs only to those specific designs. The search repair, done later the same day, showed that new adders can reach it too.</li>
+<li><b>The 28 December MOSFET page</b> lists Sklansky at 1,700, Han-Carlson at 1,640, Kogge-Stone at 2,114 and Brent-Kung at 1,398 before layout. Those are earlier versions with other gate sizes. The locked set uses 1,754, 1,734, 2,162 and 1,512.</li>
+<li><b>A missing log.</b> The locked rules say one layout of each adder also passed 20,000 test additions. That is recorded in the notes, but I found no saved log. The exact proof above covers the same question more strongly.</li></ul>
+<h3>Next step</h3><p>The open question is whether the saving survives inside the full ALU. That is planned as a separate project.</p>
+<h3>Sources</h3>
+<ul><li><a href="../../../1_locked_26_adders/final_table.csv">Final adder numbers</a>, the locked set</li><li><a href="../../../6_independent_rerun/comparison.txt">Independent re-run of the top adders</a></li><li><a href="../../../4_jump_point_rule/">Where the carry should jump</a></li><li><a href="../../../archive/audit_28Dec/recount.csv">Adder results audit</a></li><li>Project files: alu_research/FINAL_adder_numbers, rerun_29Dec, search_variation_29Dec, jump_points_29Dec and full_report_30Dec</li></ul></section>
+</main><div id="tip"></div>
+<script>{
+const T=/*T*/,$=i=>document.getElementById(i),by=Object.fromEntries(T.map(t=>[t.k,t])),f=n=>n.toLocaleString('en-US'),C={j:'var(--j)',h:'var(--h)',l:'var(--l)',t:'var(--t)'};
+const X=(x,y,t,a='start',c='')=>`<text x="${x}" y="${y}" text-anchor="${a}" ${c}>${t}</text>`,tp=t=>`data-t="${t}"`;
+$('key').innerHTML=[['j','Jump adders'],['h','Hybrids'],['l','Lean and other variants'],['t','Textbook adders']].map(k=>`<span><i class="sw" style="background:${C[k[0]]}"></i>${k[1]}</span>`).join('');
+const pc=x=>(x>0?'+':'−')+Math.abs(x).toFixed(0)+'%';
+const V=/*V*/;
+$('vs').innerHTML=V.map(r=>`<tr><td class="name">${r.n}</td><td>${r.s}<i>${r.d>0?'+':'−'}${Math.abs(r.d).toFixed(1)}%</i></td>`+[r.m,r.a,r.hc,r.ks,r.bk].map((c,i)=>`<td>${pc(c[0])}${i==1?'':`<i>${pc(c[1])} to ${pc(c[2])}</i>`}</td>`).join('')+'</tr>').join('');
+$('re').innerHTML=[['Jump 2-6-14-8, a','3.88','3.88','1,790','1,808','22.0%','20.4%'],['Jump 2-6-14-8, b','3.87','3.92','1,764','1,764','23.1%','22.4%'],['Jump 2-6-10-12, a','3.88','3.89','1,793','1,803','21.8%','20.7%'],['Jump 2-6-10-12, b','3.87','3.89','1,890','1,884','17.6%','17.1%'],['Small hybrid','3.96','3.95','1,843','1,841','19.7%','19.0%'],['Fast hybrid','3.85','3.80','1,928','1,936','16.0%','14.8%'],['Sklansky','3.99','3.92','2,294','2,272','','']].map(r=>'<tr>'+r.map((c,i)=>`<td${i?'':' class="name"'}>${c}</td>`).join('')+'</tr>').join('');
+$('all').innerHTML=T.map(t=>`<tr><td class="name"><i class="sw" style="display:inline-block;background:${C[t.f]}"></i>${t.n}</td><td>${t.d.toFixed(2)}</td><td>${(+t.lo).toFixed(2)} to ${(+t.hi).toFixed(2)}</td><td><b>${f(t.m)}</b></td><td>${f(t.a)}</td><td>${f(t.mw)}</td><td>${f(t.aw)}</td><td>${f(t.pre)}</td></tr>`).join('');
+$('stack').innerHTML=['jump_14_8_b','jump_10_12_a','hybrid_small','hybrid_fast','bk_sized','sk_sized','hc_sized','ks_sized'].map(k=>{const t=by[k],w=v=>`calc((100% - 4em)*${v/2609})`;return`<div class="bar"><div>${t.n}</div><div style="gap:2px">${[[t.pre,'h','As designed'],[t.mw-t.pre,'j','Added by the tool'],[t.m-t.mw,'l','Hold cells']].map(q=>`<s style="width:${w(q[0])};background:var(--${q[1]})" ${tp(`${t.n}. ${q[2]}: ${f(q[0])} MOSFETs`)}></s>`).join('')}<span>&nbsp;${f(t.m)}</span></div></div>`}).join('');
+const J=[['2-4-8-16',5,1871],['2-6-10-12 *',6,1805],['2-4-8-8-8',6,1810],['6-10-14',6,1816],['2-6-14-8 *',6,1817],['2-4-10-14',6,1832],['2-4-6-8-10',6,1894],['4-6-10-10',6,1894],['14-16',6,1926],['8-8-8-6',7,1852],['12-10-6-2',8,2027],['10-2-12-6',8,2163],['2-4-4-4-4-4-4-4',9,2144],['No fixed jumps',0,1759]];
+$('ru').innerHTML=J.map(r=>`<div class="bar"><div>${r[0]}</div><div><s style="width:calc((100% - 9em)*${r[2]/2163});background:var(--${r[1]>7?'t':r[1]?'j':'l'})"></s><span>${f(r[2])}${r[1]?`, ${r[1]} steps`:''}</span></div></div>`).join('');
+const scat=()=>{const s=$('sc'),W=s.clientWidth,sm=W<620,H=sm?420:470,L=46,R=14,B=44,x0=3.8,x1=4.5,y0=1700,y1=2700,x=v=>L+(v-x0)/(x1-x0)*(W-L-R),y=v=>H-B-(v-y0)/(y1-y0)*(H-B-16);let o='';
+for(let v=1800;v<=2600;v+=200)o+=`<path d="M${L} ${y(v)}H${W-R}" stroke="var(--line)"/>`+X(L-8,y(v)+4,f(v),'end','class="m"');for(let v=3.8;v<4.55;v+=.1)o+=X(x(v),H-B+18,v.toFixed(1),'middle','class="m"');
+o+=X(L,12,'MOSFETs')+X(W-R,H-6,'Delay, ns','end');const lb={sk_sized:['Sklansky',10,4,0],hc_sized:['Han-Carlson',-10,4,1],ks_sized:['Kogge-Stone',10,4,0],bk_sized:['Brent-Kung',10,4,0],hybrid_fast:['Fast hybrid',-6,-12,0],hybrid_small:['Small hybrid',10,sm?22:4,0],jump_14_8_b:['Jump 2-6-14-8 b',4,24,0]};if(W>900)lb.jump_10_12_a=['Jump 2-6-10-12 a',11,4,0];
+T.filter(t=>t.d<4.5).sort((a,b)=>'ltjh'.indexOf(a.f)-'ltjh'.indexOf(b.f)).concat(T.filter(t=>t.f=='j')).forEach(t=>{o+=`<circle cx="${x(t.d)}" cy="${y(t.m)}" r="${t.f=='l'?5:7}" fill="${C[t.f]}" stroke="var(--bg)" stroke-width="2" ${tp(`${t.n}: ${t.d.toFixed(2)} ns, ${f(t.m)} MOSFETs, ${f(t.a)} µm²`)}/>`});
+for(const k in lb){const t=by[k],l=lb[k];o+=X(x(t.d)+l[1],y(t.m)+l[2],l[0],l[3]?'end':'start','style="font-weight:700;paint-order:stroke;stroke:var(--bg);stroke-width:4px"')}
+s.setAttribute('height',H);s.setAttribute('viewBox',`0 0 ${W} ${H}`);s.innerHTML=o};
+const strip=(id,rows,a,b,ref)=>{const s=$(id),W=s.clientWidth,sm=W<560,L=sm?20:190,rh=sm?46:32,H=rows.length*rh+34,x=v=>L+(v-a)/(b-a)*(W-L-22);let o='';for(let v=Math.ceil(a/200)*200;v<=b;v+=200)o+=`<path d="M${x(v)} 0V${H-28}" stroke="var(--line)"/>`+X(x(v),H-10,f(v),'middle','class="m"');
+if(ref)o+=`<path d="M${x(ref)} 0V${H-28}" stroke="var(--ink)" stroke-width="1.5" stroke-dasharray="5 4"/>`;
+rows.forEach((r,i)=>{const y=i*rh+(sm?30:rh/2);o+=X(0,sm?y-13:y+4,r.n);if(r.m)o+=`<path d="M${x(r.m)} ${y-10}v20" stroke="var(--ink)" stroke-width="3"/>`;r.v.forEach(v=>o+=`<circle cx="${x(v)}" cy="${y}" r="${r.r||5}" fill="${C[r.f]}" fill-opacity=".8" stroke="var(--bg)" ${tp(`${r.n}: ${f(v)} MOSFETs`)}/>`)});s.setAttribute('height',H);s.setAttribute('viewBox',`0 0 ${W} ${H}`);s.innerHTML=o};
+const P=[['2-6-14-8',[2,6,14,8]],['2-6-10-12',[2,6,10,12]],['12-10-6-2',[12,10,6,2]]];
+const arc=()=>{const s=$('arc'),W=s.clientWidth,sm=W<620,rh=sm?150:150,L=sm?14:110,x=b=>W-22-b/30*(W-L-38);let o='';P.forEach((p,i)=>{const y=i*rh+rh-34,c=i==2?'var(--t)':'var(--j)';let b=0,t=1;const st=[[0,1]];o+=X(sm?0:0,sm?i*rh+14:y+5,p[0],'start','style="font-weight:700;font-size:16px"');for(let k=0;k<30;k++)o+=`<rect x="${x(k+1)+1}" y="${y-5}" width="${Math.max(1,x(k)-x(k+1)-2)}" height="10" fill="var(--reg)"/>`;
+p[1].forEach(w=>{const n=b+w,h=Math.min(sm?66:88,16+w*4.6);o+=`<path d="M${x(b)} ${y-10}C${x(b)} ${y-10-h*1.25} ${x(n)} ${y-10-h*1.25} ${x(n)} ${y-14}" fill="none" stroke="${c}" stroke-width="3"/>`+(w>2||!sm?X((x(b)+x(n))/2,y-16-h*.94,w>2?w+' bits':w,'middle'):'');t=Math.max(t,Math.ceil(Math.log2(w)))+1;b=n;st.push([b,t])});
+st.forEach(q=>o+=`<circle cx="${x(q[0])}" cy="${y}" r="12" fill="${c}" stroke="var(--bg)" stroke-width="2"/>`+X(x(q[0]),y+5,q[1],'middle','style="fill:var(--bg);font-weight:700"')+X(x(q[0]),y+27,(sm?'':'bit ')+q[0],'middle','class="m"'))});s.setAttribute('height',P.length*rh);s.setAttribute('viewBox',`0 0 ${W} ${P.length*rh}`);s.innerHTML=o};
+const N={jump_14_8_b:'Jump 2-6-14-8 b',jump_10_12_a:'Jump 2-6-10-12 a',hybrid_small:'Small hybrid',sk_sized:'Sklansky',hc_sized:'Han-Carlson',ks_sized:'Kogge-Stone'};
+const D=/*D*/null;const draw=d=>{$('net').innerHTML=Object.keys(N).map(k=>{const g=d.g[k],G=g.n,cw=11,rh=22,oc={},pos=G.map(q=>{const a=q[1]+'_'+q[2];return[q,oc[a]=(oc[a]||0)+1,a]}).map(([q,i,a])=>[8+(31-q[1])*cw+cw/2+(i-1-(oc[a]-1)/2)*4.6,q[2]*rh-8]),ok=q=>'gci'.includes(q[0]),S=new Set(g.p);let e='',c='',n=0;
+G.forEach((q,i)=>{if(!ok(q))return;n++;q[3].forEach(j=>{if(ok(G[j]))e+=`M${pos[j]}L${pos[i]}`});c+=`<circle cx="${pos[i][0]}" cy="${pos[i][1]}" r="${S.has(i)?4.4:3.2}" fill="var(--${S.has(i)?'j':'h'})"/>`});
+const r=g.p.map(i=>pos[i]).reverse();return`<figure style="margin:0"><b>${N[k]}</b>: ${n} carry gates<svg viewBox="0 0 368 254" role="img" aria-label="Carry gates of ${N[k]}"><path d="${e}" fill="none" stroke="var(--ink)" stroke-opacity=".25"/><path d="M${r.join('L')}" fill="none" stroke="var(--j)" stroke-width="2.6"/>${c}${X(8,252,'bit 31','start','class="m"')+X(360,252,'bit 0','end','class="m"')}</svg></figure>`}).join('');
+$('lay').innerHTML=Object.keys(N).map(k=>{const q=d.l[k],[,,w,h]=q.die,F=['var(--reg)','var(--l)','none','var(--h)'];return`<figure style="margin:0"><b>${N[k]}</b><svg viewBox="0 0 106 116.5" role="img" aria-label="Placed cells of ${N[k]}"><rect width="${w}" height="${h}" fill="var(--soft)"/>${q.cells.map(c=>`<rect x="${c[1]+.06}" y="${(h-c[2]-2.64).toFixed(1)}" width="${(c[3]-.12).toFixed(2)}" height="2.5" fill="${F[c[0]]}"${c[0]==2?' stroke="var(--mut)" stroke-width=".15"':''}/>`).join('')}</svg></figure>`}).join('')};
+const all=()=>{scat();arc();strip('st',['jump_14_8_b','jump_14_8_a','jump_10_12_a','jump_10_12_b','hybrid_small','hybrid_fast','bk_sized','sk_sized','hc_sized','ks_sized'].map(k=>({n:by[k].n,f:by[k].f,m:by[k].m,v:by[k].v.map(q=>q[0])})),1600,2700);
+strip('se',[['2-6-14-8, locked',[1790,1764],'j'],['2-6-14-8, single search',[1938,1967],'t'],['2-6-14-8, repaired search',[1718,1862,1870],'h'],['2-6-10-12, locked',[1793,1890],'j'],['2-6-10-12, single search',[2000,2065],'t'],['2-6-10-12, repaired search',[1826,1826,1763],'h']].map(r=>({n:r[0],v:r[1],f:r[2],r:7})),1600,2400,2294)};
+const ro=new ResizeObserver(all);ro.observe($('sc'));all();
+if(D)draw(D);else fetch('draw.json').then(r=>r.json()).then(draw).catch(()=>{$('net').textContent=$('lay').textContent='The drawing data did not load. Please reload the page.'});
+const tip=$('tip');document.addEventListener('pointermove',e=>{const t=e.target.dataset&&e.target.dataset.t;tip.style.display=t?'block':'none';if(t){tip.textContent=t;tip.style.left=Math.min(e.clientX+12,innerWidth-270)+'px';tip.style.top=(e.clientY+16)+'px'}});
+}</script></body></html>

@@ -1,0 +1,2 @@
+start fair/sk_5.p7.v: 274 gates 1592 mos 1449 um2 3.465 ns
+x T 3.36 est 3.359 gates 225 mos 1476 area 1290 iters 2000000 acc 87880 back 1 check OK | a21o:5 a21oi:23 and2:2 inv:6 nand2:41 nand2b:2 nor2:29 nor2b:4 o21a:8 o21ai:62 or2:5 xnor2:24 xor2:14

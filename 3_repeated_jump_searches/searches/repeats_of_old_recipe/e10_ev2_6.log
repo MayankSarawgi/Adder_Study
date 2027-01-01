@@ -1,0 +1,3 @@
+e10_ev2_6 T 3.45 nodes 76 depth 7 est 3.443 mos 1580 area 1460 cost 2027 iters 80000
+start e/e10_ev2_6.start.v: 277 gates 1580 mos 1460 um2 3.486 ns
+e10_ev2_6 T 3.36 est 3.359 gates 242 mos 1532 area 1350 iters 2000000 acc 88117 back 0 check OK | a21o:6 a21oi:25 and2:2 inv:16 nand2:40 nand2b:6 nor2:42 nor2b:4 o21a:3 o21ai:62 or2:1 xnor2:24 xor2:11

@@ -1,0 +1,1 @@
+module op16_reg_1word(input clk,input m,input [15:0] a,b,output [15:0] y); reg [15:0] q; always @(posedge clk) q<=a; assign y=q; endmodule

@@ -1,0 +1,137 @@
+group,design,utilisation,delay_ns,mosfets_as_reported,area_as_reported,hold_cells,mosfets_with_hold_cells,area_with_hold_cells,worst_hold_ns
+"merges page, two-corner recipe",lean_fast,41,3.818,1616,1360,36,1904,1720.4,0.1026
+"merges page, two-corner recipe",lean_fast,42,3.877,1608,1355,36,1896,1715.4,0.1066
+"merges page, two-corner recipe",lean_fast,43,3.813,1608,1356,37,1904,1726.7,0.1074
+"merges page, two-corner recipe",lean_fast,44,3.773,1590,1341,37,1886,1711.6,0.1087
+"merges page, two-corner recipe",lean_fast,45,3.81,1620,1361,33,1884,1691.6,0.0865
+"merges page, two-corner recipe",lean_fast,46,3.967,1506,1289,40,1826,1689.1,0.1062
+"merges page, two-corner recipe",lean_fast,47,4.138,1646,1379,35,1926,1729.2,0.089
+"merges page, two-corner recipe",lean_fast,48,3.911,1602,1350,33,1866,1680.4,0.1025
+"merges page, two-corner recipe",lean_c,41,3.948,1518,1292,34,1790,1632.8,0.1064
+"merges page, two-corner recipe",lean_c,42,3.894,1576,1331,35,1856,1681.6,0.0898
+"merges page, two-corner recipe",lean_c,43,3.968,1494,1277,36,1782,1637.8,0.1099
+"merges page, two-corner recipe",lean_c,44,3.984,1496,1277,34,1768,1617.8,0.0982
+"merges page, two-corner recipe",lean_c,45,3.958,1516,1291,34,1788,1631.6,0.1104
+"merges page, two-corner recipe",lean_c,46,4.157,1510,1282,34,1782,1622.8,0.1125
+"merges page, two-corner recipe",lean_c,47,4.011,1456,1250,34,1728,1590.3,0.0844
+"merges page, two-corner recipe",lean_c,48,4.01,1502,1280,34,1774,1620.3,0.1056
+"merges page, two-corner recipe",hybrid_small,41,3.947,1564,1416,38,1868,1796.7,0.1083
+"merges page, two-corner recipe",hybrid_small,42,3.917,1578,1425,34,1850,1765.4,0.1116
+"merges page, two-corner recipe",hybrid_small,43,3.91,1568,1419,34,1840,1759.2,0.1103
+"merges page, two-corner recipe",hybrid_small,44,3.956,1564,1419,31,1812,1729.2,0.1049
+"merges page, two-corner recipe",hybrid_small,45,3.907,1586,1431,34,1858,1771.7,0.1153
+"merges page, two-corner recipe",hybrid_small,46,4.097,1576,1426,38,1880,1806.7,0.1122
+"merges page, two-corner recipe",hybrid_small,47,4.004,1552,1409,33,1816,1739.2,0.109
+"merges page, two-corner recipe",hybrid_small,48,3.954,1558,1414,33,1822,1744.2,0.1095
+"merges page, two-corner recipe",hybrid_fast,41,3.918,1682,1498,29,1914,1788.0,0.104
+"merges page, two-corner recipe",hybrid_fast,42,3.766,1682,1498,29,1914,1788.0,0.1053
+"merges page, two-corner recipe",hybrid_fast,43,3.821,1690,1503,34,1962,1843.0,0.1101
+"merges page, two-corner recipe",hybrid_fast,44,3.829,1690,1503,30,1930,1803.0,0.1036
+"merges page, two-corner recipe",hybrid_fast,45,3.797,1682,1498,29,1914,1788.0,0.1071
+"merges page, two-corner recipe",hybrid_fast,46,3.809,1682,1498,32,1938,1818.0,0.1002
+"merges page, two-corner recipe",hybrid_fast,47,3.835,1676,1494,29,1908,1784.2,0.0956
+"merges page, two-corner recipe",hybrid_fast,48,4.017,1682,1499,33,1946,1829.3,0.1063
+"merges page, two-corner recipe",step_2,41,4.483,1230,1070,44,1582,1510.2,0.1015
+"merges page, two-corner recipe",step_2,42,4.62,1222,1065,48,1606,1545.2,0.1116
+"merges page, two-corner recipe",step_2,43,4.663,1206,1056,30,1446,1356.3,0.0692
+"merges page, two-corner recipe",step_2,44,4.679,1222,1065,45,1582,1515.2,0.0967
+"merges page, two-corner recipe",step_2,45,4.867,1234,1076,44,1586,1516.5,0.1021
+"merges page, two-corner recipe",step_2,46,4.843,1218,1065,47,1594,1535.2,0.1107
+"merges page, two-corner recipe",step_2,47,4.932,1228,1071,45,1588,1521.5,0.1121
+"merges page, two-corner recipe",step_2,48,4.794,1238,1077,42,1574,1497.7,0.0898
+NEW: same 4.2 ns target as Lean small 2,hybrid_small,41,4.264,1464,1351,40,1784,1751.7,0.114
+NEW: same 4.2 ns target as Lean small 2,hybrid_small,42,4.424,1464,1351,42,1800,1771.7,0.1198
+NEW: same 4.2 ns target as Lean small 2,hybrid_small,43,4.221,1464,1351,41,1792,1761.7,0.1149
+NEW: same 4.2 ns target as Lean small 2,hybrid_small,44,4.402,1464,1351,41,1792,1761.7,0.1149
+NEW: same 4.2 ns target as Lean small 2,hybrid_small,45,4.246,1464,1351,40,1784,1751.7,0.1186
+NEW: same 4.2 ns target as Lean small 2,hybrid_small,46,4.292,1464,1351,37,1760,1721.7,0.1086
+NEW: same 4.2 ns target as Lean small 2,hybrid_small,47,4.389,1464,1351,38,1768,1731.7,0.1066
+NEW: same 4.2 ns target as Lean small 2,hybrid_small,48,4.312,1464,1351,37,1760,1721.7,0.1103
+jump test,jump_10_12_b,42,3.833,1636,1400,35,1916,1750.4,0.1059
+jump test,jump_10_12_b,44,3.826,1608,1378,35,1888,1727.9,0.1074
+jump test,jump_10_12_b,46,3.939,1568,1345,35,1848,1695.4,0.085
+jump test,jump_10_12_b,48,3.882,1624,1388,36,1912,1747.9,0.1109
+jump test,jump_10_12_a,42,3.798,1586,1379,32,1842,1699.1,0.1014
+jump test,jump_10_12_a,44,3.875,1480,1310,33,1744,1640.3,0.0887
+jump test,jump_10_12_a,46,3.901,1492,1319,33,1756,1649.1,0.101
+jump test,jump_10_12_a,48,3.985,1630,1409,34,1902,1749.2,0.1014
+jump test,jump_14_8_a,42,3.845,1462,1272,41,1790,1682.9,0.0955
+jump test,jump_14_8_a,44,3.793,1500,1297,41,1828,1707.9,0.0877
+jump test,jump_14_8_a,46,3.922,1470,1275,37,1766,1645.3,0.1052
+jump test,jump_14_8_a,48,3.918,1482,1285,37,1778,1655.3,0.1064
+jump test,jump_14_8_b,42,3.854,1470,1267,44,1822,1707.9,0.1083
+jump test,jump_14_8_b,44,3.806,1402,1225,29,1634,1515.2,0.0812
+jump test,jump_14_8_b,46,3.892,1420,1235,48,1804,1715.4,0.1121
+jump test,jump_14_8_b,48,3.95,1402,1225,47,1778,1695.4,0.1171
+"hybrid page, slow-corner recipe",hybrid_small,42,3.898,1540,1405,0,1540,1405.1,0.0051
+"hybrid page, slow-corner recipe",hybrid_small,45,3.9,1530,1399,0,1530,1398.8,0.0034
+"hybrid page, slow-corner recipe",hybrid_small,48,3.858,1512,1388,0,1512,1387.6,0.004
+"hybrid page, slow-corner recipe",hybrid_fast,42,3.762,1672,1493,0,1672,1492.7,-0.0039
+"hybrid page, slow-corner recipe",hybrid_fast,45,3.751,1682,1499,0,1682,1498.9,-0.0073
+"hybrid page, slow-corner recipe",hybrid_fast,48,3.845,1678,1498,0,1678,1497.7,-0.0002
+"hybrid page, slow-corner recipe",hc_sized,42,4.028,1914,1642,0,1914,1641.6,0.0132
+"hybrid page, slow-corner recipe",hc_sized,45,3.927,1966,1670,0,1966,1670.4,0.0103
+"hybrid page, slow-corner recipe",hc_sized,48,3.903,1984,1689,0,1984,1689.1,0.0564
+"hybrid page, slow-corner recipe",sk_sized,42,3.969,1882,1664,0,1882,1664.1,0.0047
+"hybrid page, slow-corner recipe",sk_sized,45,3.875,1898,1675,0,1898,1675.4,0.0469
+"hybrid page, slow-corner recipe",sk_sized,48,4.022,1884,1665,0,1884,1665.3,0.0634
+"hybrid page, slow-corner recipe",addm_ks,42,3.862,2302,1979,0,2302,1979.4,0.0061
+"hybrid page, slow-corner recipe",addm_ks,45,3.892,2314,1987,0,2314,1986.9,0.0247
+"hybrid page, slow-corner recipe",addm_ks,48,4.034,2262,1953,0,2262,1953.1,0.0194
+"hybrid page, slow-corner recipe",bk_sized,42,4.166,1696,1448,0,1696,1447.6,0.0649
+"hybrid page, slow-corner recipe",bk_sized,45,4.212,1688,1441,0,1688,1441.4,0.0644
+"hybrid page, slow-corner recipe",bk_sized,48,4.227,1698,1449,0,1698,1448.9,0.0545
+"hybrid page, slow-corner recipe",sk_shared_xor,42,3.814,1800,1610,0,1800,1610.3,-0.0034
+"hybrid page, slow-corner recipe",sk_shared_xor,45,3.928,1820,1620,0,1820,1620.3,0.0732
+"hybrid page, slow-corner recipe",sk_shared_xor,48,3.957,1738,1570,0,1738,1570.3,0.0034
+"hybrid page, slow-corner recipe",sk_on_odd_bits,42,3.958,1670,1463,0,1670,1462.7,0.0141
+"hybrid page, slow-corner recipe",sk_on_odd_bits,45,3.97,1680,1468,0,1680,1467.7,0.0687
+"hybrid page, slow-corner recipe",sk_on_odd_bits,48,4.037,1664,1459,0,1664,1458.9,0.0746
+"hybrid page, slow-corner recipe",ks_sized,42,4.007,2178,1911,0,2178,1910.6,0.0057
+"hybrid page, slow-corner recipe",ks_sized,45,4.035,2192,1919,0,2192,1919.3,0.0001
+"hybrid page, slow-corner recipe",ks_sized,48,4.008,2180,1912,0,2180,1911.8,0.0009
+"merges page, two-corner recipe",sk_sized,41,3.939,1918,1684,32,2174,2004.4,0.0881
+"merges page, two-corner recipe",sk_sized,42,3.906,1920,1680,32,2176,2000.7,0.0788
+"merges page, two-corner recipe",sk_sized,43,3.921,1904,1670,31,2152,1980.6,0.0837
+"merges page, two-corner recipe",sk_sized,44,3.964,1904,1670,58,2368,2250.9,0.0945
+"merges page, two-corner recipe",sk_sized,45,3.921,1944,1698,63,2448,2328.5,0.1095
+"merges page, two-corner recipe",sk_sized,46,3.971,1932,1689,32,2188,2009.4,0.0778
+"merges page, two-corner recipe",sk_sized,47,3.951,1898,1667,67,2434,2337.2,0.1249
+"merges page, two-corner recipe",sk_sized,48,4.377,1926,1687,61,2414,2297.2,0.1157
+"merges page, two-corner recipe",lean_a,42,4.015,1520,1277,34,1792,1617.8,0.0847
+"merges page, two-corner recipe",lean_a,45,4.034,1564,1305,33,1828,1635.3,0.1025
+"merges page, two-corner recipe",lean_a,48,4.101,1614,1335,33,1878,1665.3,0.1117
+"merges page, two-corner recipe",lean_b,42,3.964,1552,1319,34,1824,1659.1,0.0971
+"merges page, two-corner recipe",lean_b,45,4.042,1450,1249,41,1778,1659.1,0.113
+"merges page, two-corner recipe",lean_b,48,4.291,1582,1338,32,1838,1657.8,0.0987
+"merges page, two-corner recipe",lean_d,42,3.881,1520,1301,34,1792,1641.6,0.0852
+"merges page, two-corner recipe",lean_d,45,4.036,1512,1295,31,1760,1605.3,0.0839
+"merges page, two-corner recipe",lean_d,48,4.045,1554,1324,37,1850,1694.1,0.1098
+"merges page, two-corner recipe",lean_e,42,3.765,1648,1385,30,1888,1685.4,0.088
+"merges page, two-corner recipe",lean_e,45,3.876,1656,1390,36,1944,1750.4,0.0836
+"merges page, two-corner recipe",lean_e,48,3.997,1584,1344,38,1888,1724.2,0.1057
+"merges page, two-corner recipe",lean_mix,42,4.058,1658,1400,41,1986,1810.5,0.0919
+"merges page, two-corner recipe",lean_mix,45,4.148,1674,1413,44,2026,1853.0,0.1004
+"merges page, two-corner recipe",lean_mix,48,4.121,1642,1393,39,1954,1783.0,0.0935
+"merges page, two-corner recipe",bk_sized,42,4.345,1700,1445,32,1956,1765.4,0.0883
+"merges page, two-corner recipe",bk_sized,45,4.231,1718,1455,46,2086,1915.6,0.0901
+"merges page, two-corner recipe",bk_sized,48,4.416,1710,1451,65,2230,2102.0,0.1066
+"merges page, two-corner recipe",step_1,42,4.578,1448,1220,42,1784,1640.3,0.1061
+"merges page, two-corner recipe",step_1,45,4.664,1408,1189,42,1744,1609.0,0.0988
+"merges page, two-corner recipe",step_1,48,4.453,1440,1212,40,1760,1612.8,0.1066
+"merges page, two-corner recipe",step_3,42,4.962,1112,983,46,1480,1443.9,0.1144
+"merges page, two-corner recipe",step_3,45,4.959,1124,993,45,1484,1443.9,0.1122
+"merges page, two-corner recipe",step_3,48,5.431,1118,988,47,1494,1458.9,0.1133
+"merges page, two-corner recipe",step_4,42,6.352,1104,968,50,1504,1468.9,0.0948
+"merges page, two-corner recipe",step_4,45,5.869,1104,968,46,1472,1428.9,0.0878
+"merges page, two-corner recipe",step_4,48,6.263,1104,968,48,1488,1448.9,0.1025
+"merges page, two-corner recipe",addm_ripple,42,13.847,1854,1498,75,2454,2248.4,0.1184
+"merges page, two-corner recipe",addm_ripple,45,14.217,1872,1513,76,2480,2273.4,0.1353
+"merges page, two-corner recipe",addm_ripple,48,14.944,1866,1508,75,2466,2258.4,0.123
+"merges page, two-corner recipe",smallest,42,19.558,898,841,84,1570,1681.6,0.1244
+"merges page, two-corner recipe",smallest,45,21.061,898,841,78,1522,1621.6,0.1106
+"merges page, two-corner recipe",smallest,48,22.914,898,841,78,1522,1621.6,0.118
+"merges page, two-corner recipe",tiny,42,23.485,832,721,85,1512,1571.5,0.1234
+"merges page, two-corner recipe",tiny,45,23.711,832,721,77,1448,1491.4,0.1113
+"merges page, two-corner recipe",tiny,48,24.612,832,721,75,1432,1471.4,0.1274
+"hybrid page, slow-corner recipe",addm_ripple,45,13.064,1908,1546,0,1908,1546.5,0.042

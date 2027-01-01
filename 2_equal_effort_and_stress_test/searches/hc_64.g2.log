@@ -1,0 +1,2 @@
+start wd/hc_64.p2.v: 556 gates 3382 mos 2939 um2 4.481 ns
+x T 4.00 est 4.000 gates 525 mos 3396 area 2893 iters 1200000 acc 46030 back 1 check OK | a21o:3 a21oi:74 inv:16 nand2:115 nor2:80 nor2b:1 o21a:1 o21ai:166 xnor2:46 xor2:23

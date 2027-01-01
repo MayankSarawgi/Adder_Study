@@ -1,0 +1,2 @@
+start f/r10_3.p4.v: 247 gates 1448 mos 1324 um2 3.456 ns
+x T 3.36 est 3.358 gates 222 mos 1372 area 1225 iters 2000000 acc 94999 back 0 check OK | a21o:12 a21oi:23 and2:5 inv:8 nand2:43 nand2b:1 nor2:33 nor2b:2 o21a:5 o21ai:51 or2:5 xnor2:20 xor2:14

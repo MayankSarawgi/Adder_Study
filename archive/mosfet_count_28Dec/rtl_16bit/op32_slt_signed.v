@@ -1,0 +1,1 @@
+module op32_slt_signed(input clk,input m,input [31:0] a,b,output [31:0] y); assign y=$signed(a)<$signed(b); endmodule

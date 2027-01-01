@@ -1,0 +1,3 @@
+two G_addm_ripple_45 addm_ripple hv/addm_ripple.v 3.6 45
+two G_smallest_45 smallest sv/smallest.v 3.6 45
+two G_tiny_45 tiny sv/tiny.v 3.6 45

@@ -1,0 +1,2 @@
+start wd/free_64.p4.v: 598 gates 3344 mos 3098 um2 4.385 ns
+x T 4.00 est 3.995 gates 478 mos 2944 area 2609 iters 1200000 acc 52712 back 1 check OK | a21o:8 a21oi:60 and2:7 inv:28 nand2:85 nand2b:2 nor2:78 nor2b:8 o21a:16 o21ai:113 or2:1 xnor2:33 xor2:39

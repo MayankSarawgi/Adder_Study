@@ -1,0 +1,8 @@
+cand/f4.0.v 4.00 270 31 cand/w40.v w40 8 full
+cand/f4.5.v 4.60 270 32 cand/w46.v w46 8 full
+cand/f5.5.v 5.60 270 33 cand/w56.v w56 8 full
+cand/f7.v 7.20 270 34 cand/w72.v w72 8 full
+cand/f7.v 9.50 200 35 cand/w95.v w95 8 full
+cand/rx.v 40 200 36 cand/w400.v w400 8 full
+cand/f7.v 40 200 37 cand/w401.v w401 12 full
+cand/rx.v 14 200 38 cand/w140.v w140 6 full

@@ -1,0 +1,2 @@
+start fair/ks_1.p4.v: 351 gates 1936 mos 1724 um2 3.672 ns
+x T 3.36 est 3.359 gates 296 mos 1748 area 1531 iters 2000000 acc 84534 back 1 check OK | a21o:6 a21oi:43 and2:3 inv:7 nand2:62 nand2b:1 nor2:53 nor2b:2 o21a:2 o21ai:84 or2:1 xnor2:24 xor2:8

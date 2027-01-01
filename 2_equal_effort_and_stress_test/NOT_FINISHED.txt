@@ -1,0 +1,2 @@
+hi_sk_sized_55: stopped after ~45 min in detailed routing, no result
+hi at 58%: jump_14_8_b 4.49 ns, hybrid_small 4.305 ns finished, jump_10_12_a failed, sk_sized and ks_sized stopped in routing; replaced by 51/53/55%

@@ -1,0 +1,2 @@
+start f/r14_1.q4.v: 260 gates 1466 mos 1353 um2 3.420 ns
+x T 3.36 est 3.344 gates 234 mos 1404 area 1245 iters 2000000 acc 96610 back 1 check OK | a21o:5 a21oi:30 and2:2 inv:8 nand2:41 nand2b:3 nor2:44 nor2b:1 o21a:6 o21ai:58 or2:3 xnor2:20 xor2:13

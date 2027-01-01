@@ -1,0 +1,2 @@
+start fair/ks_1.p8.v: 351 gates 1936 mos 1724 um2 3.672 ns
+x T 3.36 est 3.360 gates 330 mos 1870 area 1645 iters 2000000 acc 86303 back 2 check OK | a21o:3 a21oi:54 and2:1 inv:7 nand2:72 nor2:66 nor2b:1 o21a:3 o21ai:88 xnor2:24 xor2:11

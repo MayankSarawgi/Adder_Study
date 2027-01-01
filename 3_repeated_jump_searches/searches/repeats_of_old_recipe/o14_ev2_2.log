@@ -1,0 +1,3 @@
+o14_ev2_2 T 3.45 nodes 81 depth 7 est 3.446 mos 1750 area 1573 cost 2229 iters 80000
+start e/o14_ev2_2.start.v: 285 gates 1750 mos 1573 um2 3.487 ns
+o14_ev2_2 T 3.36 est 3.360 gates 242 mos 1628 area 1401 iters 2000000 acc 84956 back 0 check OK | a21o:6 a21oi:33 and2:7 inv:8 nand2:38 nand2b:3 nor2:43 nor2b:2 o21a:2 o21ai:62 or2:4 xnor2:19 xor2:15

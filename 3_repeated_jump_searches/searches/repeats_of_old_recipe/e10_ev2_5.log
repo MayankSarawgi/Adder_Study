@@ -1,0 +1,3 @@
+e10_ev2_5 T 3.45 nodes 72 depth 7 est 3.451 mos 1606 area 1464 cost 2061 iters 80000
+start e/e10_ev2_5.start.v: 266 gates 1606 mos 1464 um2 3.466 ns
+e10_ev2_5 T 3.36 est 3.357 gates 233 mos 1470 area 1294 iters 2000000 acc 88730 back 0 check OK | a21o:7 a21oi:20 and2:2 inv:14 nand2:42 nand2b:1 nor2:44 nor2b:2 o21a:8 o21ai:59 xnor2:15 xor2:19

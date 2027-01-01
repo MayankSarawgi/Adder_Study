@@ -1,0 +1,37 @@
+2-4-10-14          steps 6 jumps 4 mean 1588 min 1562 [1562, 1566, 1592, 1634] 
+2-8-12-8           steps 6 jumps 4 mean 1596 min 1526 [1526, 1610, 1622, 1628] 
+2-4-6-8-10         steps 6 jumps 5 mean 1602 min 1508 [1508, 1578, 1632, 1690] 
+4-6-10-10          steps 6 jumps 4 mean 1614 min 1542 [1542, 1586, 1636, 1694] 
+2-4-8-16           steps 5 jumps 4 mean 1616 min 1580 [1580, 1588, 1624, 1672] 
+2-6-14-8           steps 6 jumps 4 mean 1630 min 1554 [1554, 1628, 1634, 1706] 
+2-12-16            steps 6 jumps 3 mean 1638 min 1562 [1562, 1636, 1658, 1698] 
+6-10-14            steps 6 jumps 3 mean 1650 min 1564 [1564, 1670, 1674, 1692] 
+2-4-8-12-4         steps 6 jumps 5 mean 1658 min 1612 [1612, 1618, 1700, 1702] 
+2-6-10-12          steps 6 jumps 4 mean 1664 min 1588 [1588, 1610, 1690, 1766] 
+2-4-8-8-8          steps 6 jumps 5 mean 1666 min 1560 [1560, 1630, 1670, 1802] 
+free               steps - jumps 1 mean 1666 min 1620 [1620, 1644, 1690, 1710] 
+2-10-10-8          steps 7 jumps 4 mean 1668 min 1598 [1598, 1624, 1712, 1736] 
+2-4-6-10-8         steps 6 jumps 5 mean 1678 min 1632 [1632, 1674, 1682, 1726] 
+2-2-6-10-10        steps 6 jumps 5 mean 1689 min 1628 [1628, 1686, 1694, 1748] 
+10-10-10           steps 7 jumps 3 mean 1694 min 1612 [1612, 1640, 1714, 1810] 
+2-12-10-6          steps 7 jumps 4 mean 1701 min 1680 [1680, 1694, 1710, 1720] 
+4-10-16            steps 6 jumps 3 mean 1716 min 1642 [1642, 1688, 1698, 1834] 
+4-8-8-10           steps 6 jumps 4 mean 1739 min 1602 [1602, 1618, 1840, 1896] 
+6-6-8-10           steps 7 jumps 4 mean 1776 min 1558 [1558, 1596, 1792, 2156] 
+6-12-12            steps 6 jumps 3 mean 1792 min 1602 [1602, 1806, 1874, 1884] 
+2-4-6-6-6-6        steps 7 jumps 6 mean 1796 min 1740 [1740, 1756, 1810, 1880] LATE
+6-2-12-10          steps 7 jumps 4 mean 1802 min 1676 [1676, 1744, 1794, 1992] LATE
+8-8-8-6            steps 7 jumps 4 mean 1804 min 1672 [1672, 1746, 1812, 1986] LATE
+14-16              steps 6 jumps 2 mean 1816 min 1712 [1712, 1788, 1856, 1910] LATE
+8-14-6-2           steps 7 jumps 4 mean 1840 min 1744 [1744, 1770, 1818, 2028] 
+10-8-6-4-2         steps 9 jumps 5 mean 1850 min 1670 [1670, 1870, 1898, 1964] LATE
+2-2-2-4-4-4-6-6    steps 9 jumps 8 mean 1868 min 1738 [1738, 1822, 1942, 1970] LATE
+8-22               steps 6 jumps 2 mean 1874 min 1640 [1640, 1866, 1906, 2086] 
+2-2-4-6-8-8        steps 7 jumps 6 mean 1882 min 1724 [1724, 1854, 1924, 2026] 
+12-10-6-2          steps 8 jumps 4 mean 1910 min 1744 [1744, 1758, 2066, 2072] LATE
+2-4-4-4-4-4-4-4    steps 9 jumps 8 mean 1962 min 1708 [1708, 2012, 2054, 2072] LATE
+2-4-4-6-6-8        steps 7 jumps 6 mean 1995 min 1892 [1892, 1972, 1994, 2122] LATE
+16-8-4-2           steps 8 jumps 4 mean 2003 min 1950 [1950, 2008, 2018, 2036] LATE
+10-2-12-6          steps 8 jumps 4 mean 2004 min 1900 [1900, 1944, 2010, 2160] LATE
+6-6-6-6-6          steps 8 jumps 5 mean 2054 min 1976 [1976, 1978, 2028, 2232] LATE
+12-2-6-10          steps 8 jumps 4 mean 2084 min 2048 [2048, 2076, 2092, 2122] LATE

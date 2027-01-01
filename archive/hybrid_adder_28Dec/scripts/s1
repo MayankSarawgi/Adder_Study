@@ -1,0 +1,8 @@
+cand/t325_lf2_12.v 3.45 130 1 cand/n345a.v n345a 14
+lf2 3.45 130 2 cand/n345b.v n345b 8
+lf2 3.55 130 3 cand/n355a.v n355a 12
+lf2 3.35 130 4 cand/n335a.v n335a 12
+hc 3.45 130 5 cand/n345c.v n345c 10
+lf2 3.45 130 6 cand/n345d.v n345d 16
+lf2 3.65 130 7 cand/n365a.v n365a 12
+lf2 3.35 130 8 cand/n335b.v n335b 8

@@ -1,0 +1,2 @@
+start f/r10_2.p1.v: 302 gates 1616 mos 1521 um2 3.483 ns
+x T 3.36 est 3.355 gates 240 mos 1490 area 1326 iters 2000000 acc 90884 back 1 check OK | a21o:7 a21oi:25 and2:2 inv:11 nand2:44 nand2b:4 nor2:37 o21a:10 o21ai:59 or2:4 xnor2:25 xor2:12

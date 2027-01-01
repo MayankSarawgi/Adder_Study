@@ -1,0 +1,3 @@
+e10_lf2_2 T 3.45 nodes 86 depth 7 est 3.447 mos 1698 area 1554 cost 2167 iters 80000
+start e/e10_lf2_2.start.v: 294 gates 1698 mos 1554 um2 3.527 ns
+e10_lf2_2 T 3.36 est 3.358 gates 245 mos 1520 area 1350 iters 2000000 acc 88912 back 0 check OK | a21o:11 a21oi:28 and2:2 inv:13 nand2:44 nand2b:3 nor2:41 nor2b:5 o21a:5 o21ai:57 or2:2 xnor2:20 xor2:14

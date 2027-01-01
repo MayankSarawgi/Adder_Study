@@ -1,0 +1,3 @@
+e14_she_2 T 3.45 nodes 76 depth 7 est 3.450 mos 1596 area 1465 cost 2038 iters 80000
+start e/e14_she_2.start.v: 276 gates 1596 mos 1465 um2 3.534 ns
+e14_she_2 T 3.36 est 3.355 gates 244 mos 1562 area 1363 iters 2000000 acc 89860 back 2 check OK | a21o:7 a21oi:31 and2:4 inv:8 nand2:43 nand2b:3 nor2:48 nor2b:2 o21a:6 o21ai:57 xnor2:20 xor2:15

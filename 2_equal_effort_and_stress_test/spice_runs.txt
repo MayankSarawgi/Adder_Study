@@ -1,0 +1,12 @@
+sk_sized rand gates 359 nets 424 nocap 0 outs 33 inputs 65 inputwire_pJ_total 2.4550 vecs 20 q                   =  -3.26206e-11 from=  5.00000e-09 to=  1.05000e-07
+sk_sized carry gates 359 nets 424 nocap 0 outs 33 inputs 65 inputwire_pJ_total 0.4182 vecs 7 q                   =  -1.02746e-11 from=  8.00000e-09 to=  6.40000e-08
+jump_14_8_b rand gates 262 nets 327 nocap 0 outs 33 inputs 65 inputwire_pJ_total 2.1537 vecs 20 q                   =  -2.47190e-11 from=  5.00000e-09 to=  1.05000e-07
+jump_14_8_b carry gates 262 nets 327 nocap 0 outs 33 inputs 65 inputwire_pJ_total 0.3828 vecs 7 q                   =  -7.99685e-12 from=  8.00000e-09 to=  6.40000e-08
+jump_10_12_a rand gates 256 nets 321 nocap 0 outs 33 inputs 65 inputwire_pJ_total 1.9859 vecs 20 q                   =  -2.36774e-11 from=  5.00000e-09 to=  1.05000e-07
+jump_10_12_a carry gates 256 nets 321 nocap 0 outs 33 inputs 65 inputwire_pJ_total 0.3322 vecs 7 q                   =  -7.81088e-12 from=  8.00000e-09 to=  6.40000e-08
+hybrid_small rand gates 292 nets 357 nocap 0 outs 33 inputs 65 inputwire_pJ_total 1.7496 vecs 20 q                   =  -2.49949e-11 from=  5.00000e-09 to=  1.05000e-07
+hybrid_small carry gates 292 nets 357 nocap 0 outs 33 inputs 65 inputwire_pJ_total 0.2954 vecs 7 q                   =  -7.47618e-12 from=  8.00000e-09 to=  6.40000e-08
+ks_sized rand gates 422 nets 487 nocap 0 outs 33 inputs 65 inputwire_pJ_total 2.9911 vecs 20 q                   =  -3.72001e-11 from=  5.00000e-09 to=  1.05000e-07
+ks_sized carry gates 422 nets 487 nocap 0 outs 33 inputs 65 inputwire_pJ_total 0.4860 vecs 7 q                   =  -1.15324e-11 from=  8.00000e-09 to=  6.40000e-08
+sk_fair rand gates 267 nets 332 nocap 0 outs 33 inputs 65 inputwire_pJ_total 1.9830 vecs 20 q                   =  -2.55713e-11 from=  5.00000e-09 to=  1.05000e-07
+sk_fair carry gates 267 nets 332 nocap 0 outs 33 inputs 65 inputwire_pJ_total 0.3407 vecs 7 q                   =  -8.65588e-12 from=  8.00000e-09 to=  6.40000e-08

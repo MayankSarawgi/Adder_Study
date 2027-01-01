@@ -1,0 +1,2 @@
+start fair/hc_1.p3.v: 274 gates 1582 mos 1446 um2 3.498 ns
+x T 3.36 est 3.359 gates 247 mos 1534 area 1344 iters 2000000 acc 88612 back 0 check OK | a21o:9 a21oi:37 and2:5 inv:6 nand2:44 nand2b:2 nor2:50 o21a:7 o21ai:54 or2:1 xnor2:15 xor2:17

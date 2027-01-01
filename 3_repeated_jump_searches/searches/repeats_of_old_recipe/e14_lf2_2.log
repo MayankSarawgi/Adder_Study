@@ -1,0 +1,3 @@
+e14_lf2_2 T 3.45 nodes 73 depth 7 est 3.447 mos 1502 area 1399 cost 1926 iters 80000
+start e/e14_lf2_2.start.v: 267 gates 1502 mos 1399 um2 3.466 ns
+e14_lf2_2 T 3.36 est 3.359 gates 237 mos 1414 area 1281 iters 2000000 acc 95231 back 1 check OK | a21o:11 a21oi:22 and2:4 inv:13 nand2:38 nand2b:3 nor2:42 nor2b:4 o21a:6 o21ai:54 or2:7 xnor2:22 xor2:11

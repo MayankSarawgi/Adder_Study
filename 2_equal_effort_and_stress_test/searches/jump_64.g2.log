@@ -1,0 +1,2 @@
+start wd/jump_64.p2.v: 608 gates 3322 mos 3090 um2 4.232 ns
+x T 4.00 est 3.994 gates 517 mos 3178 area 2828 iters 1200000 acc 50662 back 0 check OK | a21o:21 a21oi:62 and2:6 inv:27 nand2:93 nand2b:7 nor2:91 nor2b:5 o21a:18 o21ai:113 or2:3 xnor2:40 xor2:31

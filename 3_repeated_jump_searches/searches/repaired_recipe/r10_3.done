@@ -1,0 +1,4 @@
+x T 3.36 est 3.357 gates 244 mos 1466 area 1308 iters 2000000 acc 91978 back 0 check OK | a21o:7 a21oi:32 and2:5 inv:10 nand2:44 nand2b:4 nor2:44 nor2b:1 o21a:7 o21ai:53 or2:2 xnor2:26 xor2:9
+x T 3.36 est 3.358 gates 222 mos 1372 area 1225 iters 2000000 acc 94999 back 0 check OK | a21o:12 a21oi:23 and2:5 inv:8 nand2:43 nand2b:1 nor2:33 nor2b:2 o21a:5 o21ai:51 or2:5 xnor2:20 xor2:14
+x T 3.36 est 3.356 gates 242 mos 1506 area 1338 iters 2000000 acc 91283 back 1 check OK | a21o:8 a21oi:31 and2:2 inv:10 nand2:45 nand2b:5 nor2:40 nor2b:3 o21a:12 o21ai:50 or2:1 xnor2:22 xor2:13
+x T 3.36 est 3.359 gates 232 mos 1430 area 1275 iters 2000000 acc 91755 back 0 check OK | a21o:15 a21oi:22 and2:3 inv:10 nand2:37 nand2b:2 nor2:41 nor2b:4 o21a:5 o21ai:56 or2:4 xnor2:21 xor2:12

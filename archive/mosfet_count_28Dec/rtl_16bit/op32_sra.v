@@ -1,0 +1,1 @@
+module op32_sra(input clk,input m,input [31:0] a,b,output [31:0] y); assign y=$signed(a)>>>b[4:0]; endmodule

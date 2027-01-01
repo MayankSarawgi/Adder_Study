@@ -1,0 +1,3 @@
+h_sk_s2_v0 dse_sk_s2_icg_r16 rtl_core/sk_s2_v0.v 11 AREA_3 45
+h_ks_s2_v0 dse_ks_s2_icg_r16 rtl_core/ks_s2_v0.v 11 AREA_3 45
+h_sk_s2_v1 dse_sk_s2_icg_r16 rtl_core/sk_s2_v1.v 11 AREA_3 45
