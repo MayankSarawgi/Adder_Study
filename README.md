@@ -1,17 +1,17 @@
-# 32-bit adder study (sky130)
+# How small can a fast 32-bit adder get? An open study (sky130)
 
 Designs, chip layouts, netlists, scripts and results of a study of 32-bit adders, December 2026.
 Every adder here was taken from Verilog to a finished layout in the open SKY130 process and proven to add correctly.
 These are simulated layouts. No chip was made.
 
-**Read first:** [`report/final_adder_report.pdf`](report/final_adder_report.pdf). Where an older note in this repository disagrees with it, the report is right.
+**Read first:** [`report/adder_open_study.pdf`](report/adder_open_study.pdf) (6 pages). Where an older note in this repository disagrees with it, use the report. These are observations from one setup, shared with the questions they leave open. Corrections and new tests are welcome as issues.
 
-## What the study found
+## What we saw, in this setup
 
-There are two separate results.
+There are two separate observations.
 
 **1. The method: an automatic gate search plus a clean-up of gates that are not needed.**
-It made four textbook adders 11 to 22% smaller in MOSFETs at about the same speed, with the carry pattern held fixed.
+It made four textbook adders 11 to 22% smaller in MOSFETs at about the same speed, with the carry pattern mostly kept. Three of the four had only one search.
 
 | Textbook adder | Searches | MOSFETs before | MOSFETs after | Change | Delay before, ns | Delay after, ns |
 |---|---|---|---|---|---|---|
@@ -25,14 +25,23 @@ With the same search effort on both sides (6 jump searches against 6 Sklansky se
 
 | Measure | Sklansky | Jumps | Difference | 95% range | Verdict |
 |---|---|---|---|---|---|
-| Delay, ns | 4.04 | 3.89 | -3.7% | -8.7 to +1.2 | Likely, not proven |
-| MOSFETs | 1,894 | 1,811 | -4.4% | -10.7 to +1.9 | Not proven |
+| Delay, ns | 4.04 | 3.89 | -3.7% | -8.7 to +1.2 | Possible, not settled |
+| MOSFETs | 1,894 | 1,811 | -4.4% | -10.7 to +1.9 | Not settled |
 | Area, µm² | 1,723 | 1,707 | -0.9% | -6.2 to +4.4 | Tie |
-| MOSFETs without hold cells | 1,629 | 1,501 | -7.9% | -14.0 to -1.7 | Real |
+| MOSFETs without hold cells | 1,629 | 1,501 | -7.9% | -14.0 to -1.7 | Suggests a gain |
 
 > **The jumps alone do not save 18 to 23%.** The locked table shows the jump adders that far below Sklansky, but there the jump adders got the full search and Sklansky's gates were sized only once. Most of that gap comes from the method.
 
 **Main limits:** one chip library, 32 bits, one clock target (3.6 ns), open-source tools only, and few searches. At a relaxed 5 ns clock the jump adders are 5 to 6% *larger*. Inside a small ALU the gain is only 1 to 2% of the MOSFETs.
+
+## Open questions
+
+- Do the jumps help at all at equal effort? About 20 searches per side might tell, by a rough estimate.
+- Does the method work on other adders, chip libraries and 64 bits?
+- Would a commercial tool close the gap by itself?
+- Does a smaller adder matter inside a full ALU?
+- Why does the clean-up help some adders more than others?
+- Would a manufactured chip agree?
 
 ## Reproducing the results
 
@@ -90,7 +99,7 @@ This was tested on 30 December 2026 with a fresh install of the tools: this adde
 
 | Folder | What is inside |
 |---|---|
-| `report/` | Final report (PDF) and the proof log of the 120 equal-effort layouts |
+| `report/` | The open study report (PDF) and the proof log of the 120 equal-effort layouts |
 | `verify/` | Scripts for checking the work, written to run on any machine |
 | `1_locked_26_adders/` | The final locked set: `verilog/` (26), `layouts/` (GDS at 45%, one per adder), `netlists/` (all 208), `final_table.csv`, `every_layout.csv`, `every_pair.csv`, `RULES.md` (written before the runs), `scripts/` (`lock.py` makes the tables) |
 | `2_equal_effort_and_stress_test/` | Textbook adders given the full method (`sk_fair` to `sk_fair6`, `ks_fair`, `hc_fair`, `bk_fair`), the search programs and logs, and every attempt to break the results (`ATTACKS.md`, `six_vs_six.txt`) |
@@ -98,6 +107,7 @@ This was tested on 30 December 2026 with a fresh install of the tools: this adde
 | `4_jump_point_rule/` | Which jump patterns work: predictions, 12 adders, GDS, netlists |
 | `5_power/` | Energy results, wire data of 128 layouts, power scripts |
 | `6_independent_rerun/` | Fresh rebuild of the top 7 adders: 103 layouts, comparison |
+| `7_final_check/` | Second exact proof of 328 layouts with other tools, and three adders laid out before and after the clean-up |
 | `archive/` | Earlier work. Some of its adder numbers are **out of date** and marked so. |
 
 Names: `jump_14_8` means carry jumps of 2, 6, 14, 8 bits and `jump_10_12` means 2, 6, 10, 12. `sk`, `ks`, `hc`, `bk` are Sklansky, Kogge-Stone, Han-Carlson and Brent-Kung. `_sized` = gates sized once, `_fair` = full search and clean-up. The ending `_41` to `_48` is how tightly the layout is packed, in percent.

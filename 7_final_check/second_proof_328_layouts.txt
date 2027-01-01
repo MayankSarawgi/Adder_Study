@@ -1,0 +1,9 @@
+broken: Networks are NOT EQUIVALENT. Output 2 trivially differs (dif
+locked designs 26 of 26 []
+locked layouts 208 of 208 []
+equal-effort layouts 72 of 72 []
+repeat jump layouts 48 of 48 []
+
+real	0m25.100s
+user	0m41.182s
+sys	0m6.086s

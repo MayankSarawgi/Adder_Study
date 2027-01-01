@@ -2,7 +2,7 @@
 
 # ALU adder study, 25 Dec 2026
 
-Final write-up of the adder work: ../../report/final_adder_report.pdf
+Final write-up of the adder work: ../final_adder_report_30Dec_long_version.pdf
 
 - `rtl_adders/`, `rtl_cores/`: Verilog. `map*` are adders built directly from sky130 gates. `_v0`, `_v1`, `_v2` are equivalent rewrites, used to measure noise.
 - `layouts_adders/`: finished adder layouts (GDS, PNG).
